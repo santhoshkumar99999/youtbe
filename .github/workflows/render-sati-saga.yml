@@ -1,0 +1,126 @@
+name: Render Sati Saga (Telugu Tholu Bommalata 1080p30)
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      fps:
+        description: "Frame rate (24 or 30)"
+        type: choice
+        options: ["30", "24"]
+        default: "30"
+      resolution:
+        description: "Render resolution"
+        type: choice
+        options: ["1920x1080", "1280x720"]
+        default: "1920x1080"
+
+permissions:
+  contents: read
+
+jobs:
+  render-chapters:
+    name: Render ${{ matrix.chapter }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - chapter: ch01
+            shots: "C01_S01,C01_S02,C01_S03"
+          - chapter: ch02
+            shots: "C02_S01,C02_S02,C02_S03"
+          - chapter: ch03
+            shots: "C03_S01,C03_S02,C03_S03"
+          - chapter: ch04
+            shots: "C04_S01,C04_S02,C04_S03"
+          - chapter: ch05
+            shots: "C05_S01,C05_S02,C05_S03"
+          - chapter: ch06
+            shots: "C06_S01,C06_S02,C06_S03"
+          - chapter: ch07
+            shots: "C07_S01,C07_S02,C07_S03"
+          - chapter: ch08
+            shots: "C08_S01,C08_S02"
+          - chapter: ch09
+            shots: "C09_S01,C09_S02"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install system & Python dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends ffmpeg libgl1 libegl1 libfontconfig1 libglx0 libx11-6
+          python -m pip install --upgrade pip
+          python -m pip install skia-python==144.1 "numpy>=2" "Pillow>=11"
+      - name: Render chapter shots
+        run: |
+          RES="${{ github.event.inputs.resolution || '1920x1080' }}"
+          FPS="${{ github.event.inputs.fps || '30' }}"
+          W="${RES%x*}"
+          H="${RES#*x}"
+          python scripts_pipeline/render_epic.py --shot "${{ matrix.shots }}" --width "$W" --height "$H" --fps "$FPS" --workers 1
+      - name: Upload chapter video segments
+        uses: actions/upload-artifact@v4
+        with:
+          name: seg-${{ matrix.chapter }}
+          retention-days: 3
+          if-no-files-found: error
+          path: sati_saga/cache/*.mp4
+
+  assemble-final:
+    name: Assemble Final Telugu Subtitled MP4
+    needs: render-chapters
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install FFmpeg, Telugu fonts (Noto Sans Telugu), and Python deps
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends ffmpeg fonts-noto-core fontconfig libgl1 libegl1 libfontconfig1 libglx0 libx11-6
+          sudo fc-cache -fv
+          python -m pip install --upgrade pip
+          python -m pip install skia-python==144.1 "numpy>=2" "Pillow>=11"
+      - name: Download all rendered chapter segments
+        uses: actions/download-artifact@v4
+        with:
+          pattern: seg-ch*
+          merge-multiple: true
+          path: sati_saga/cache
+      - name: Map Telugu subtitle font to Noto Sans Telugu on Linux
+        run: |
+          cp sati_saga/final/captions.ass sati_saga/final/captions_linux.ass
+          sed -i 's/Nirmala UI/Noto Sans Telugu/g' sati_saga/final/captions_linux.ass
+          mv sati_saga/final/captions_linux.ass sati_saga/final/captions.ass
+      - name: Verify audio mix and segments exist
+        run: |
+          ls -lh sati_final_mix.m4a sati_saga/final/captions.ass
+          ls -1 sati_saga/cache/*.mp4 | wc -l
+      - name: Assemble clean + subtitled final MP4s
+        run: |
+          RES="${{ github.event.inputs.resolution || '1920x1080' }}"
+          FPS="${{ github.event.inputs.fps || '30' }}"
+          W="${RES%x*}"
+          H="${RES#*x}"
+          python scripts_pipeline/render_epic.py --assemble-only --width "$W" --height "$H" --fps "$FPS" --mix-file sati_final_mix.m4a
+      - name: Upload final rendered video artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: sati-saga-part1-telugu-final
+          retention-days: 14
+          if-no-files-found: error
+          path: |
+            sati_saga/final/sati_saga_part1_telugu_subtitled.mp4
+            sati_saga/final/film.mp4
+            sati_saga/final/captions.ass
+            sati_saga/final/captions.srt
+            sati_saga/final/storyboard.jpg
+            sati_saga/final/film.qc.json

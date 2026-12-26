@@ -1,0 +1,153 @@
+[
+  {
+    "short_number": 1,
+    "title_te": "అధ్యాయం 1 • రెండు హెచ్చరికలు",
+    "title_en": "Two Warnings",
+    "start_s": 0.0,
+    "end_s": 161.23,
+    "duration_s": 161.23,
+    "format": "1080x1920 @ 30fps (vertical Short)",
+    "subtitle_zone": "centered 65%-72% height, 3-6 words, 1 keyword in #FFD166",
+    "shots": [
+      "C01_S01",
+      "C01_S02",
+      "C01_S03"
+    ],
+    "center_hex": "#F6C453",
+    "edge_hex": "#1B263B"
+  },
+  {
+    "short_number": 2,
+    "title_te": "అధ్యాయం 2 • శివ–సతి వివాహం",
+    "title_en": "Shiva-Sati Wedding",
+    "start_s": 162.03,
+    "end_s": 306.94,
+    "duration_s": 144.91,
+    "format": "1080x1920 @ 30fps (vertical Short)",
+    "subtitle_zone": "centered 65%-72% height, 3-6 words, 1 keyword in #FFD166",
+    "shots": [
+      "C02_S01",
+      "C02_S02",
+      "C02_S03"
+    ],
+    "center_hex": "#F6C453",
+    "edge_hex": "#2B1B17"
+  },
+  {
+    "short_number": 3,
+    "title_te": "అధ్యాయం 3 • సీతాదేవి రూపం",
+    "title_en": "The Form of Sita",
+    "start_s": 307.74,
+    "end_s": 427.72,
+    "duration_s": 119.98,
+    "format": "1080x1920 @ 30fps (vertical Short)",
+    "subtitle_zone": "centered 65%-72% height, 3-6 words, 1 keyword in #FFD166",
+    "shots": [
+      "C03_S01",
+      "C03_S02",
+      "C03_S03"
+    ],
+    "center_hex": "#4EA8DE",
+    "edge_hex": "#0D1B2A"
+  },
+  {
+    "short_number": 4,
+    "title_te": "అధ్యాయం 4 • ప్రయాగలో అవమానం",
+    "title_en": "Humiliation at Prayag",
+    "start_s": 428.52,
+    "end_s": 553.61,
+    "duration_s": 125.09,
+    "format": "1080x1920 @ 30fps (vertical Short)",
+    "subtitle_zone": "centered 65%-72% height, 3-6 words, 1 keyword in #FFD166",
+    "shots": [
+      "C04_S01",
+      "C04_S02",
+      "C04_S03"
+    ],
+    "center_hex": "#E09F3E",
+    "edge_hex": "#14080E"
+  },
+  {
+    "short_number": 5,
+    "title_te": "అధ్యాయం 5 • పిలుపు లేని యాగం",
+    "title_en": "The Uninvited Yagna",
+    "start_s": 554.41,
+    "end_s": 684.87,
+    "duration_s": 130.46,
+    "format": "1080x1920 @ 30fps (vertical Short)",
+    "subtitle_zone": "centered 65%-72% height, 3-6 words, 1 keyword in #FFD166",
+    "shots": [
+      "C05_S01",
+      "C05_S02",
+      "C05_S03"
+    ],
+    "center_hex": "#E09F3E",
+    "edge_hex": "#2B1B17"
+  },
+  {
+    "short_number": 6,
+    "title_te": "అధ్యాయం 6 • యోగాగ్నిలో దేహత్యాగం",
+    "title_en": "Yogagni Sacrifice",
+    "start_s": 685.67,
+    "end_s": 826.38,
+    "duration_s": 140.71,
+    "format": "1080x1920 @ 30fps (vertical Short)",
+    "subtitle_zone": "centered 65%-72% height, 3-6 words, 1 keyword in #FFD166",
+    "shots": [
+      "C06_S01",
+      "C06_S02",
+      "C06_S03"
+    ],
+    "center_hex": "#D62828",
+    "edge_hex": "#14080E"
+  },
+  {
+    "short_number": 7,
+    "title_te": "అధ్యాయం 7 • వీరభద్రుని ప్రళయం",
+    "title_en": "Wrath of Virabhadra",
+    "start_s": 827.18,
+    "end_s": 963.43,
+    "duration_s": 136.25,
+    "format": "1080x1920 @ 30fps (vertical Short)",
+    "subtitle_zone": "centered 65%-72% height, 3-6 words, 1 keyword in #FFD166",
+    "shots": [
+      "C07_S01",
+      "C07_S02",
+      "C07_S03"
+    ],
+    "center_hex": "#D62828",
+    "edge_hex": "#14080E"
+  },
+  {
+    "short_number": 8,
+    "title_te": "అధ్యాయం 8 • మేక తల",
+    "title_en": "The Goat Head",
+    "start_s": 964.23,
+    "end_s": 1037.89,
+    "duration_s": 73.66,
+    "format": "1080x1920 @ 30fps (vertical Short)",
+    "subtitle_zone": "centered 65%-72% height, 3-6 words, 1 keyword in #FFD166",
+    "shots": [
+      "C08_S01",
+      "C08_S02"
+    ],
+    "center_hex": "#F6C453",
+    "edge_hex": "#1B263B"
+  },
+  {
+    "short_number": 9,
+    "title_te": "అధ్యాయం 9 • అస్థుల మాల",
+    "title_en": "Garland of Bones",
+    "start_s": 1038.69,
+    "end_s": 1103.78,
+    "duration_s": 65.09,
+    "format": "1080x1920 @ 30fps (vertical Short)",
+    "subtitle_zone": "centered 65%-72% height, 3-6 words, 1 keyword in #FFD166",
+    "shots": [
+      "C09_S01",
+      "C09_S02"
+    ],
+    "center_hex": "#4EA8DE",
+    "edge_hex": "#0D1B2A"
+  }
+]

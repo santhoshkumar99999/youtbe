@@ -1,0 +1,252 @@
+[
+  {
+    "shot_id": "C01_S01",
+    "chapter": 1,
+    "timecode": "0.00s - 52.79s",
+    "center_backlight": "#F6C453",
+    "edge_vignette": "#1B263B",
+    "audio_bed_cue": "Tanpura drone + soft bansuri",
+    "image_prompt": "Traditional Andhra Tholu Bommalata leather shadow puppet theatre art style, translucent stained goatskin leather silhouette puppets with intricate perforated filigree patterns and ornate traditional jewelry, visible brass pin-joints at shoulders, elbows, wrists, and neck, backlit stretched cotton screen with warm golden-amber radial glow fading into deep indigo-umber edges, subtle floating dust motes and embers, rich hand-painted mineral dyes in saffron, crimson, emerald, and gold, theatrical Indian epic storytelling aesthetic, no 3D CGI, no modern anime. Chapter 1 (Two Warnings, Divine / Prophecy). Daksha Prajapati kneeling by backlit cosmic ocean waves, luminous Adi Shakti emerging inside a filigree golden solar halo. Center backlight #F6C453, edge vignette #1B263B. 16:9 widescreen theatrical framing.",
+    "i2v_motion_prompt": "Flat-plane 2D shadow-puppet motion only: subtle brass pin-joint pivots, gentle breathing sway, flickering oil-lamp screen backlight, slow parallax push-in 1.0x to 1.08x, drifting golden dust motes and embers, no 3D camera orbit."
+  },
+  {
+    "shot_id": "C01_S02",
+    "chapter": 1,
+    "timecode": "52.79s - 107.16s",
+    "center_backlight": "#F6C453",
+    "edge_vignette": "#1B263B",
+    "audio_bed_cue": "Tanpura drone + soft bansuri",
+    "image_prompt": "Traditional Andhra Tholu Bommalata leather shadow puppet theatre art style, translucent stained goatskin leather silhouette puppets with intricate perforated filigree patterns and ornate traditional jewelry, visible brass pin-joints at shoulders, elbows, wrists, and neck, backlit stretched cotton screen with warm golden-amber radial glow fading into deep indigo-umber edges, subtle floating dust motes and embers, rich hand-painted mineral dyes in saffron, crimson, emerald, and gold, theatrical Indian epic storytelling aesthetic, no 3D CGI, no modern anime. Chapter 1 (Two Warnings, Divine / Prophecy). Young Devi Sati praying under a hanging crescent moon; Mahadeva Shiva emerging with glowing trident and crescent jata crown. Center backlight #F6C453, edge vignette #1B263B. 16:9 widescreen theatrical framing.",
+    "i2v_motion_prompt": "Flat-plane 2D shadow-puppet motion only: subtle brass pin-joint pivots, gentle breathing sway, flickering oil-lamp screen backlight, slow parallax push-in 1.0x to 1.08x, drifting golden dust motes and embers, no 3D camera orbit."
+  },
+  {
+    "shot_id": "C01_S03",
+    "chapter": 1,
+    "timecode": "107.16s - 162.03s",
+    "center_backlight": "#F6C453",
+    "edge_vignette": "#1B263B",
+    "audio_bed_cue": "Tanpura drone + soft bansuri",
+    "image_prompt": "Traditional Andhra Tholu Bommalata leather shadow puppet theatre art style, translucent stained goatskin leather silhouette puppets with intricate perforated filigree patterns and ornate traditional jewelry, visible brass pin-joints at shoulders, elbows, wrists, and neck, backlit stretched cotton screen with warm golden-amber radial glow fading into deep indigo-umber edges, subtle floating dust motes and embers, rich hand-painted mineral dyes in saffron, crimson, emerald, and gold, theatrical Indian epic storytelling aesthetic, no 3D CGI, no modern anime. Chapter 1 (Two Warnings, Divine / Prophecy). Vishnu watching from the left, Shiva granting the boon, Sati receiving the vow under twin glowing omens in deep indigo-gold backlight. Center backlight #F6C453, edge vignette #1B263B. 16:9 widescreen theatrical framing.",
+    "i2v_motion_prompt": "Flat-plane 2D shadow-puppet motion only: subtle brass pin-joint pivots, gentle breathing sway, flickering oil-lamp screen backlight, slow parallax push-in 1.0x to 1.08x, drifting golden dust motes and embers, no 3D camera orbit."
+  },
+  {
+    "shot_id": "C02_S01",
+    "chapter": 2,
+    "timecode": "162.03s - 209.38s",
+    "center_backlight": "#F6C453",
+    "edge_vignette": "#2B1B17",
+    "audio_bed_cue": "Veena + festive shehnai undertone",
+    "image_prompt": "Traditional Andhra Tholu Bommalata leather shadow puppet theatre art style, translucent stained goatskin leather silhouette puppets with intricate perforated filigree patterns and ornate traditional jewelry, visible brass pin-joints at shoulders, elbows, wrists, and neck, backlit stretched cotton screen with warm golden-amber radial glow fading into deep indigo-umber edges, subtle floating dust motes and embers, rich hand-painted mineral dyes in saffron, crimson, emerald, and gold, theatrical Indian epic storytelling aesthetic, no 3D CGI, no modern anime. Chapter 2 (Shiva-Sati Wedding, Celebration / Romance). Shiva riding sacred Nandi adorned in gold ornaments and glowing serpent necklace, Vishnu accompanying beneath marigold toran garlands. Center backlight #F6C453, edge vignette #2B1B17. 16:9 widescreen theatrical framing.",
+    "i2v_motion_prompt": "Flat-plane 2D shadow-puppet motion only: subtle brass pin-joint pivots, gentle breathing sway, flickering oil-lamp screen backlight, slow parallax push-in 1.0x to 1.08x, drifting golden dust motes and embers, no 3D camera orbit."
+  },
+  {
+    "shot_id": "C02_S02",
+    "chapter": 2,
+    "timecode": "209.38s - 257.62s",
+    "center_backlight": "#F6C453",
+    "edge_vignette": "#2B1B17",
+    "audio_bed_cue": "Veena + festive shehnai undertone",
+    "image_prompt": "Traditional Andhra Tholu Bommalata leather shadow puppet theatre art style, translucent stained goatskin leather silhouette puppets with intricate perforated filigree patterns and ornate traditional jewelry, visible brass pin-joints at shoulders, elbows, wrists, and neck, backlit stretched cotton screen with warm golden-amber radial glow fading into deep indigo-umber edges, subtle floating dust motes and embers, rich hand-painted mineral dyes in saffron, crimson, emerald, and gold, theatrical Indian epic storytelling aesthetic, no 3D CGI, no modern anime. Chapter 2 (Shiva-Sati Wedding, Celebration / Romance). Daksha joyfully placing Sati's hand in Shiva's before the sacred perforated wedding fire under a golden temple mandapam arch. Center backlight #F6C453, edge vignette #2B1B17. 16:9 widescreen theatrical framing.",
+    "i2v_motion_prompt": "Flat-plane 2D shadow-puppet motion only: subtle brass pin-joint pivots, gentle breathing sway, flickering oil-lamp screen backlight, slow parallax push-in 1.0x to 1.08x, drifting golden dust motes and embers, no 3D camera orbit."
+  },
+  {
+    "shot_id": "C02_S03",
+    "chapter": 2,
+    "timecode": "257.62s - 307.74s",
+    "center_backlight": "#F6C453",
+    "edge_vignette": "#2B1B17",
+    "audio_bed_cue": "Veena + festive shehnai undertone",
+    "image_prompt": "Traditional Andhra Tholu Bommalata leather shadow puppet theatre art style, translucent stained goatskin leather silhouette puppets with intricate perforated filigree patterns and ornate traditional jewelry, visible brass pin-joints at shoulders, elbows, wrists, and neck, backlit stretched cotton screen with warm golden-amber radial glow fading into deep indigo-umber edges, subtle floating dust motes and embers, rich hand-painted mineral dyes in saffron, crimson, emerald, and gold, theatrical Indian epic storytelling aesthetic, no 3D CGI, no modern anime. Chapter 2 (Shiva-Sati Wedding, Celebration / Romance). Shiva and Sati framed above backlit Himalayan clouds in warm amber light, subtle romantic stillness before departing toward Dandakaranya. Center backlight #F6C453, edge vignette #2B1B17. 16:9 widescreen theatrical framing.",
+    "i2v_motion_prompt": "Flat-plane 2D shadow-puppet motion only: subtle brass pin-joint pivots, gentle breathing sway, flickering oil-lamp screen backlight, slow parallax push-in 1.0x to 1.08x, drifting golden dust motes and embers, no 3D camera orbit."
+  },
+  {
+    "shot_id": "C03_S01",
+    "chapter": 3,
+    "timecode": "307.74s - 345.99s",
+    "center_backlight": "#4EA8DE",
+    "edge_vignette": "#0D1B2A",
+    "audio_bed_cue": "Low tanpura + sparse wind chimes",
+    "image_prompt": "Traditional Andhra Tholu Bommalata leather shadow puppet theatre art style, translucent stained goatskin leather silhouette puppets with intricate perforated filigree patterns and ornate traditional jewelry, visible brass pin-joints at shoulders, elbows, wrists, and neck, backlit stretched cotton screen with warm golden-amber radial glow fading into deep indigo-umber edges, subtle floating dust motes and embers, rich hand-painted mineral dyes in saffron, crimson, emerald, and gold, theatrical Indian epic storytelling aesthetic, no 3D CGI, no modern anime. Chapter 3 (The Form of Sita, Mystery / Doubt). Moonlit cyan Dandaka forest arches; Shiva bowing gracefully toward Sri Rama carrying Kodanda bow, doubt flickering in Sati's silhouette. Center backlight #4EA8DE, edge vignette #0D1B2A. 16:9 widescreen theatrical framing.",
+    "i2v_motion_prompt": "Flat-plane 2D shadow-puppet motion only: subtle brass pin-joint pivots, gentle breathing sway, flickering oil-lamp screen backlight, slow parallax push-in 1.0x to 1.08x, drifting golden dust motes and embers, no 3D camera orbit."
+  },
+  {
+    "shot_id": "C03_S02",
+    "chapter": 3,
+    "timecode": "345.99s - 385.83s",
+    "center_backlight": "#4EA8DE",
+    "edge_vignette": "#0D1B2A",
+    "audio_bed_cue": "Low tanpura + sparse wind chimes",
+    "image_prompt": "Traditional Andhra Tholu Bommalata leather shadow puppet theatre art style, translucent stained goatskin leather silhouette puppets with intricate perforated filigree patterns and ornate traditional jewelry, visible brass pin-joints at shoulders, elbows, wrists, and neck, backlit stretched cotton screen with warm golden-amber radial glow fading into deep indigo-umber edges, subtle floating dust motes and embers, rich hand-painted mineral dyes in saffron, crimson, emerald, and gold, theatrical Indian epic storytelling aesthetic, no 3D CGI, no modern anime. Chapter 3 (The Form of Sita, Mystery / Doubt). Sati standing in Sita's guise facing serene Sri Rama whose raised joined hands salute her under a glowing cyan full moon halo. Center backlight #4EA8DE, edge vignette #0D1B2A. 16:9 widescreen theatrical framing.",
+    "i2v_motion_prompt": "Flat-plane 2D shadow-puppet motion only: subtle brass pin-joint pivots, gentle breathing sway, flickering oil-lamp screen backlight, slow parallax push-in 1.0x to 1.08x, drifting golden dust motes and embers, no 3D camera orbit."
+  },
+  {
+    "shot_id": "C03_S03",
+    "chapter": 3,
+    "timecode": "385.83s - 428.52s",
+    "center_backlight": "#4EA8DE",
+    "edge_vignette": "#0D1B2A",
+    "audio_bed_cue": "Low tanpura + sparse wind chimes",
+    "image_prompt": "Traditional Andhra Tholu Bommalata leather shadow puppet theatre art style, translucent stained goatskin leather silhouette puppets with intricate perforated filigree patterns and ornate traditional jewelry, visible brass pin-joints at shoulders, elbows, wrists, and neck, backlit stretched cotton screen with warm golden-amber radial glow fading into deep indigo-umber edges, subtle floating dust motes and embers, rich hand-painted mineral dyes in saffron, crimson, emerald, and gold, theatrical Indian epic storytelling aesthetic, no 3D CGI, no modern anime. Chapter 3 (The Form of Sita, Mystery / Doubt). Wide solemn separation between Shiva closing his eyes in silent vow and Sati standing humbled in midnight blue backlit mist. Center backlight #4EA8DE, edge vignette #0D1B2A. 16:9 widescreen theatrical framing.",
+    "i2v_motion_prompt": "Flat-plane 2D shadow-puppet motion only: subtle brass pin-joint pivots, gentle breathing sway, flickering oil-lamp screen backlight, slow parallax push-in 1.0x to 1.08x, drifting golden dust motes and embers, no 3D camera orbit."
+  },
+  {
+    "shot_id": "C04_S01",
+    "chapter": 4,
+    "timecode": "428.52s - 471.26s",
+    "center_backlight": "#E09F3E",
+    "edge_vignette": "#14080E",
+    "audio_bed_cue": "Deep drone + slow tension pulse",
+    "image_prompt": "Traditional Andhra Tholu Bommalata leather shadow puppet theatre art style, translucent stained goatskin leather silhouette puppets with intricate perforated filigree patterns and ornate traditional jewelry, visible brass pin-joints at shoulders, elbows, wrists, and neck, backlit stretched cotton screen with warm golden-amber radial glow fading into deep indigo-umber edges, subtle floating dust motes and embers, rich hand-painted mineral dyes in saffron, crimson, emerald, and gold, theatrical Indian epic storytelling aesthetic, no 3D CGI, no modern anime. Chapter 4 (Humiliation at Prayag, Rising Tension). Burnt amber backlit Prayag court pillars; proud Daksha entering wrathfully pointing at serene Mahadeva and Sati. Center backlight #E09F3E, edge vignette #14080E. 16:9 widescreen theatrical framing.",
+    "i2v_motion_prompt": "Flat-plane 2D shadow-puppet motion only: subtle brass pin-joint pivots, gentle breathing sway, flickering oil-lamp screen backlight, slow parallax push-in 1.0x to 1.08x, drifting golden dust motes and embers, no 3D camera orbit."
+  },
+  {
+    "shot_id": "C04_S02",
+    "chapter": 4,
+    "timecode": "471.26s - 513.86s",
+    "center_backlight": "#E09F3E",
+    "edge_vignette": "#14080E",
+    "audio_bed_cue": "Deep drone + slow tension pulse",
+    "image_prompt": "Traditional Andhra Tholu Bommalata leather shadow puppet theatre art style, translucent stained goatskin leather silhouette puppets with intricate perforated filigree patterns and ornate traditional jewelry, visible brass pin-joints at shoulders, elbows, wrists, and neck, backlit stretched cotton screen with warm golden-amber radial glow fading into deep indigo-umber edges, subtle floating dust motes and embers, rich hand-painted mineral dyes in saffron, crimson, emerald, and gold, theatrical Indian epic storytelling aesthetic, no 3D CGI, no modern anime. Chapter 4 (Humiliation at Prayag, Rising Tension). Red-eyed Nandishvara rearing fiercely between Shiva and wrathful Daksha beneath burnt amber court arches and flickering sparks. Center backlight #E09F3E, edge vignette #14080E. 16:9 widescreen theatrical framing.",
+    "i2v_motion_prompt": "Flat-plane 2D shadow-puppet motion only: subtle brass pin-joint pivots, gentle breathing sway, flickering oil-lamp screen backlight, slow parallax push-in 1.0x to 1.08x, drifting golden dust motes and embers, no 3D camera orbit."
+  },
+  {
+    "shot_id": "C04_S03",
+    "chapter": 4,
+    "timecode": "513.86s - 554.41s",
+    "center_backlight": "#E09F3E",
+    "edge_vignette": "#14080E",
+    "audio_bed_cue": "Deep drone + slow tension pulse",
+    "image_prompt": "Traditional Andhra Tholu Bommalata leather shadow puppet theatre art style, translucent stained goatskin leather silhouette puppets with intricate perforated filigree patterns and ornate traditional jewelry, visible brass pin-joints at shoulders, elbows, wrists, and neck, backlit stretched cotton screen with warm golden-amber radial glow fading into deep indigo-umber edges, subtle floating dust motes and embers, rich hand-painted mineral dyes in saffron, crimson, emerald, and gold, theatrical Indian epic storytelling aesthetic, no 3D CGI, no modern anime. Chapter 4 (Humiliation at Prayag, Rising Tension). Daksha burning with vengeance planning the grand yagna of 86,000 priests, excluding only Shiva and Sati. Center backlight #E09F3E, edge vignette #14080E. 16:9 widescreen theatrical framing.",
+    "i2v_motion_prompt": "Flat-plane 2D shadow-puppet motion only: subtle brass pin-joint pivots, gentle breathing sway, flickering oil-lamp screen backlight, slow parallax push-in 1.0x to 1.08x, drifting golden dust motes and embers, no 3D camera orbit."
+  },
+  {
+    "shot_id": "C05_S01",
+    "chapter": 5,
+    "timecode": "554.41s - 597.25s",
+    "center_backlight": "#E09F3E",
+    "edge_vignette": "#2B1B17",
+    "audio_bed_cue": "Melancholic solo bansuri",
+    "image_prompt": "Traditional Andhra Tholu Bommalata leather shadow puppet theatre art style, translucent stained goatskin leather silhouette puppets with intricate perforated filigree patterns and ornate traditional jewelry, visible brass pin-joints at shoulders, elbows, wrists, and neck, backlit stretched cotton screen with warm golden-amber radial glow fading into deep indigo-umber edges, subtle floating dust motes and embers, rich hand-painted mineral dyes in saffron, crimson, emerald, and gold, theatrical Indian epic storytelling aesthetic, no 3D CGI, no modern anime. Chapter 5 (The Uninvited Yagna, Pathos / Foreboding). Kankhal grand yagna pavilion backlit in soft amber; ascetic sage Dadhichi raising his staff warning scornful Daksha. Center backlight #E09F3E, edge vignette #2B1B17. 16:9 widescreen theatrical framing.",
+    "i2v_motion_prompt": "Flat-plane 2D shadow-puppet motion only: subtle brass pin-joint pivots, gentle breathing sway, flickering oil-lamp screen backlight, slow parallax push-in 1.0x to 1.08x, drifting golden dust motes and embers, no 3D camera orbit."
+  },
+  {
+    "shot_id": "C05_S02",
+    "chapter": 5,
+    "timecode": "597.25s - 640.90s",
+    "center_backlight": "#E09F3E",
+    "edge_vignette": "#2B1B17",
+    "audio_bed_cue": "Melancholic solo bansuri",
+    "image_prompt": "Traditional Andhra Tholu Bommalata leather shadow puppet theatre art style, translucent stained goatskin leather silhouette puppets with intricate perforated filigree patterns and ornate traditional jewelry, visible brass pin-joints at shoulders, elbows, wrists, and neck, backlit stretched cotton screen with warm golden-amber radial glow fading into deep indigo-umber edges, subtle floating dust motes and embers, rich hand-painted mineral dyes in saffron, crimson, emerald, and gold, theatrical Indian epic storytelling aesthetic, no 3D CGI, no modern anime. Chapter 5 (The Uninvited Yagna, Pathos / Foreboding). Somber warm umber framing of Shiva cautioning Sati with outstretched hand before sending her like a queen on Nandi. Center backlight #E09F3E, edge vignette #2B1B17. 16:9 widescreen theatrical framing.",
+    "i2v_motion_prompt": "Flat-plane 2D shadow-puppet motion only: subtle brass pin-joint pivots, gentle breathing sway, flickering oil-lamp screen backlight, slow parallax push-in 1.0x to 1.08x, drifting golden dust motes and embers, no 3D camera orbit."
+  },
+  {
+    "shot_id": "C05_S03",
+    "chapter": 5,
+    "timecode": "640.90s - 685.67s",
+    "center_backlight": "#E09F3E",
+    "edge_vignette": "#2B1B17",
+    "audio_bed_cue": "Melancholic solo bansuri",
+    "image_prompt": "Traditional Andhra Tholu Bommalata leather shadow puppet theatre art style, translucent stained goatskin leather silhouette puppets with intricate perforated filigree patterns and ornate traditional jewelry, visible brass pin-joints at shoulders, elbows, wrists, and neck, backlit stretched cotton screen with warm golden-amber radial glow fading into deep indigo-umber edges, subtle floating dust motes and embers, rich hand-painted mineral dyes in saffron, crimson, emerald, and gold, theatrical Indian epic storytelling aesthetic, no 3D CGI, no modern anime. Chapter 5 (The Uninvited Yagna, Pathos / Foreboding). Sati stepping past royal Nandi into Daksha's cold pavilion where every god has an offering except Mahadeva. Center backlight #E09F3E, edge vignette #2B1B17. 16:9 widescreen theatrical framing.",
+    "i2v_motion_prompt": "Flat-plane 2D shadow-puppet motion only: subtle brass pin-joint pivots, gentle breathing sway, flickering oil-lamp screen backlight, slow parallax push-in 1.0x to 1.08x, drifting golden dust motes and embers, no 3D camera orbit."
+  },
+  {
+    "shot_id": "C06_S01",
+    "chapter": 6,
+    "timecode": "685.67s - 731.98s",
+    "center_backlight": "#D62828",
+    "edge_vignette": "#14080E",
+    "audio_bed_cue": "Bansuri fading into roaring low drone",
+    "image_prompt": "Traditional Andhra Tholu Bommalata leather shadow puppet theatre art style, translucent stained goatskin leather silhouette puppets with intricate perforated filigree patterns and ornate traditional jewelry, visible brass pin-joints at shoulders, elbows, wrists, and neck, backlit stretched cotton screen with warm golden-amber radial glow fading into deep indigo-umber edges, subtle floating dust motes and embers, rich hand-painted mineral dyes in saffron, crimson, emerald, and gold, theatrical Indian epic storytelling aesthetic, no 3D CGI, no modern anime. Chapter 6 (Yogagni Sacrifice, Sacrifice / Climax). Soft amber shifting toward crimson ember; furious Sati confronting cold Daksha in stark shadow-puppet silhouette contrast. Center backlight #D62828, edge vignette #14080E. 16:9 widescreen theatrical framing.",
+    "i2v_motion_prompt": "Flat-plane 2D shadow-puppet motion only: subtle brass pin-joint pivots, gentle breathing sway, flickering oil-lamp screen backlight, slow parallax push-in 1.0x to 1.08x, drifting golden dust motes and embers, no 3D camera orbit."
+  },
+  {
+    "shot_id": "C06_S02",
+    "chapter": 6,
+    "timecode": "731.98s - 780.24s",
+    "center_backlight": "#D62828",
+    "edge_vignette": "#14080E",
+    "audio_bed_cue": "Bansuri fading into roaring low drone",
+    "image_prompt": "Traditional Andhra Tholu Bommalata leather shadow puppet theatre art style, translucent stained goatskin leather silhouette puppets with intricate perforated filigree patterns and ornate traditional jewelry, visible brass pin-joints at shoulders, elbows, wrists, and neck, backlit stretched cotton screen with warm golden-amber radial glow fading into deep indigo-umber edges, subtle floating dust motes and embers, rich hand-painted mineral dyes in saffron, crimson, emerald, and gold, theatrical Indian epic storytelling aesthetic, no 3D CGI, no modern anime. Chapter 6 (Yogagni Sacrifice, Sacrifice / Climax). Centered backlit Devi Sati draped in translucent veil, golden-crimson Yogagni flames ascending purely from within her meditative yogic focus. Center backlight #D62828, edge vignette #14080E. 16:9 widescreen theatrical framing.",
+    "i2v_motion_prompt": "Flat-plane 2D shadow-puppet motion only: subtle brass pin-joint pivots, gentle breathing sway, flickering oil-lamp screen backlight, slow parallax push-in 1.0x to 1.08x, drifting golden dust motes and embers, no 3D camera orbit."
+  },
+  {
+    "shot_id": "C06_S03",
+    "chapter": 6,
+    "timecode": "780.24s - 827.18s",
+    "center_backlight": "#D62828",
+    "edge_vignette": "#14080E",
+    "audio_bed_cue": "Bansuri fading into roaring low drone",
+    "image_prompt": "Traditional Andhra Tholu Bommalata leather shadow puppet theatre art style, translucent stained goatskin leather silhouette puppets with intricate perforated filigree patterns and ornate traditional jewelry, visible brass pin-joints at shoulders, elbows, wrists, and neck, backlit stretched cotton screen with warm golden-amber radial glow fading into deep indigo-umber edges, subtle floating dust motes and embers, rich hand-painted mineral dyes in saffron, crimson, emerald, and gold, theatrical Indian epic storytelling aesthetic, no 3D CGI, no modern anime. Chapter 6 (Yogagni Sacrifice, Sacrifice / Climax). Crimson-black backlit hall illuminated by rising Yogagni embers as horrified Daksha recoils and fleeing ganas race toward Kailash. Center backlight #D62828, edge vignette #14080E. 16:9 widescreen theatrical framing.",
+    "i2v_motion_prompt": "Flat-plane 2D shadow-puppet motion only: subtle brass pin-joint pivots, gentle breathing sway, flickering oil-lamp screen backlight, slow parallax push-in 1.0x to 1.08x, drifting golden dust motes and embers, no 3D camera orbit."
+  },
+  {
+    "shot_id": "C07_S01",
+    "chapter": 7,
+    "timecode": "827.18s - 873.66s",
+    "center_backlight": "#D62828",
+    "edge_vignette": "#14080E",
+    "audio_bed_cue": "Intense pakhawaj / mridangam + brass swells",
+    "image_prompt": "Traditional Andhra Tholu Bommalata leather shadow puppet theatre art style, translucent stained goatskin leather silhouette puppets with intricate perforated filigree patterns and ornate traditional jewelry, visible brass pin-joints at shoulders, elbows, wrists, and neck, backlit stretched cotton screen with warm golden-amber radial glow fading into deep indigo-umber edges, subtle floating dust motes and embers, rich hand-painted mineral dyes in saffron, crimson, emerald, and gold, theatrical Indian epic storytelling aesthetic, no 3D CGI, no modern anime. Chapter 7 (Wrath of Virabhadra, Cosmic Wrath). Crimson eclipse backlight; towering furious Mahadeva tearing a glowing lock of jata releasing seismic crimson-gold lightning. Center backlight #D62828, edge vignette #14080E. 16:9 widescreen theatrical framing.",
+    "i2v_motion_prompt": "Flat-plane 2D shadow-puppet motion only: subtle brass pin-joint pivots, gentle breathing sway, flickering oil-lamp screen backlight, slow parallax push-in 1.0x to 1.08x, drifting golden dust motes and embers, no 3D camera orbit."
+  },
+  {
+    "shot_id": "C07_S02",
+    "chapter": 7,
+    "timecode": "873.66s - 918.92s",
+    "center_backlight": "#D62828",
+    "edge_vignette": "#14080E",
+    "audio_bed_cue": "Intense pakhawaj / mridangam + brass swells",
+    "image_prompt": "Traditional Andhra Tholu Bommalata leather shadow puppet theatre art style, translucent stained goatskin leather silhouette puppets with intricate perforated filigree patterns and ornate traditional jewelry, visible brass pin-joints at shoulders, elbows, wrists, and neck, backlit stretched cotton screen with warm golden-amber radial glow fading into deep indigo-umber edges, subtle floating dust motes and embers, rich hand-painted mineral dyes in saffron, crimson, emerald, and gold, theatrical Indian epic storytelling aesthetic, no 3D CGI, no modern anime. Chapter 7 (Wrath of Virabhadra, Cosmic Wrath). Monumental multi-armed Virabhadra and fierce Mahakali rising side-by-side against cracked crimson ember sky and ringed eclipse sun. Center backlight #D62828, edge vignette #14080E. 16:9 widescreen theatrical framing.",
+    "i2v_motion_prompt": "Flat-plane 2D shadow-puppet motion only: subtle brass pin-joint pivots, gentle breathing sway, flickering oil-lamp screen backlight, slow parallax push-in 1.0x to 1.08x, drifting golden dust motes and embers, no 3D camera orbit."
+  },
+  {
+    "shot_id": "C07_S03",
+    "chapter": 7,
+    "timecode": "918.92s - 964.23s",
+    "center_backlight": "#D62828",
+    "edge_vignette": "#14080E",
+    "audio_bed_cue": "Intense pakhawaj / mridangam + brass swells",
+    "image_prompt": "Traditional Andhra Tholu Bommalata leather shadow puppet theatre art style, translucent stained goatskin leather silhouette puppets with intricate perforated filigree patterns and ornate traditional jewelry, visible brass pin-joints at shoulders, elbows, wrists, and neck, backlit stretched cotton screen with warm golden-amber radial glow fading into deep indigo-umber edges, subtle floating dust motes and embers, rich hand-painted mineral dyes in saffron, crimson, emerald, and gold, theatrical Indian epic storytelling aesthetic, no 3D CGI, no modern anime. Chapter 7 (Wrath of Virabhadra, Cosmic Wrath). Virabhadra confronting terrified Daksha amidst exploding golden-crimson embers as his head is offered into the ruined yagna fire. Center backlight #D62828, edge vignette #14080E. 16:9 widescreen theatrical framing.",
+    "i2v_motion_prompt": "Flat-plane 2D shadow-puppet motion only: subtle brass pin-joint pivots, gentle breathing sway, flickering oil-lamp screen backlight, slow parallax push-in 1.0x to 1.08x, drifting golden dust motes and embers, no 3D camera orbit."
+  },
+  {
+    "shot_id": "C08_S01",
+    "chapter": 8,
+    "timecode": "964.23s - 1001.01s",
+    "center_backlight": "#F6C453",
+    "edge_vignette": "#1B263B",
+    "audio_bed_cue": "Warm veena + gentle flute",
+    "image_prompt": "Traditional Andhra Tholu Bommalata leather shadow puppet theatre art style, translucent stained goatskin leather silhouette puppets with intricate perforated filigree patterns and ornate traditional jewelry, visible brass pin-joints at shoulders, elbows, wrists, and neck, backlit stretched cotton screen with warm golden-amber radial glow fading into deep indigo-umber edges, subtle floating dust motes and embers, rich hand-painted mineral dyes in saffron, crimson, emerald, and gold, theatrical Indian epic storytelling aesthetic, no 3D CGI, no modern anime. Chapter 8 (The Goat Head, Calm / Mercy). Warm gold-indigo Kailash backlight; serene Mahadeva seated beneath a sweeping banyan tree canopy with hanging aerial roots, saluting Sri Maha Vishnu. Center backlight #F6C453, edge vignette #1B263B. 16:9 widescreen theatrical framing.",
+    "i2v_motion_prompt": "Flat-plane 2D shadow-puppet motion only: subtle brass pin-joint pivots, gentle breathing sway, flickering oil-lamp screen backlight, slow parallax push-in 1.0x to 1.08x, drifting golden dust motes and embers, no 3D camera orbit."
+  },
+  {
+    "shot_id": "C08_S02",
+    "chapter": 8,
+    "timecode": "1001.01s - 1038.69s",
+    "center_backlight": "#F6C453",
+    "edge_vignette": "#1B263B",
+    "audio_bed_cue": "Warm veena + gentle flute",
+    "image_prompt": "Traditional Andhra Tholu Bommalata leather shadow puppet theatre art style, translucent stained goatskin leather silhouette puppets with intricate perforated filigree patterns and ornate traditional jewelry, visible brass pin-joints at shoulders, elbows, wrists, and neck, backlit stretched cotton screen with warm golden-amber radial glow fading into deep indigo-umber edges, subtle floating dust motes and embers, rich hand-painted mineral dyes in saffron, crimson, emerald, and gold, theatrical Indian epic storytelling aesthetic, no 3D CGI, no modern anime. Chapter 8 (The Goat Head, Calm / Mercy). Merciful Mahadeva blessing the revived goat-headed Daksha fulfilling Nandishvara's curse in calm golden light. Center backlight #F6C453, edge vignette #1B263B. 16:9 widescreen theatrical framing.",
+    "i2v_motion_prompt": "Flat-plane 2D shadow-puppet motion only: subtle brass pin-joint pivots, gentle breathing sway, flickering oil-lamp screen backlight, slow parallax push-in 1.0x to 1.08x, drifting golden dust motes and embers, no 3D camera orbit."
+  },
+  {
+    "shot_id": "C09_S01",
+    "chapter": 9,
+    "timecode": "1038.69s - 1072.23s",
+    "center_backlight": "#4EA8DE",
+    "edge_vignette": "#0D1B2A",
+    "audio_bed_cue": "Solo mourning bansuri + echoing tanpura",
+    "image_prompt": "Traditional Andhra Tholu Bommalata leather shadow puppet theatre art style, translucent stained goatskin leather silhouette puppets with intricate perforated filigree patterns and ornate traditional jewelry, visible brass pin-joints at shoulders, elbows, wrists, and neck, backlit stretched cotton screen with warm golden-amber radial glow fading into deep indigo-umber edges, subtle floating dust motes and embers, rich hand-painted mineral dyes in saffron, crimson, emerald, and gold, theatrical Indian epic storytelling aesthetic, no 3D CGI, no modern anime. Chapter 9 (Garland of Bones, Grief / Rebirth Hook). Snowy cyan backlit Himalayan peaks under a deep midnight starfield; solitary mourning Mahadeva entering deep snow samadhi. Center backlight #4EA8DE, edge vignette #0D1B2A. 16:9 widescreen theatrical framing.",
+    "i2v_motion_prompt": "Flat-plane 2D shadow-puppet motion only: subtle brass pin-joint pivots, gentle breathing sway, flickering oil-lamp screen backlight, slow parallax push-in 1.0x to 1.08x, drifting golden dust motes and embers, no 3D camera orbit."
+  },
+  {
+    "shot_id": "C09_S02",
+    "chapter": 9,
+    "timecode": "1072.23s - 1104.38s",
+    "center_backlight": "#4EA8DE",
+    "edge_vignette": "#0D1B2A",
+    "audio_bed_cue": "Solo mourning bansuri + echoing tanpura",
+    "image_prompt": "Traditional Andhra Tholu Bommalata leather shadow puppet theatre art style, translucent stained goatskin leather silhouette puppets with intricate perforated filigree patterns and ornate traditional jewelry, visible brass pin-joints at shoulders, elbows, wrists, and neck, backlit stretched cotton screen with warm golden-amber radial glow fading into deep indigo-umber edges, subtle floating dust motes and embers, rich hand-painted mineral dyes in saffron, crimson, emerald, and gold, theatrical Indian epic storytelling aesthetic, no 3D CGI, no modern anime. Chapter 9 (Garland of Bones, Grief / Rebirth Hook). Shiva in deep Himalayan meditation on the left; distant luminous golden-cyan silhouette of rebirth Parvati glowing on the high ridge — Part 2 hook. Center backlight #4EA8DE, edge vignette #0D1B2A. 16:9 widescreen theatrical framing.",
+    "i2v_motion_prompt": "Flat-plane 2D shadow-puppet motion only: subtle brass pin-joint pivots, gentle breathing sway, flickering oil-lamp screen backlight, slow parallax push-in 1.0x to 1.08x, drifting golden dust motes and embers, no 3D camera orbit."
+  }
+]

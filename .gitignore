@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+sati_saga/cache/
+sati_saga/voiceover/
+sati_saga/audio/
+*.wav
+*.tmp.mp4

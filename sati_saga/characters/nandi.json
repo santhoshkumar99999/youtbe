@@ -1,0 +1,55 @@
+{
+  "id": "nandi",
+  "name": "Nandishvara",
+  "appearance": "Traditional Andhra Tholu Bommalata shadow puppet of Nandishvara",
+  "skin": "e0a55a",
+  "palette": {
+    "cloth": "b82424",
+    "sash": "f6c453",
+    "metal": "d4a853",
+    "hair": "1b111c"
+  },
+  "scale": 0.95,
+  "layers": [
+    {
+      "file": "puppets/nandi.png",
+      "at": [
+        0,
+        330
+      ],
+      "pivot": [
+        270,
+        390
+      ],
+      "scale": 1.0,
+      "keys": {
+        "*": [
+          [
+            0.0,
+            0,
+            0,
+            -1.2,
+            1.0,
+            1.0
+          ],
+          [
+            0.5,
+            0,
+            -6,
+            1.2,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            0,
+            0,
+            -1.2,
+            1.0,
+            1.0
+          ]
+        ]
+      }
+    }
+  ]
+}

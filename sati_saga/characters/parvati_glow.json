@@ -1,0 +1,55 @@
+{
+  "id": "parvati_glow",
+  "name": "Adi Shakti / Parvati",
+  "appearance": "Traditional Andhra Tholu Bommalata shadow puppet of Adi Shakti / Parvati",
+  "skin": "e0a55a",
+  "palette": {
+    "cloth": "b82424",
+    "sash": "f6c453",
+    "metal": "d4a853",
+    "hair": "1b111c"
+  },
+  "scale": 0.92,
+  "layers": [
+    {
+      "file": "puppets/parvati_glow.png",
+      "at": [
+        0,
+        330
+      ],
+      "pivot": [
+        260,
+        610
+      ],
+      "scale": 1.0,
+      "keys": {
+        "*": [
+          [
+            0.0,
+            0,
+            0,
+            -1.2,
+            1.0,
+            1.0
+          ],
+          [
+            0.5,
+            0,
+            -6,
+            1.2,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            0,
+            0,
+            -1.2,
+            1.0,
+            1.0
+          ]
+        ]
+      }
+    }
+  ]
+}

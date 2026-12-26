@@ -1,0 +1,2155 @@
+{
+  "title": "శివ–శక్తి భాగం 1 | సతీదేవి గాథ (Shiva-Shakti Part 1 | The Sati Saga)",
+  "language": "te",
+  "format": "landscape",
+  "fps": 30,
+  "codec": "h264",
+  "style": "leather",
+  "voice": true,
+  "ambience": true,
+  "edition": 2,
+  "master_style_prefix": "Traditional Andhra Tholu Bommalata leather shadow puppet theatre art style, translucent stained goatskin leather silhouette puppets with intricate perforated filigree patterns and ornate traditional jewelry, visible brass pin-joints at shoulders, elbows, wrists, and neck, backlit stretched cotton screen with warm golden-amber radial glow fading into deep indigo-umber edges, subtle floating dust motes and embers, rich hand-painted mineral dyes in saffron, crimson, emerald, and gold, theatrical Indian epic storytelling aesthetic, no 3D CGI, no modern anime.",
+  "total_duration_s": 1104.376,
+  "shots": [
+    {
+      "scene_id": "CH01",
+      "shot_id": "C01_S01",
+      "chapter": 1,
+      "chapter_title_te": "అధ్యాయం 1 • రెండు హెచ్చరికలు",
+      "chapter_title_en": "Two Warnings",
+      "mood": "Divine / Prophecy",
+      "center_hex": "#F6C453",
+      "edge_hex": "#1B263B",
+      "bg_file": "bg/bg_ch01.png",
+      "start": 0.0,
+      "end": 52.786,
+      "duration": 52.786,
+      "narration": "పుట్టకముందే సతీదేవి తన తండ్రి దక్షుడికి ఒక నిజం చెప్పింది తాను ఏ రోజు ఆయనను విడిచి వెళ్ళిపోతుందో ముందే హెచ్చరించింది శివ శక్తి మొదటి భాగం సతీదేవి గాథ మహాదేవుడు ఎన్నడూ వివాహం చేసుకోవాలని కోరుకోలేదు మన్మథుడి బాణాలు కూడా ఆయన మనసును తాకలేకపోయాయి అప్పుడు శ్రీమహావిష్ణువు అన్నాడు శివుడి మనసును గెలవగలిగేది కేవలం ఆదిశక్తి మాత్రమే . ఆమెను కూతురుగా పొందడానికి బ్రహ్మదేవుడి కుమారుడైన దక్ష ప్రజాపతి క్షీరసాగర తీరంలో మూడు వేల దివ్య సంవత్సరాలు ఘోర తపస్సు చేశాడు చివరకు ఆదిశక్తి ప్రత్యక్షమైంది నేను",
+      "dialogue": "",
+      "characters": [
+        "daksha",
+        "parvati_glow"
+      ],
+      "action": "gesture",
+      "expression": "calm",
+      "environment": "temple",
+      "camera": {
+        "angle": "medium",
+        "movement": "push",
+        "from": [
+          960,
+          540,
+          1.0
+        ],
+        "to": [
+          960,
+          520,
+          1.07
+        ],
+        "stop": 1.0,
+        "ease": "smooth"
+      },
+      "lighting": "divine",
+      "palette": "divine",
+      "effects": [
+        {
+          "name": "gold",
+          "x": 1240,
+          "y": 540,
+          "count": 40
+        }
+      ],
+      "sound": "conch",
+      "transition": "cross_dissolve",
+      "objective": "Daksha praying by ocean as luminous Adi Shakti appears",
+      "blocking": {
+        "daksha": {
+          "x": 620,
+          "y": 825,
+          "facing": 1,
+          "scale": 1.0
+        },
+        "parvati_glow": {
+          "x": 1240,
+          "y": 790,
+          "facing": -1,
+          "scale": 1.06
+        }
+      },
+      "underlay": [
+        {
+          "file": "bg/bg_ch01.png",
+          "at": [
+            0,
+            0
+          ],
+          "pivot": [
+            0,
+            0
+          ],
+          "depth": 0.25,
+          "scale": 1.0
+        }
+      ],
+      "overlay": []
+    },
+    {
+      "scene_id": "CH01",
+      "shot_id": "C01_S02",
+      "chapter": 1,
+      "chapter_title_te": "అధ్యాయం 1 • రెండు హెచ్చరికలు",
+      "chapter_title_en": "Two Warnings",
+      "mood": "Divine / Prophecy",
+      "center_hex": "#F6C453",
+      "edge_hex": "#1B263B",
+      "bg_file": "bg/bg_ch01.png",
+      "start": 52.786,
+      "end": 107.16,
+      "duration": 54.374,
+      "narration": "నీ కూతురుగా జన్మిస్తాను కానీ ఏ రోజు నువ్వు నన్ను అవమానిస్తావో అదే రోజు ఈ శరీరాన్ని త్యజిస్తాను . సతీదేవి జన్మించినప్పుడు ఆకాశం నుండి పూల వర్షం కురిసింది దక్షుడు మొదటిసారి ఆమెను ఒడిలో తీసుకున్నప్పుడు ఆ పసిపాప మెల్లగా గుసగుసలాడింది నీ కోరిక నెరవేరింది . చిన్నప్పటి ఆటల్లో కూడా సతి ప్రతిరోజూ శివుడి బొమ్మలే గీసేది పెద్దయ్యాక పరమశివుడి కోసం ఏడాది పాటు కఠినమైన నందా వ్రతం ఆచరించింది మాఘమాసపు చలి రాత్రుల్లో తడి బట్టలతో నదీ తీరంలో జాగరణ జ్యేష్ఠమాసపు ఎండలో నెలంతా నిరాహార దీక్ష దేవతలందరూ శివుడి వద్దకు వెళ్లి వేడుకున్నారు శివుడు వివాహం ఒక బంధనం అన్నాడు",
+      "dialogue": "",
+      "characters": [
+        "sati",
+        "shiva"
+      ],
+      "action": "gesture",
+      "expression": "calm",
+      "environment": "temple",
+      "camera": {
+        "angle": "medium",
+        "movement": "pull",
+        "from": [
+          940,
+          525,
+          1.06
+        ],
+        "to": [
+          980,
+          535,
+          1.01
+        ],
+        "stop": 1.0,
+        "ease": "smooth"
+      },
+      "lighting": "divine",
+      "palette": "divine",
+      "effects": [
+        {
+          "name": "petals",
+          "x": 960,
+          "y": 140,
+          "count": 32
+        }
+      ],
+      "sound": "bell",
+      "transition": "cross_dissolve",
+      "objective": "Sati performing Nanda Vrata vigil; Shiva appearing under crescent moon",
+      "blocking": {
+        "sati": {
+          "x": 700,
+          "y": 815,
+          "facing": 1,
+          "scale": 0.94
+        },
+        "shiva": {
+          "x": 1210,
+          "y": 815,
+          "facing": -1,
+          "scale": 1.04
+        }
+      },
+      "underlay": [
+        {
+          "file": "bg/bg_ch01.png",
+          "at": [
+            0,
+            0
+          ],
+          "pivot": [
+            0,
+            0
+          ],
+          "depth": 0.25,
+          "scale": 1.0
+        }
+      ],
+      "overlay": []
+    },
+    {
+      "scene_id": "CH01",
+      "shot_id": "C01_S03",
+      "chapter": 1,
+      "chapter_title_te": "అధ్యాయం 1 • రెండు హెచ్చరికలు",
+      "chapter_title_en": "Two Warnings",
+      "mood": "Divine / Prophecy",
+      "center_hex": "#F6C453",
+      "edge_hex": "#1B263B",
+      "bg_file": "bg/bg_ch01.png",
+      "start": 107.16,
+      "end": 162.032,
+      "duration": 54.872,
+      "narration": "అయినా ఒప్పుకున్నాడు కానీ ఒకే ఒక షరతుపై ఏ రోజు ఆమె నా మాటపై సందేహం పడుతుందో అదే రోజు నేను ఆమెను త్యజిస్తాను . వ్రతం పూర్తయిన నవమి రోజున స్వయంగా మహాదేవుడే సతి ముందు ప్రత్యక్షమయ్యాడు వరం కోరుకో అన్నాడు సతి సిగ్గుపడుతూ నాకు అలాంటి భర్త అని అనబోతుండగానే శివుడు మధ్యలోనే అడ్డుకుని అన్నాడు నా భార్యగా మారు . సతి శివుడిని పొందింది కానీ ఇప్పుడు ఆమె జీవితంపై రెండు హెచ్చరికలు వేలాడుతున్నాయి ఒకటి తండ్రికి ఆమె స్వయంగా ఇచ్చినది మరొకటి శివుడు ఆమెకు ఎన్నడూ చెప్పనిది ఆ రెండూ ఒక్కొక్కటిగా నిజం కాబోతున్నాయి",
+      "dialogue": "",
+      "characters": [
+        "vishnu",
+        "shiva",
+        "sati"
+      ],
+      "action": "hold",
+      "expression": "calm",
+      "environment": "temple",
+      "camera": {
+        "angle": "wide",
+        "movement": "push",
+        "from": [
+          960,
+          540,
+          1.0
+        ],
+        "to": [
+          960,
+          520,
+          1.07
+        ],
+        "stop": 1.0,
+        "ease": "smooth"
+      },
+      "lighting": "divine",
+      "palette": "divine",
+      "effects": [
+        {
+          "name": "gold",
+          "x": 960,
+          "y": 520,
+          "count": 35
+        }
+      ],
+      "sound": "wind",
+      "transition": "fade",
+      "objective": "Two warnings hanging silently over the sacred union",
+      "blocking": {
+        "vishnu": {
+          "x": 450,
+          "y": 820,
+          "facing": 1,
+          "scale": 0.95
+        },
+        "shiva": {
+          "x": 980,
+          "y": 815,
+          "facing": -1,
+          "scale": 1.02
+        },
+        "sati": {
+          "x": 1420,
+          "y": 820,
+          "facing": -1,
+          "scale": 0.94
+        }
+      },
+      "underlay": [
+        {
+          "file": "bg/bg_ch01.png",
+          "at": [
+            0,
+            0
+          ],
+          "pivot": [
+            0,
+            0
+          ],
+          "depth": 0.25,
+          "scale": 1.0
+        }
+      ],
+      "overlay": []
+    },
+    {
+      "scene_id": "CH02",
+      "shot_id": "C02_S01",
+      "chapter": 2,
+      "chapter_title_te": "అధ్యాయం 2 • శివ–సతి వివాహం",
+      "chapter_title_en": "Shiva-Sati Wedding",
+      "mood": "Celebration / Romance",
+      "center_hex": "#F6C453",
+      "edge_hex": "#2B1B17",
+      "bg_file": "bg/bg_ch02.png",
+      "start": 162.032,
+      "end": 209.383,
+      "duration": 47.351,
+      "narration": "నా చేతిని మా తండ్రిని అడిగి స్వీకరించండి అని సతి చెప్పింది మహా యోగి అయిన శివుడు మొదటిసారి వ్యాకులపడ్డాడు సతి ఎక్కడ ఉంది అని గణాలను మళ్లీ మళ్లీ అడుగుతూనే ఉన్నాడు దక్షుడు చేతులు జోడించి అలాగే కానివ్వండి అలాగే కానివ్వండి అన్నాడు చైత్ర త్రయోదశి నాడు శివుడి పెళ్లి ఊరేగింపు బయలుదేరింది విష్ణువు గరుడునిపై శివుడు తన నందిపై కదిలారు మహాదేవుడు సంకల్పించగానే ఆయన మెడలోని సర్పాలు పులిచర్మం జటలు నెలవంక అన్నీ దివ్య వివాహ ఆభరణాలుగా మారిపోయాయి దక్షుడు అత్యంత",
+      "dialogue": "",
+      "characters": [
+        "shiva",
+        "nandi",
+        "vishnu"
+      ],
+      "action": "gesture",
+      "expression": "calm",
+      "environment": "temple",
+      "camera": {
+        "angle": "wide",
+        "movement": "push",
+        "from": [
+          960,
+          540,
+          1.0
+        ],
+        "to": [
+          960,
+          520,
+          1.07
+        ],
+        "stop": 1.0,
+        "ease": "smooth"
+      },
+      "lighting": "sunrise",
+      "palette": "sunrise",
+      "effects": [
+        {
+          "name": "petals",
+          "x": 960,
+          "y": 150,
+          "count": 38
+        }
+      ],
+      "sound": "conch",
+      "transition": "cross_dissolve",
+      "objective": "Shiva's celestial wedding procession on Nandi",
+      "blocking": {
+        "nandi": {
+          "x": 740,
+          "y": 845,
+          "facing": 1,
+          "scale": 1.02
+        },
+        "shiva": {
+          "x": 740,
+          "y": 715,
+          "facing": 1,
+          "scale": 0.92
+        },
+        "vishnu": {
+          "x": 1340,
+          "y": 815,
+          "facing": -1,
+          "scale": 0.98
+        }
+      },
+      "underlay": [
+        {
+          "file": "bg/bg_ch02.png",
+          "at": [
+            0,
+            0
+          ],
+          "pivot": [
+            0,
+            0
+          ],
+          "depth": 0.25,
+          "scale": 1.0
+        }
+      ],
+      "overlay": []
+    },
+    {
+      "scene_id": "CH02",
+      "shot_id": "C02_S02",
+      "chapter": 2,
+      "chapter_title_te": "అధ్యాయం 2 • శివ–సతి వివాహం",
+      "chapter_title_en": "Shiva-Sati Wedding",
+      "mood": "Celebration / Romance",
+      "center_hex": "#F6C453",
+      "edge_hex": "#2B1B17",
+      "bg_file": "bg/bg_ch02.png",
+      "start": 209.383,
+      "end": 257.617,
+      "duration": 48.234,
+      "narration": "గౌరవంతో స్వాగతం పలికాడు బ్రహ్మదేవుడు స్వయంగా వివాహం జరిపించాడు ముందు ముందు శివుడిని ఘోరంగా అవమానించబోయే అదే దక్షుడు ఒకప్పుడు సంతోషంగా తన కూతురిని ఆయన చేతిలో పెట్టాడు అప్పగింతల వేళ కూతురు అల్లుడితో కలిసి ఎంతో దూరం నడుస్తూ వెళ్ళాడు కైలాసంలో శివుడు తన చేతులతోనే అడవి పూల మాలలు అల్లేవాడు సతి చెవిపోగులను సరిదిద్దేవాడు పాదాలకు పారాణి రాసేవాడు అప్పుడప్పుడు వెనుక నుండి వచ్చి ఆమె కళ్ళు మూసి చెప్పు ఎవరో అని ఆటపట్టించేవాడు వర్షాకాలం వచ్చింది సతి అన్నది కొంగలకు",
+      "dialogue": "",
+      "characters": [
+        "shiva",
+        "sati",
+        "daksha"
+      ],
+      "action": "gesture",
+      "expression": "calm",
+      "environment": "temple",
+      "camera": {
+        "angle": "wide",
+        "movement": "pull",
+        "from": [
+          940,
+          525,
+          1.06
+        ],
+        "to": [
+          980,
+          535,
+          1.01
+        ],
+        "stop": 1.0,
+        "ease": "smooth"
+      },
+      "lighting": "sunrise",
+      "palette": "sunrise",
+      "effects": [
+        {
+          "name": "gold",
+          "x": 1070,
+          "y": 540,
+          "count": 42
+        }
+      ],
+      "sound": "bell",
+      "transition": "cross_dissolve",
+      "objective": "Sacred wedding before the backlit agni altar",
+      "blocking": {
+        "daksha": {
+          "x": 450,
+          "y": 820,
+          "facing": 1,
+          "scale": 0.95
+        },
+        "shiva": {
+          "x": 900,
+          "y": 815,
+          "facing": 1,
+          "scale": 1.02
+        },
+        "sati": {
+          "x": 1240,
+          "y": 820,
+          "facing": -1,
+          "scale": 0.95
+        }
+      },
+      "underlay": [
+        {
+          "file": "bg/bg_ch02.png",
+          "at": [
+            0,
+            0
+          ],
+          "pivot": [
+            0,
+            0
+          ],
+          "depth": 0.25,
+          "scale": 1.0
+        }
+      ],
+      "overlay": []
+    },
+    {
+      "scene_id": "CH02",
+      "shot_id": "C02_S03",
+      "chapter": 2,
+      "chapter_title_te": "అధ్యాయం 2 • శివ–సతి వివాహం",
+      "chapter_title_en": "Shiva-Sati Wedding",
+      "mood": "Celebration / Romance",
+      "center_hex": "#F6C453",
+      "edge_hex": "#2B1B17",
+      "bg_file": "bg/bg_ch02.png",
+      "start": 257.617,
+      "end": 307.744,
+      "duration": 50.127,
+      "narration": "గూళ్ళు ఉన్నాయి నెమళ్ళకు కాకులకు కూడా ఉన్నాయి మనకు మాత్రమే ఇల్లు లేదు . శివుడు చిరునవ్వు నవ్వి ఆమెను మేఘాలకు ఆవల ఉన్న శిఖరానికి తీసుకువెళ్ళాడు ఇక్కడికి మేఘాలు ఎన్నడూ చేరలేవు . పదివేల దివ్య సంవత్సరాలు గడిచిపోయాయి శివుడికి యజ్ఞం గుర్తులేదు వేదం గుర్తులేదు తపస్సు గుర్తులేదు కేవలం సతి మాత్రమే కానీ ఒకరోజు నందిపై విహరిస్తూ వారు దండకారణ్యానికి చేరుకున్నారు అక్కడ ఒక యువరాజు తన భార్య కోసం కన్నీరు పెట్టుకుంటున్నాడు మహాదేవుడు తలవంచి ఆ యువరాజుకు ప్రణామం చేశాడు ఆ క్షణమే సతీదేవి మనసులో మొదటి సందేహం మొలకెత్తింది",
+      "dialogue": "",
+      "characters": [
+        "shiva",
+        "sati"
+      ],
+      "action": "hold",
+      "expression": "calm",
+      "environment": "temple",
+      "camera": {
+        "angle": "medium",
+        "movement": "push",
+        "from": [
+          960,
+          540,
+          1.0
+        ],
+        "to": [
+          960,
+          520,
+          1.07
+        ],
+        "stop": 1.0,
+        "ease": "smooth"
+      },
+      "lighting": "sunrise",
+      "palette": "sunrise",
+      "effects": [
+        {
+          "name": "mist",
+          "x": 960,
+          "y": 760,
+          "count": 20
+        }
+      ],
+      "sound": "wind",
+      "transition": "fade",
+      "objective": "Blissful ten thousand divine years on Kailash above clouds",
+      "blocking": {
+        "shiva": {
+          "x": 790,
+          "y": 815,
+          "facing": 1,
+          "scale": 1.02
+        },
+        "sati": {
+          "x": 1150,
+          "y": 820,
+          "facing": -1,
+          "scale": 0.95
+        }
+      },
+      "underlay": [
+        {
+          "file": "bg/bg_ch02.png",
+          "at": [
+            0,
+            0
+          ],
+          "pivot": [
+            0,
+            0
+          ],
+          "depth": 0.25,
+          "scale": 1.0
+        }
+      ],
+      "overlay": []
+    },
+    {
+      "scene_id": "CH03",
+      "shot_id": "C03_S01",
+      "chapter": 3,
+      "chapter_title_te": "అధ్యాయం 3 • సీతాదేవి రూపం",
+      "chapter_title_en": "The Form of Sita",
+      "mood": "Mystery / Doubt",
+      "center_hex": "#4EA8DE",
+      "edge_hex": "#0D1B2A",
+      "bg_file": "bg/bg_ch03.png",
+      "start": 307.744,
+      "end": 345.991,
+      "duration": 38.247,
+      "narration": "సతి ఆశ్చర్యపోయింది మీరు ముల్లోకాల అధిపతి అలాంటిది దుఃఖంలో ఉన్న ఒక సాధారణ యువరాజుకు నమస్కరించడమా శివుడు ప్రశాంతంగా చెప్పాడు ఆయన శ్రీమహావిష్ణువు పూర్ణావతారం . కానీ సతికి నమ్మకం కలగలేదు శివుడు చిరునవ్వుతో అన్నాడు అయితే వెళ్ళి నువ్వే స్వయంగా పరీక్షించి చూడు . సతీదేవి సీతాదేవి రూపం ధరించి శ్రీరాముడి ముందు నిలబడింది శ్రీరాముడు ఒక్క క్షణంలోనే గుర్తుపట్టాడు చిరునవ్వుతో చేతులు జోడించి అన్నాడు",
+      "dialogue": "",
+      "characters": [
+        "shiva",
+        "sati",
+        "rama"
+      ],
+      "action": "gesture",
+      "expression": "grief",
+      "environment": "forest",
+      "camera": {
+        "angle": "wide",
+        "movement": "push",
+        "from": [
+          960,
+          540,
+          1.0
+        ],
+        "to": [
+          960,
+          520,
+          1.07
+        ],
+        "stop": 1.0,
+        "ease": "smooth"
+      },
+      "lighting": "moonlight",
+      "palette": "moonlight",
+      "effects": [
+        {
+          "name": "mist",
+          "x": 960,
+          "y": 750,
+          "count": 24
+        }
+      ],
+      "sound": "forest",
+      "transition": "cross_dissolve",
+      "objective": "Dandaka forest — Shiva bows to grieving prince Rama",
+      "blocking": {
+        "shiva": {
+          "x": 520,
+          "y": 820,
+          "facing": 1,
+          "scale": 1.0
+        },
+        "sati": {
+          "x": 850,
+          "y": 825,
+          "facing": 1,
+          "scale": 0.92
+        },
+        "rama": {
+          "x": 1390,
+          "y": 820,
+          "facing": -1,
+          "scale": 0.98
+        }
+      },
+      "underlay": [
+        {
+          "file": "bg/bg_ch03.png",
+          "at": [
+            0,
+            0
+          ],
+          "pivot": [
+            0,
+            0
+          ],
+          "depth": 0.25,
+          "scale": 1.0
+        }
+      ],
+      "overlay": []
+    },
+    {
+      "scene_id": "CH03",
+      "shot_id": "C03_S02",
+      "chapter": 3,
+      "chapter_title_te": "అధ్యాయం 3 • సీతాదేవి రూపం",
+      "chapter_title_en": "The Form of Sita",
+      "mood": "Mystery / Doubt",
+      "center_hex": "#4EA8DE",
+      "edge_hex": "#0D1B2A",
+      "bg_file": "bg/bg_ch03.png",
+      "start": 345.991,
+      "end": 385.829,
+      "duration": 39.838,
+      "narration": "మాతా సతీ ప్రణామం మహాదేవుడు ఎక్కడ ఉన్నారు మీరు మీ అసలు రూపాన్ని ఎందుకు విడిచిపెట్టారు సతి సిగ్గుతో కుంగిపోయింది తన రూపానికి తిరిగి వచ్చి మౌనంగా శివుడి వద్దకు చేరుకుంది శివుడు అడిగాడు పరీక్ష పూర్తయిందా సతి ఒక్క మాట కూడా బదులివ్వలేదు శివుడు కళ్ళు మూసుకుని జరిగినదంతా గ్రహించాడు ఆయనకు తన పాత షరతు గుర్తుకు వచ్చింది ఆయన పైకి ఏమీ అనలేదు కానీ మనసులోనే సతిని",
+      "dialogue": "",
+      "characters": [
+        "sati",
+        "rama"
+      ],
+      "action": "gesture",
+      "expression": "grief",
+      "environment": "forest",
+      "camera": {
+        "angle": "medium",
+        "movement": "pull",
+        "from": [
+          940,
+          525,
+          1.06
+        ],
+        "to": [
+          980,
+          535,
+          1.01
+        ],
+        "stop": 1.0,
+        "ease": "smooth"
+      },
+      "lighting": "moonlight",
+      "palette": "moonlight",
+      "effects": [
+        {
+          "name": "gold",
+          "x": 960,
+          "y": 460,
+          "count": 24
+        }
+      ],
+      "sound": "wind",
+      "transition": "cross_dissolve",
+      "objective": "Sati tests Rama in Sita's form; Rama salutes Mother Sati",
+      "blocking": {
+        "sati": {
+          "x": 680,
+          "y": 820,
+          "facing": 1,
+          "scale": 0.96
+        },
+        "rama": {
+          "x": 1240,
+          "y": 820,
+          "facing": -1,
+          "scale": 1.0
+        }
+      },
+      "underlay": [
+        {
+          "file": "bg/bg_ch03.png",
+          "at": [
+            0,
+            0
+          ],
+          "pivot": [
+            0,
+            0
+          ],
+          "depth": 0.25,
+          "scale": 1.0
+        }
+      ],
+      "overlay": []
+    },
+    {
+      "scene_id": "CH03",
+      "shot_id": "C03_S03",
+      "chapter": 3,
+      "chapter_title_te": "అధ్యాయం 3 • సీతాదేవి రూపం",
+      "chapter_title_en": "The Form of Sita",
+      "mood": "Mystery / Doubt",
+      "center_hex": "#4EA8DE",
+      "edge_hex": "#0D1B2A",
+      "bg_file": "bg/bg_ch03.png",
+      "start": 385.829,
+      "end": 428.52,
+      "duration": 42.691,
+      "narration": "భార్యగా త్యజించాడు వెంటనే ఆకాశవాణి మారుమోగింది హే పరమేశ్వరా నీవు ధన్యుడవు నీ ప్రతిజ్ఞ ధన్యమైనది . ఏమిటా ప్రతిజ్ఞ అని సతి అడిగింది శివుడు మౌనంగా ఉండిపోయాడు కానీ ధ్యానంలో సతికి నిజం తెలిసిపోయింది ఆమె వెక్కివెక్కి ఏడ్చింది శివుడు దీర్ఘ సమాధిలో నిమగ్నమయ్యాడు తిరిగి మేల్కొన్న తర్వాత సతిని ఎదురుగా కూర్చోబెట్టుకుని కథలు చెప్పాడు సతి నవ్వింది కానీ ఆ ప్రతిజ్ఞ ఇంకా అలాగే నిలిచి ఉంది",
+      "dialogue": "",
+      "characters": [
+        "shiva",
+        "sati"
+      ],
+      "action": "hold",
+      "expression": "grief",
+      "environment": "forest",
+      "camera": {
+        "angle": "medium",
+        "movement": "push",
+        "from": [
+          960,
+          540,
+          1.0
+        ],
+        "to": [
+          960,
+          520,
+          1.07
+        ],
+        "stop": 1.0,
+        "ease": "smooth"
+      },
+      "lighting": "moonlight",
+      "palette": "moonlight",
+      "effects": [
+        {
+          "name": "mist",
+          "x": 960,
+          "y": 770,
+          "count": 20
+        }
+      ],
+      "sound": "bell",
+      "transition": "fade",
+      "objective": "The silent vow fulfilled in Shiva's heart",
+      "blocking": {
+        "shiva": {
+          "x": 690,
+          "y": 815,
+          "facing": 1,
+          "scale": 1.02
+        },
+        "sati": {
+          "x": 1220,
+          "y": 820,
+          "facing": -1,
+          "scale": 0.94
+        }
+      },
+      "underlay": [
+        {
+          "file": "bg/bg_ch03.png",
+          "at": [
+            0,
+            0
+          ],
+          "pivot": [
+            0,
+            0
+          ],
+          "depth": 0.25,
+          "scale": 1.0
+        }
+      ],
+      "overlay": []
+    },
+    {
+      "scene_id": "CH04",
+      "shot_id": "C04_S01",
+      "chapter": 4,
+      "chapter_title_te": "అధ్యాయం 4 • ప్రయాగలో అవమానం",
+      "chapter_title_en": "Humiliation at Prayag",
+      "mood": "Rising Tension",
+      "center_hex": "#E09F3E",
+      "edge_hex": "#14080E",
+      "bg_file": "bg/bg_ch04.png",
+      "start": 428.52,
+      "end": 471.265,
+      "duration": 42.745,
+      "narration": "అదే సమయంలో ప్రయాగలో ఒక మహాసభ జరుగుతోంది బ్రహ్మదేవుడు దేవతలు సనకాది మహర్షులు అందరూ అక్కడ ఉన్నారు శివుడు సతీదేవితో తన గణాలతో అక్కడికి చేరుకున్నాడు సభలోని వారంతా ఆయనకు నమస్కరించారు ఆ తర్వాత దక్షుడు ప్రవేశించాడు బ్రహ్మాండమంతటికీ అధిపతి అన్న తేజస్సు దానికి తోడు కాస్త అహంకారం సభలోని వారంతా లేచి నిలబడి తలవంచారు ఒక్క శివుడు తప్ప ఆయన తన ఆసనంపై ప్రశాంతంగా కూర్చునే ఉన్నాడు దక్షుడు",
+      "dialogue": "",
+      "characters": [
+        "shiva",
+        "sati",
+        "daksha"
+      ],
+      "action": "gesture",
+      "expression": "anger",
+      "environment": "ritual",
+      "camera": {
+        "angle": "wide",
+        "movement": "push",
+        "from": [
+          960,
+          540,
+          1.0
+        ],
+        "to": [
+          960,
+          520,
+          1.07
+        ],
+        "stop": 1.0,
+        "ease": "smooth"
+      },
+      "lighting": "battle",
+      "palette": "battle",
+      "effects": [
+        {
+          "name": "dust",
+          "x": 960,
+          "y": 760,
+          "count": 22
+        }
+      ],
+      "sound": "wind",
+      "transition": "cross_dissolve",
+      "objective": "Daksha enters the grand Prayag court; Shiva remains calm",
+      "blocking": {
+        "shiva": {
+          "x": 560,
+          "y": 830,
+          "facing": 1,
+          "scale": 0.98
+        },
+        "sati": {
+          "x": 850,
+          "y": 830,
+          "facing": 1,
+          "scale": 0.9
+        },
+        "daksha": {
+          "x": 1350,
+          "y": 815,
+          "facing": -1,
+          "scale": 1.06
+        }
+      },
+      "underlay": [
+        {
+          "file": "bg/bg_ch04.png",
+          "at": [
+            0,
+            0
+          ],
+          "pivot": [
+            0,
+            0
+          ],
+          "depth": 0.25,
+          "scale": 1.0
+        }
+      ],
+      "overlay": []
+    },
+    {
+      "scene_id": "CH04",
+      "shot_id": "C04_S02",
+      "chapter": 4,
+      "chapter_title_te": "అధ్యాయం 4 • ప్రయాగలో అవమానం",
+      "chapter_title_en": "Humiliation at Prayag",
+      "mood": "Rising Tension",
+      "center_hex": "#E09F3E",
+      "edge_hex": "#14080E",
+      "bg_file": "bg/bg_ch04.png",
+      "start": 471.265,
+      "end": 513.86,
+      "duration": 42.595,
+      "narration": "కోపంతో రగిలిపోయాడు భూత ప్రేతాల మధ్య తిరిగేవాడు శ్మశానవాసి కనీసం నమస్కారం కూడా చేయడా నేను శపిస్తున్నాను ఈ రోజు నుండి ఏ యజ్ఞంలోనూ దేవతలతో పాటు ఇతనికి హవిర్భాగం దక్కదు . భృగువు మరికొందరు ఋషులు దక్షుడితో కలిసి నవ్వారు కానీ నందీశ్వరుడు తట్టుకోలేకపోయాడు కళ్ళు ఎర్రబడ్డాయి దక్షా ఏ నోటితోనైతే నువ్వు మహాదేవుడిని అవమానించావో ఆ తల త్వరలోనే మేక తలగా మారుతుంది . అప్పుడే శివుడు నవ్వాడు శాంతించు నందీ",
+      "dialogue": "",
+      "characters": [
+        "daksha",
+        "nandi",
+        "shiva"
+      ],
+      "action": "gesture",
+      "expression": "anger",
+      "environment": "ritual",
+      "camera": {
+        "angle": "wide",
+        "movement": "pull",
+        "from": [
+          940,
+          525,
+          1.06
+        ],
+        "to": [
+          980,
+          535,
+          1.01
+        ],
+        "stop": 1.0,
+        "ease": "smooth"
+      },
+      "lighting": "battle",
+      "palette": "battle",
+      "effects": [
+        {
+          "name": "sparks",
+          "x": 1120,
+          "y": 540,
+          "count": 26
+        }
+      ],
+      "sound": "thunder",
+      "transition": "cross_dissolve",
+      "objective": "Nandishvara curses Daksha's head to become a goat's",
+      "blocking": {
+        "shiva": {
+          "x": 460,
+          "y": 820,
+          "facing": 1,
+          "scale": 0.96
+        },
+        "nandi": {
+          "x": 910,
+          "y": 840,
+          "facing": 1,
+          "scale": 1.02
+        },
+        "daksha": {
+          "x": 1390,
+          "y": 815,
+          "facing": -1,
+          "scale": 1.05
+        }
+      },
+      "underlay": [
+        {
+          "file": "bg/bg_ch04.png",
+          "at": [
+            0,
+            0
+          ],
+          "pivot": [
+            0,
+            0
+          ],
+          "depth": 0.25,
+          "scale": 1.0
+        }
+      ],
+      "overlay": []
+    },
+    {
+      "scene_id": "CH04",
+      "shot_id": "C04_S03",
+      "chapter": 4,
+      "chapter_title_te": "అధ్యాయం 4 • ప్రయాగలో అవమానం",
+      "chapter_title_en": "Humiliation at Prayag",
+      "mood": "Rising Tension",
+      "center_hex": "#E09F3E",
+      "edge_hex": "#14080E",
+      "bg_file": "bg/bg_ch04.png",
+      "start": 513.86,
+      "end": 554.408,
+      "duration": 40.548,
+      "narration": "ఎవరి శాపమూ నన్ను తాకలేదు అంటూ సతిని తీసుకుని చిరునవ్వుతో వెనుదిరిగాడు కానీ దక్షుడు మాత్రం ప్రతీకార అగ్నిలో రగిలిపోతూ వెళ్ళిపోయాడు ఆపై కనఖల్‌లో మునుపెన్నడూ జరగని ఒక మహా యజ్ఞాన్ని తలపెట్టాడు విష్ణువు దానికి అధ్యక్షుడు బ్రహ్మదేవుడు నిర్వహకుడు ఎనభై ఆరు వేల మంది ఋత్విక్కులు సకల బ్రహ్మాండానికి ఆహ్వానం అందింది కేవలం ఇద్దరికీ తప్ప శివుడికి ఆయన భార్య సతీదేవికి",
+      "dialogue": "",
+      "characters": [
+        "daksha",
+        "vishnu"
+      ],
+      "action": "hold",
+      "expression": "anger",
+      "environment": "ritual",
+      "camera": {
+        "angle": "medium",
+        "movement": "push",
+        "from": [
+          960,
+          540,
+          1.0
+        ],
+        "to": [
+          960,
+          520,
+          1.07
+        ],
+        "stop": 1.0,
+        "ease": "smooth"
+      },
+      "lighting": "battle",
+      "palette": "battle",
+      "effects": [
+        {
+          "name": "fire",
+          "x": 960,
+          "y": 760,
+          "count": 24
+        }
+      ],
+      "sound": "conch",
+      "transition": "fade",
+      "objective": "Daksha prepares the great uninvited Kankhal Yagna",
+      "blocking": {
+        "daksha": {
+          "x": 700,
+          "y": 820,
+          "facing": 1,
+          "scale": 1.02
+        },
+        "vishnu": {
+          "x": 1280,
+          "y": 820,
+          "facing": -1,
+          "scale": 0.98
+        }
+      },
+      "underlay": [
+        {
+          "file": "bg/bg_ch04.png",
+          "at": [
+            0,
+            0
+          ],
+          "pivot": [
+            0,
+            0
+          ],
+          "depth": 0.25,
+          "scale": 1.0
+        }
+      ],
+      "overlay": []
+    },
+    {
+      "scene_id": "CH05",
+      "shot_id": "C05_S01",
+      "chapter": 5,
+      "chapter_title_te": "అధ్యాయం 5 • పిలుపు లేని యాగం",
+      "chapter_title_en": "The Uninvited Yagna",
+      "mood": "Pathos / Foreboding",
+      "center_hex": "#E09F3E",
+      "edge_hex": "#2B1B17",
+      "bg_file": "bg/bg_ch05.png",
+      "start": 554.408,
+      "end": 597.248,
+      "duration": 42.84,
+      "narration": "కనఖల్‌లో దక్షుడి మహా యజ్ఞం ప్రారంభమైంది విశ్వకర్మ అతిథుల కోసం భవనాలు నిర్మించాడు దిక్పాలకులు ద్వారాల వద్ద కాపలా కాస్తున్నారు అప్పుడే దధీచి మహర్షి లేచి నిలబడ్డాడు శివుడు లేని యజ్ఞం అసలు యజ్ఞమే కాదు . దక్షుడు ఎగతాళిగా నవ్వాడు ఇక్కడ శివుడికి ఏం పని దధీచి ఒక్కడే అక్కడి నుండి నడుస్తూ వెళ్ళిపోతూ హెచ్చరించాడు దక్షా ఈ యజ్ఞమే నీ నాశనానికి కారణమవుతుంది . ఇటు గంధమాదన పర్వతంపై చంద్రుడు రోహిణితో కలిసి వేగంగా ఎక్కడికో వెళ్ళడం సతి",
+      "dialogue": "",
+      "characters": [
+        "dadhichi",
+        "daksha"
+      ],
+      "action": "gesture",
+      "expression": "grief",
+      "environment": "ritual",
+      "camera": {
+        "angle": "medium",
+        "movement": "push",
+        "from": [
+          960,
+          540,
+          1.0
+        ],
+        "to": [
+          960,
+          520,
+          1.07
+        ],
+        "stop": 1.0,
+        "ease": "smooth"
+      },
+      "lighting": "palace",
+      "palette": "palace",
+      "effects": [
+        {
+          "name": "dust",
+          "x": 960,
+          "y": 760,
+          "count": 20
+        }
+      ],
+      "sound": "wind",
+      "transition": "cross_dissolve",
+      "objective": "Sage Dadhichi walks out warning Daksha of impending doom",
+      "blocking": {
+        "dadhichi": {
+          "x": 680,
+          "y": 825,
+          "facing": 1,
+          "scale": 0.98
+        },
+        "daksha": {
+          "x": 1260,
+          "y": 815,
+          "facing": -1,
+          "scale": 1.02
+        }
+      },
+      "underlay": [
+        {
+          "file": "bg/bg_ch05.png",
+          "at": [
+            0,
+            0
+          ],
+          "pivot": [
+            0,
+            0
+          ],
+          "depth": 0.25,
+          "scale": 1.0
+        }
+      ],
+      "overlay": []
+    },
+    {
+      "scene_id": "CH05",
+      "shot_id": "C05_S02",
+      "chapter": 5,
+      "chapter_title_te": "అధ్యాయం 5 • పిలుపు లేని యాగం",
+      "chapter_title_en": "The Uninvited Yagna",
+      "mood": "Pathos / Foreboding",
+      "center_hex": "#E09F3E",
+      "edge_hex": "#2B1B17",
+      "bg_file": "bg/bg_ch05.png",
+      "start": 597.248,
+      "end": 640.903,
+      "duration": 43.655,
+      "narration": "చూసింది చెలికత్తె విజయ అడగగా దక్షుడి యజ్ఞానికి అని చంద్రుడు చెప్పాడు సతీదేవి మనసు ముక్కలైంది తండ్రి అందరినీ పిలిచాడు ఒక్క తన కూతురినే మర్చిపోయాడు ఆమె శివుడి వద్దకు వెళ్ళింది మనమూ వెళ్దాం రండి . శివుడు చెప్పాడు దక్షుడు నీ తండ్రి కావచ్చు కానీ నాకు ఘోర విరోధి నేను వెళ్ళను నువ్వూ వెళ్ళకు పిలుపు లేకుండా వెళితే మరణం కంటే ఘోరమైన అవమానం ఎదురవుతుంది . కానీ సతి పట్టుబట్టింది నా తండ్రి మనసులో ఏముందో నేను చూడాలి .",
+      "dialogue": "",
+      "characters": [
+        "shiva",
+        "sati"
+      ],
+      "action": "gesture",
+      "expression": "grief",
+      "environment": "ritual",
+      "camera": {
+        "angle": "medium",
+        "movement": "pull",
+        "from": [
+          940,
+          525,
+          1.06
+        ],
+        "to": [
+          980,
+          535,
+          1.01
+        ],
+        "stop": 1.0,
+        "ease": "smooth"
+      },
+      "lighting": "palace",
+      "palette": "palace",
+      "effects": [
+        {
+          "name": "mist",
+          "x": 960,
+          "y": 780,
+          "count": 20
+        }
+      ],
+      "sound": "wind",
+      "transition": "cross_dissolve",
+      "objective": "Shiva warns Sati not to go uninvited; Sati insists",
+      "blocking": {
+        "shiva": {
+          "x": 680,
+          "y": 815,
+          "facing": 1,
+          "scale": 1.02
+        },
+        "sati": {
+          "x": 1190,
+          "y": 820,
+          "facing": -1,
+          "scale": 0.96
+        }
+      },
+      "underlay": [
+        {
+          "file": "bg/bg_ch05.png",
+          "at": [
+            0,
+            0
+          ],
+          "pivot": [
+            0,
+            0
+          ],
+          "depth": 0.25,
+          "scale": 1.0
+        }
+      ],
+      "overlay": []
+    },
+    {
+      "scene_id": "CH05",
+      "shot_id": "C05_S03",
+      "chapter": 5,
+      "chapter_title_te": "అధ్యాయం 5 • పిలుపు లేని యాగం",
+      "chapter_title_en": "The Uninvited Yagna",
+      "mood": "Pathos / Foreboding",
+      "center_hex": "#E09F3E",
+      "edge_hex": "#2B1B17",
+      "bg_file": "bg/bg_ch05.png",
+      "start": 640.903,
+      "end": 685.672,
+      "duration": 44.769,
+      "narration": "శివుడు ఇక అడ్డుకోలేదు అవసరం అనుకుంటే వెళ్ళు కానీ ఆమెను ఒక రాణిలా సాగనంపాడు నంది వాహనం రాజఛత్రం చామరాలు తోడుగా అరవై వేల గణాలు యజ్ఞశాల ద్వారం వద్ద సతి నంది దిగి ఒక్కతే లోపలికి నడిచింది తల్లి అక్కాచెల్లెళ్ళు కౌగిలించుకున్నారు కానీ దక్షుడు మాత్రం ఆమె వైపు కన్నెత్తి కూడా చూడలేదు అప్పుడే సతి చూసింది విష్ణువు భాగం ఉంది బ్రహ్మ భాగం ఉంది ప్రతి దేవతకూ భాగం ఉంది కానీ శివుడి భాగం మాత్రం ఎక్కడా లేదు",
+      "dialogue": "",
+      "characters": [
+        "sati",
+        "nandi",
+        "daksha"
+      ],
+      "action": "hold",
+      "expression": "grief",
+      "environment": "ritual",
+      "camera": {
+        "angle": "wide",
+        "movement": "push",
+        "from": [
+          960,
+          540,
+          1.0
+        ],
+        "to": [
+          960,
+          520,
+          1.07
+        ],
+        "stop": 1.0,
+        "ease": "smooth"
+      },
+      "lighting": "palace",
+      "palette": "palace",
+      "effects": [
+        {
+          "name": "dust",
+          "x": 960,
+          "y": 750,
+          "count": 22
+        }
+      ],
+      "sound": "bell",
+      "transition": "fade",
+      "objective": "Sati arrives at Kankhal — Shiva has no share in the yagna",
+      "blocking": {
+        "nandi": {
+          "x": 520,
+          "y": 845,
+          "facing": 1,
+          "scale": 0.92
+        },
+        "sati": {
+          "x": 880,
+          "y": 820,
+          "facing": 1,
+          "scale": 0.95
+        },
+        "daksha": {
+          "x": 1390,
+          "y": 815,
+          "facing": -1,
+          "scale": 1.02
+        }
+      },
+      "underlay": [
+        {
+          "file": "bg/bg_ch05.png",
+          "at": [
+            0,
+            0
+          ],
+          "pivot": [
+            0,
+            0
+          ],
+          "depth": 0.25,
+          "scale": 1.0
+        }
+      ],
+      "overlay": []
+    },
+    {
+      "scene_id": "CH06",
+      "shot_id": "C06_S01",
+      "chapter": 6,
+      "chapter_title_te": "అధ్యాయం 6 • యోగాగ్నిలో దేహత్యాగం",
+      "chapter_title_en": "Yogagni Sacrifice",
+      "mood": "Sacrifice / Climax",
+      "center_hex": "#D62828",
+      "edge_hex": "#14080E",
+      "bg_file": "bg/bg_ch06.png",
+      "start": 685.672,
+      "end": 731.977,
+      "duration": 46.305,
+      "narration": "సతీదేవి ఆగ్రహంతో ఊగిపోయింది శివుడు లేని యజ్ఞం అసంపూర్ణం బ్రహ్మదేవా మీ ఐదో తల అహంకారాన్ని అణచింది శివుడే ఇంద్రా నీ వజ్రాయుధాన్ని భస్మం చేసింది శివుడే . దక్షుడు కఠినంగా బదులిచ్చాడు ఉంటావో వెళ్తావో నీ ఇష్టం అసలు ఎందుకు వచ్చావు వాడు అమంగళకరుడు భూతాల రాజు బ్రహ్మదేవుడి మాట కోసమే నిన్ను వాడికిచ్చాను ఆపై కాస్త నవ్వి శాంతించు నీ భాగం నువ్వు తీసుకో అన్నాడు సతి స్వరం పిడుగులా గర్జించింది శివుడిని నిందించేవారు ఆ",
+      "dialogue": "",
+      "characters": [
+        "sati",
+        "daksha"
+      ],
+      "action": "gesture",
+      "expression": "grief",
+      "environment": "ritual",
+      "camera": {
+        "angle": "medium",
+        "movement": "push",
+        "from": [
+          960,
+          540,
+          1.0
+        ],
+        "to": [
+          960,
+          520,
+          1.07
+        ],
+        "stop": 1.0,
+        "ease": "smooth"
+      },
+      "lighting": "fire",
+      "palette": "fire",
+      "effects": [
+        {
+          "name": "sparks",
+          "x": 960,
+          "y": 600,
+          "count": 32
+        }
+      ],
+      "sound": "thunder",
+      "transition": "cross_dissolve",
+      "objective": "Sati's thunderous rebuke to Daksha and silent assembly",
+      "blocking": {
+        "sati": {
+          "x": 680,
+          "y": 815,
+          "facing": 1,
+          "scale": 1.0
+        },
+        "daksha": {
+          "x": 1270,
+          "y": 815,
+          "facing": -1,
+          "scale": 1.02
+        }
+      },
+      "underlay": [
+        {
+          "file": "bg/bg_ch06.png",
+          "at": [
+            0,
+            0
+          ],
+          "pivot": [
+            0,
+            0
+          ],
+          "depth": 0.25,
+          "scale": 1.0
+        }
+      ],
+      "overlay": []
+    },
+    {
+      "scene_id": "CH06",
+      "shot_id": "C06_S02",
+      "chapter": 6,
+      "chapter_title_te": "అధ్యాయం 6 • యోగాగ్నిలో దేహత్యాగం",
+      "chapter_title_en": "Yogagni Sacrifice",
+      "mood": "Sacrifice / Climax",
+      "center_hex": "#D62828",
+      "edge_hex": "#14080E",
+      "bg_file": "bg/bg_ch06.png",
+      "start": 731.977,
+      "end": 780.237,
+      "duration": 48.26,
+      "narration": "నిందను వినేవారు ఇద్దరూ నరకానికే పోతారు . నీ ద్వారా లభించిన ఈ శరీరాన్ని ఒక శవంలా ఇప్పుడే త్యజిస్తున్నాను దాక్షాయణి అనే పేరు కూడా నాకు బాధ కలిగిస్తోంది . ఆమె మౌనంగా ఉత్తర దిక్కుకు తిరిగి నేలపై కూర్చుంది ఆచమనం చేసి వస్త్రంతో శరీరమంతా కప్పుకుని కళ్ళు మూసుకుంది ప్రాణవాయువును నాభి నుండి హృదయానికి హృదయం నుండి కంఠానికి కంఠం నుండి భ్రూమధ్యంలోకి చేర్చింది మనసులో కేవలం శివుడి పాదాలు మాత్రమే ఆ క్షణమే ఆమె లోపలి నుండే యోగాగ్ని జ్వలించింది సతీదేవి శరీరం భస్మమైపోయింది",
+      "dialogue": "",
+      "characters": [
+        "sati_veil"
+      ],
+      "action": "gesture",
+      "expression": "grief",
+      "environment": "ritual",
+      "camera": {
+        "angle": "medium",
+        "movement": "pull",
+        "from": [
+          940,
+          525,
+          1.06
+        ],
+        "to": [
+          980,
+          535,
+          1.01
+        ],
+        "stop": 1.0,
+        "ease": "smooth"
+      },
+      "lighting": "fire",
+      "palette": "fire",
+      "effects": [
+        {
+          "name": "fire",
+          "x": 960,
+          "y": 620,
+          "count": 48
+        },
+        {
+          "name": "gold",
+          "x": 960,
+          "y": 540,
+          "count": 40
+        }
+      ],
+      "sound": "energy",
+      "transition": "cross_dissolve",
+      "objective": "Sati drapes her veil and invokes inner Yogagni (no fire-pit jump)",
+      "blocking": {
+        "sati_veil": {
+          "x": 960,
+          "y": 820,
+          "facing": 1,
+          "scale": 1.08
+        }
+      },
+      "underlay": [
+        {
+          "file": "bg/bg_ch06.png",
+          "at": [
+            0,
+            0
+          ],
+          "pivot": [
+            0,
+            0
+          ],
+          "depth": 0.25,
+          "scale": 1.0
+        }
+      ],
+      "overlay": [
+        {
+          "file": "props/yogagni.png",
+          "at": [
+            960,
+            770
+          ],
+          "pivot": [
+            170,
+            476
+          ],
+          "depth": 1.0,
+          "scale": 1.05
+        }
+      ]
+    },
+    {
+      "scene_id": "CH06",
+      "shot_id": "C06_S03",
+      "chapter": 6,
+      "chapter_title_te": "అధ్యాయం 6 • యోగాగ్నిలో దేహత్యాగం",
+      "chapter_title_en": "Yogagni Sacrifice",
+      "mood": "Sacrifice / Climax",
+      "center_hex": "#D62828",
+      "edge_hex": "#14080E",
+      "bg_file": "bg/bg_ch06.png",
+      "start": 780.237,
+      "end": 827.184,
+      "duration": 46.947,
+      "narration": "ఏ అగ్నిగుండంలోనూ దూకి కాదు తన యోగశక్తితోనే మొదటి హెచ్చరిక నిజమైంది యజ్ఞశాలలో హాహాకారాలు మిన్నంటాయి ద్వారం వద్ద ఉన్న గణాలలో ఇరవై వేల మంది శోకంతో ప్రాణాలు విడిచారు మిగిలిన గణాలు దక్షుడిపైకి దూకాయి కానీ భృగువు మంత్రాలతో అగ్ని నుండి వేలాది ఋభువులను సృష్టించడంతో గణాలు వెనుదిరిగాయి అప్పుడు ఆకాశవాణి గర్జించింది దక్షా నీ నోరు కాలిపోగాక నీ యజ్ఞం నాశనమవుగాక . ప్రాణాలు అరచేతిలో పెట్టుకుని పరుగెత్తిన గణాలు కైలాసం వైపు దూసుకెళ్ళాయి",
+      "dialogue": "",
+      "characters": [
+        "sati_veil",
+        "daksha"
+      ],
+      "action": "hold",
+      "expression": "grief",
+      "environment": "ritual",
+      "camera": {
+        "angle": "medium",
+        "movement": "push",
+        "from": [
+          960,
+          540,
+          1.0
+        ],
+        "to": [
+          960,
+          520,
+          1.07
+        ],
+        "stop": 1.0,
+        "ease": "smooth"
+      },
+      "lighting": "fire",
+      "palette": "fire",
+      "effects": [
+        {
+          "name": "fire",
+          "x": 760,
+          "y": 560,
+          "count": 46
+        },
+        {
+          "name": "sparks",
+          "x": 960,
+          "y": 500,
+          "count": 38
+        }
+      ],
+      "sound": "thunder",
+      "transition": "fade",
+      "objective": "The first warning comes true; sky-voice condemns Daksha",
+      "blocking": {
+        "sati_veil": {
+          "x": 760,
+          "y": 820,
+          "facing": 1,
+          "scale": 0.94
+        },
+        "daksha": {
+          "x": 1350,
+          "y": 820,
+          "facing": -1,
+          "scale": 0.98
+        }
+      },
+      "underlay": [
+        {
+          "file": "bg/bg_ch06.png",
+          "at": [
+            0,
+            0
+          ],
+          "pivot": [
+            0,
+            0
+          ],
+          "depth": 0.25,
+          "scale": 1.0
+        }
+      ],
+      "overlay": []
+    },
+    {
+      "scene_id": "CH07",
+      "shot_id": "C07_S01",
+      "chapter": 7,
+      "chapter_title_te": "అధ్యాయం 7 • వీరభద్రుని ప్రళయం",
+      "chapter_title_en": "Wrath of Virabhadra",
+      "mood": "Cosmic Wrath",
+      "center_hex": "#D62828",
+      "edge_hex": "#14080E",
+      "bg_file": "bg/bg_ch07.png",
+      "start": 827.184,
+      "end": 873.665,
+      "duration": 46.481,
+      "narration": "గణాలు కన్నీళ్ళతో జరిగినదంతా చెప్పాయి నారదుడు వచ్చి పూర్తి వృత్తాంతం వివరించాడు ఒక్క క్షణంలో మహాదేవుడి క్రోధం ప్రళయాగ్నిలా భగ్గుమంది శివుడు తన తల నుండి ఒక జటను పెరికి పర్వతంపై బలంగా కొట్టాడు దాని నుండి పుట్టిన శక్తి ముల్లోకాలను గడగడలాడించింది ఆ జట రెండు భాగాలుగా చీలింది ఒకదాని నుండి వీరభద్రుడు ఉద్భవించాడు వెయ్యి చేతులు ప్రళయాగ్నిలాంటి తేజస్సు రెండో దాని నుండి కోట్లాది భూతాలతో కూడిన మహాకాళి ఆవిర్భవించింది శివుడు ఆజ్ఞాపించాడు వెళ్ళండి",
+      "dialogue": "",
+      "characters": [
+        "shiva"
+      ],
+      "action": "gesture",
+      "expression": "anger",
+      "environment": "ritual",
+      "camera": {
+        "angle": "medium",
+        "movement": "push",
+        "from": [
+          960,
+          540,
+          1.0
+        ],
+        "to": [
+          960,
+          520,
+          1.07
+        ],
+        "stop": 1.0,
+        "ease": "smooth"
+      },
+      "lighting": "fire",
+      "palette": "fire",
+      "effects": [
+        {
+          "name": "lightning",
+          "x": 960,
+          "y": 420,
+          "count": 28
+        },
+        {
+          "name": "fire",
+          "x": 960,
+          "y": 640,
+          "count": 40
+        }
+      ],
+      "sound": "thunder",
+      "transition": "cross_dissolve",
+      "objective": "Shiva tears his matted jata lock and slams it on the mountain",
+      "blocking": {
+        "shiva": {
+          "x": 960,
+          "y": 815,
+          "facing": 1,
+          "scale": 1.1
+        }
+      },
+      "underlay": [
+        {
+          "file": "bg/bg_ch07.png",
+          "at": [
+            0,
+            0
+          ],
+          "pivot": [
+            0,
+            0
+          ],
+          "depth": 0.25,
+          "scale": 1.0
+        }
+      ],
+      "overlay": []
+    },
+    {
+      "scene_id": "CH07",
+      "shot_id": "C07_S02",
+      "chapter": 7,
+      "chapter_title_te": "అధ్యాయం 7 • వీరభద్రుని ప్రళయం",
+      "chapter_title_en": "Wrath of Virabhadra",
+      "mood": "Cosmic Wrath",
+      "center_hex": "#D62828",
+      "edge_hex": "#14080E",
+      "bg_file": "bg/bg_ch07.png",
+      "start": 873.665,
+      "end": 918.924,
+      "duration": 45.259,
+      "narration": "దక్షుడి యజ్ఞాన్ని భస్మం చేయండి . వీరభద్రుడి రథాన్ని పదివేల సింహాలు లాగుతున్నాయి వెనుక కోట్లాది గణాల సైన్యం మహాకాళి వెంట నవదుర్గలు కాళి చాముండ కాత్యాయని భద్రకాళి కదిలారు కనఖల్‌లో పట్టపగలే నక్షత్రాలు కనిపించాయి సూర్యుడి చుట్టూ వేలాది వలయాలు దక్షుడి తలపై రాబందులు తిరగసాగాయి భయపడిన దక్షుడు విష్ణువు పాదాలపై పడ్డాడు కానీ విష్ణువు అన్నాడు దీనిని ఆపడం నా వశంలో లేదు . అంతే శివగణాలు విరుచుకుపడ్డాయి యజ్ఞం జింక",
+      "dialogue": "",
+      "characters": [
+        "virabhadra",
+        "mahakali"
+      ],
+      "action": "gesture",
+      "expression": "anger",
+      "environment": "ritual",
+      "camera": {
+        "angle": "medium",
+        "movement": "pull",
+        "from": [
+          940,
+          525,
+          1.06
+        ],
+        "to": [
+          980,
+          535,
+          1.01
+        ],
+        "stop": 1.0,
+        "ease": "smooth"
+      },
+      "lighting": "fire",
+      "palette": "fire",
+      "effects": [
+        {
+          "name": "fire",
+          "x": 960,
+          "y": 560,
+          "count": 50
+        },
+        {
+          "name": "sparks",
+          "x": 960,
+          "y": 480,
+          "count": 44
+        }
+      ],
+      "sound": "battle",
+      "transition": "cross_dissolve",
+      "objective": "Thousand-armed Virabhadra and Mahakali emerge in fury",
+      "blocking": {
+        "virabhadra": {
+          "x": 700,
+          "y": 825,
+          "facing": 1,
+          "scale": 1.06
+        },
+        "mahakali": {
+          "x": 1240,
+          "y": 825,
+          "facing": -1,
+          "scale": 1.0
+        }
+      },
+      "underlay": [
+        {
+          "file": "bg/bg_ch07.png",
+          "at": [
+            0,
+            0
+          ],
+          "pivot": [
+            0,
+            0
+          ],
+          "depth": 0.25,
+          "scale": 1.0
+        }
+      ],
+      "overlay": []
+    },
+    {
+      "scene_id": "CH07",
+      "shot_id": "C07_S03",
+      "chapter": 7,
+      "chapter_title_te": "అధ్యాయం 7 • వీరభద్రుని ప్రళయం",
+      "chapter_title_en": "Wrath of Virabhadra",
+      "mood": "Cosmic Wrath",
+      "center_hex": "#D62828",
+      "edge_hex": "#14080E",
+      "bg_file": "bg/bg_ch07.png",
+      "start": 918.924,
+      "end": 964.232,
+      "duration": 45.308,
+      "narration": "రూపమెత్తి ఆకాశంలోకి పారిపోబోతే వీరభద్రుడు దాని తల కూడా నరికేశాడు భృగువు గడ్డం మీసాలు పీకేశారు శివుడి అవమానానికి నవ్విన పూషుడి పళ్ళు ఊడగొట్టారు కన్నుగీటిన భగుడి కళ్ళను నంది పెరికేశాడు యజ్ఞవేదికలో దాక్కున్న దక్షుడిని బయటకు లాగారు ఖడ్గం ఆయన మెడను తెంచలేకపోయేసరికి వీరభద్రుడు ఆయన ఛాతీపై కాలు మోపి తన చేతులతోనే తలను వేరు చేసి అదే యజ్ఞాగ్నిలో ఆహుతి చేశాడు వీరభద్రుని అట్టహాసం ముల్లోకాలలో ప్రతిధ్వనించింది",
+      "dialogue": "",
+      "characters": [
+        "virabhadra",
+        "daksha"
+      ],
+      "action": "hold",
+      "expression": "anger",
+      "environment": "ritual",
+      "camera": {
+        "angle": "medium",
+        "movement": "push",
+        "from": [
+          960,
+          540,
+          1.0
+        ],
+        "to": [
+          960,
+          520,
+          1.07
+        ],
+        "stop": 1.0,
+        "ease": "smooth"
+      },
+      "lighting": "fire",
+      "palette": "fire",
+      "effects": [
+        {
+          "name": "shockwave",
+          "x": 960,
+          "y": 520,
+          "count": 5
+        },
+        {
+          "name": "fire",
+          "x": 1200,
+          "y": 620,
+          "count": 46
+        }
+      ],
+      "sound": "clash",
+      "transition": "fade",
+      "objective": "Destruction of Daksha's yagna and Daksha's beheading",
+      "blocking": {
+        "virabhadra": {
+          "x": 720,
+          "y": 825,
+          "facing": 1,
+          "scale": 1.08
+        },
+        "daksha": {
+          "x": 1290,
+          "y": 830,
+          "facing": -1,
+          "scale": 0.92
+        }
+      },
+      "underlay": [
+        {
+          "file": "bg/bg_ch07.png",
+          "at": [
+            0,
+            0
+          ],
+          "pivot": [
+            0,
+            0
+          ],
+          "depth": 0.25,
+          "scale": 1.0
+        }
+      ],
+      "overlay": []
+    },
+    {
+      "scene_id": "CH08",
+      "shot_id": "C08_S01",
+      "chapter": 8,
+      "chapter_title_te": "అధ్యాయం 8 • మేక తల",
+      "chapter_title_en": "The Goat Head",
+      "mood": "Calm / Mercy",
+      "center_hex": "#F6C453",
+      "edge_hex": "#1B263B",
+      "bg_file": "bg/bg_ch08.png",
+      "start": 964.232,
+      "end": 1001.013,
+      "duration": 36.781,
+      "narration": "గాయపడిన దేవతలంతా కైలాసానికి చేరుకున్నారు వంద యోజనాల ఎత్తైన మర్రిచెట్టు క్రింద మహాదేవుడు ప్రశాంతంగా కూర్చుని ఉన్నాడు ఆయన లేచి మొదట శ్రీమహావిష్ణువుకు ప్రణామం చేశాడు దేవతలంతా చేతులు జోడించారు శివుడు చిరునవ్వుతో అన్నాడు నా పిల్లల తప్పులను నేను లెక్కపెట్టను . ఆయన కనఖల్‌కు వచ్చాడు దక్షుడి శరీరాన్ని చూసి అడిగాడు తల ఎక్కడ వీరభద్రుడు బదులిచ్చాడు దానిని అగ్నిలో ఆహుతి చేసేశాను",
+      "dialogue": "",
+      "characters": [
+        "shiva",
+        "vishnu"
+      ],
+      "action": "gesture",
+      "expression": "calm",
+      "environment": "temple",
+      "camera": {
+        "angle": "medium",
+        "movement": "push",
+        "from": [
+          960,
+          540,
+          1.0
+        ],
+        "to": [
+          960,
+          520,
+          1.07
+        ],
+        "stop": 1.0,
+        "ease": "smooth"
+      },
+      "lighting": "temple",
+      "palette": "temple",
+      "effects": [
+        {
+          "name": "gold",
+          "x": 960,
+          "y": 480,
+          "count": 32
+        }
+      ],
+      "sound": "bell",
+      "transition": "cross_dissolve",
+      "objective": "Serene Shiva beneath the giant hundred-yojana banyan tree",
+      "blocking": {
+        "shiva": {
+          "x": 720,
+          "y": 820,
+          "facing": 1,
+          "scale": 1.02
+        },
+        "vishnu": {
+          "x": 1220,
+          "y": 820,
+          "facing": -1,
+          "scale": 0.98
+        }
+      },
+      "underlay": [
+        {
+          "file": "bg/bg_ch08.png",
+          "at": [
+            0,
+            0
+          ],
+          "pivot": [
+            0,
+            0
+          ],
+          "depth": 0.25,
+          "scale": 1.0
+        }
+      ],
+      "overlay": []
+    },
+    {
+      "scene_id": "CH08",
+      "shot_id": "C08_S02",
+      "chapter": 8,
+      "chapter_title_te": "అధ్యాయం 8 • మేక తల",
+      "chapter_title_en": "The Goat Head",
+      "mood": "Calm / Mercy",
+      "center_hex": "#F6C453",
+      "edge_hex": "#1B263B",
+      "bg_file": "bg/bg_ch08.png",
+      "start": 1001.013,
+      "end": 1038.688,
+      "duration": 37.675,
+      "narration": ". దక్షా నీ తల మేక తల అవుతుంది అని నంది ఇచ్చిన శాపం ఆ రోజు నిజమైంది యజ్ఞపశువైన మేక తలను తెచ్చి దక్షుడి శరీరానికి అతికించారు శివుడి దృష్టి పడగానే దక్షుడు నిద్ర నుండి మేల్కొన్నట్లు లేచాడు కానీ ఒక్క మాట కూడా రాలేదు కూతురి శోకంతో గొంతు పూడుకుపోయింది ఆ తర్వాత అదే ముఖంతో దక్షుడు మహాదేవుడిని స్తుతించాడు ఆ యజ్ఞంలో శివుడికి తన పూర్తి భాగం లభించింది",
+      "dialogue": "",
+      "characters": [
+        "shiva",
+        "daksha_goat"
+      ],
+      "action": "hold",
+      "expression": "calm",
+      "environment": "temple",
+      "camera": {
+        "angle": "medium",
+        "movement": "pull",
+        "from": [
+          940,
+          525,
+          1.06
+        ],
+        "to": [
+          980,
+          535,
+          1.01
+        ],
+        "stop": 1.0,
+        "ease": "smooth"
+      },
+      "lighting": "temple",
+      "palette": "temple",
+      "effects": [
+        {
+          "name": "petals",
+          "x": 960,
+          "y": 140,
+          "count": 28
+        },
+        {
+          "name": "gold",
+          "x": 1100,
+          "y": 540,
+          "count": 28
+        }
+      ],
+      "sound": "conch",
+      "transition": "fade",
+      "objective": "Shiva revives Daksha with the sacrificial goat's head",
+      "blocking": {
+        "shiva": {
+          "x": 700,
+          "y": 820,
+          "facing": 1,
+          "scale": 1.04
+        },
+        "daksha_goat": {
+          "x": 1230,
+          "y": 825,
+          "facing": -1,
+          "scale": 0.98
+        }
+      },
+      "underlay": [
+        {
+          "file": "bg/bg_ch08.png",
+          "at": [
+            0,
+            0
+          ],
+          "pivot": [
+            0,
+            0
+          ],
+          "depth": 0.25,
+          "scale": 1.0
+        }
+      ],
+      "overlay": []
+    },
+    {
+      "scene_id": "CH09",
+      "shot_id": "C09_S01",
+      "chapter": 9,
+      "chapter_title_te": "అధ్యాయం 9 • అస్థుల మాల",
+      "chapter_title_en": "Garland of Bones",
+      "mood": "Grief / Rebirth Hook",
+      "center_hex": "#4EA8DE",
+      "edge_hex": "#0D1B2A",
+      "bg_file": "bg/bg_ch09.png",
+      "start": 1038.688,
+      "end": 1072.235,
+      "duration": 33.547,
+      "narration": "కానీ కైలాసానికి తిరిగి వచ్చిన తర్వాత కూడా ఎన్నో రోజుల పాటు మహాదేవుడు తన గణాలకు కేవలం సతీదేవి కథలే చెబుతూ ఉండిపోయాడు తరువాత దేవి స్వయంగా చెప్పినట్లు శివుడు సతి అస్థుల మాలను మెడలో ధరించి రోదిస్తూ లోకాలన్నీ తిరిగాడు చివరకు హిమాలయాలలోని ఒక మంచు శిఖరంపై గాఢ సమాధిలో నిమగ్నమయ్యాడు కానీ సతీదేవి మాట ఇచ్చింది తాను మళ్ళీ తిరిగి",
+      "dialogue": "",
+      "characters": [
+        "shiva"
+      ],
+      "action": "gesture",
+      "expression": "grief",
+      "environment": "ritual",
+      "camera": {
+        "angle": "medium",
+        "movement": "push",
+        "from": [
+          960,
+          540,
+          1.0
+        ],
+        "to": [
+          960,
+          520,
+          1.07
+        ],
+        "stop": 1.0,
+        "ease": "smooth"
+      },
+      "lighting": "moonlight",
+      "palette": "moonlight",
+      "effects": [
+        {
+          "name": "mist",
+          "x": 960,
+          "y": 760,
+          "count": 26
+        },
+        {
+          "name": "gold",
+          "x": 780,
+          "y": 520,
+          "count": 22
+        }
+      ],
+      "sound": "wind",
+      "transition": "cross_dissolve",
+      "objective": "Shiva wandering backlit Himalayan peaks in mourning",
+      "blocking": {
+        "shiva": {
+          "x": 780,
+          "y": 825,
+          "facing": 1,
+          "scale": 1.02
+        }
+      },
+      "underlay": [
+        {
+          "file": "bg/bg_ch09.png",
+          "at": [
+            0,
+            0
+          ],
+          "pivot": [
+            0,
+            0
+          ],
+          "depth": 0.25,
+          "scale": 1.0
+        }
+      ],
+      "overlay": []
+    },
+    {
+      "scene_id": "CH09",
+      "shot_id": "C09_S02",
+      "chapter": 9,
+      "chapter_title_te": "అధ్యాయం 9 • అస్థుల మాల",
+      "chapter_title_en": "Garland of Bones",
+      "mood": "Grief / Rebirth Hook",
+      "center_hex": "#4EA8DE",
+      "edge_hex": "#0D1B2A",
+      "bg_file": "bg/bg_ch09.png",
+      "start": 1072.235,
+      "end": 1104.376,
+      "duration": 32.141,
+      "narration": "వస్తానని హిమవంతుడి కూతురు పార్వతిగా మరోవైపు తారకాసురుడు అనే అసురుడు ఘోర తపస్సు చేస్తున్నాడు కేవలం శివుడి కుమారుడు మాత్రమే ఛేదించగలిగే వరం కోసం సతీదేవి కావాలనుకుంటే కైలాసంలోనే ఆగిపోయేది పిలుపు లేకుండా తండ్రి యజ్ఞానికి ఆమె వెళ్ళడం సరైనదేనా మీ అభిప్రాయాన్ని కామెంట్లలో చెప్పండి తదుపరి కథ రెండో భాగంలో",
+      "dialogue": "",
+      "characters": [
+        "shiva",
+        "parvati_glow"
+      ],
+      "action": "hold",
+      "expression": "grief",
+      "environment": "ritual",
+      "camera": {
+        "angle": "medium",
+        "movement": "pull",
+        "from": [
+          940,
+          525,
+          1.06
+        ],
+        "to": [
+          980,
+          535,
+          1.01
+        ],
+        "stop": 1.0,
+        "ease": "smooth"
+      },
+      "lighting": "moonlight",
+      "palette": "moonlight",
+      "effects": [
+        {
+          "name": "gold",
+          "x": 1360,
+          "y": 480,
+          "count": 36
+        },
+        {
+          "name": "mist",
+          "x": 960,
+          "y": 780,
+          "count": 22
+        }
+      ],
+      "sound": "conch",
+      "transition": "fade",
+      "objective": "Rebirth promise — distant glowing silhouette of Parvati",
+      "blocking": {
+        "shiva": {
+          "x": 640,
+          "y": 825,
+          "facing": 1,
+          "scale": 0.98
+        },
+        "parvati_glow": {
+          "x": 1360,
+          "y": 760,
+          "facing": -1,
+          "scale": 0.88
+        }
+      },
+      "underlay": [
+        {
+          "file": "bg/bg_ch09.png",
+          "at": [
+            0,
+            0
+          ],
+          "pivot": [
+            0,
+            0
+          ],
+          "depth": 0.25,
+          "scale": 1.0
+        }
+      ],
+      "overlay": []
+    }
+  ]
+}
