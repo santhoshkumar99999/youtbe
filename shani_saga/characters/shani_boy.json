@@ -1,0 +1,15 @@
+{
+  "id": "shani_boy",
+  "name": "Young Shani",
+  "role": "Rejected child of Surya and Chhaya",
+  "skin": "353652",
+  "palette": {
+    "metal": "b9924b",
+    "cloth": "272a4a",
+    "sash": "51335f",
+    "hair": "141122",
+    "accent": "f0cf7d"
+  },
+  "motif": "crescent_dot",
+  "weapon": null
+}

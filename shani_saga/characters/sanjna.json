@@ -1,0 +1,15 @@
+{
+  "id": "sanjna",
+  "name": "Devi Sanjna",
+  "role": "Daughter of Vishwakarma and consort of Surya",
+  "skin": "d89668",
+  "palette": {
+    "metal": "e9aa46",
+    "cloth": "b93b30",
+    "sash": "e5a13d",
+    "hair": "1e131e",
+    "accent": "fff0a6"
+  },
+  "motif": "sun_lotus",
+  "weapon": null
+}

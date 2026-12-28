@@ -1,0 +1,15 @@
+{
+  "id": "yama",
+  "name": "Yamadharmaraja",
+  "role": "Lord of Dharma and son of Surya & Sanjna",
+  "skin": "4b6359",
+  "palette": {
+    "metal": "e0a742",
+    "cloth": "7d1f26",
+    "sash": "c4462d",
+    "hair": "16121b",
+    "accent": "ffd166"
+  },
+  "motif": "horned_crown",
+  "weapon": "kala_danda"
+}

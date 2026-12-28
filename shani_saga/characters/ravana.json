@@ -1,0 +1,15 @@
+{
+  "id": "ravana",
+  "name": "Ravana",
+  "role": "Ten-headed king of Lanka who feared Shani's gaze",
+  "skin": "6e4a44",
+  "palette": {
+    "metal": "dfb048",
+    "cloth": "781d25",
+    "sash": "b83924",
+    "hair": "191119",
+    "accent": "ff8a5b"
+  },
+  "motif": "ten_crowns",
+  "weapon": "chandrahas"
+}

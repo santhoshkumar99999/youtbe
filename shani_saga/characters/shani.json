@@ -1,0 +1,15 @@
+{
+  "id": "shani",
+  "name": "Lord Shani (Shanaishchara)",
+  "role": "God of Karma and Justice",
+  "skin": "3b3d5c",
+  "palette": {
+    "metal": "c99b44",
+    "cloth": "1e2547",
+    "sash": "4b2c5e",
+    "hair": "151324",
+    "accent": "e9c46a"
+  },
+  "motif": "ringed_saturn_disc",
+  "weapon": "iron_danda"
+}

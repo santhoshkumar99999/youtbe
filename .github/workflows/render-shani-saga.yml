@@ -1,0 +1,121 @@
+name: Render Shani Saga (Telugu Clean 1080p24 — No Subtitles)
+
+on:
+  push:
+    branches: [shani-saga-video]
+  workflow_dispatch:
+    inputs:
+      fps:
+        description: "Frame rate (24 or 30)"
+        type: choice
+        options: ["24", "30"]
+        default: "24"
+      resolution:
+        description: "Render resolution"
+        type: choice
+        options: ["1920x1080", "1280x720"]
+        default: "1920x1080"
+      crf:
+        description: "H.264 CRF quality (lower = higher quality)"
+        type: choice
+        options: ["16", "18", "20"]
+        default: "18"
+
+permissions:
+  contents: read
+
+jobs:
+  render-segments:
+    name: Render ${{ matrix.batch }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - batch: b01
+            shots: "S01,S02,S03,S04"
+          - batch: b02
+            shots: "S05,S06,S07,S08"
+          - batch: b03
+            shots: "S09,S10,S11,S12"
+          - batch: b04
+            shots: "S13,S14,S15,S16"
+          - batch: b05
+            shots: "S17,S18,S19,S20"
+          - batch: b06
+            shots: "S21,S22,S23,S24"
+          - batch: b07
+            shots: "S25,S26,S27,S28"
+          - batch: b08
+            shots: "S29,S30,S31,S32"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install FFmpeg, Skia runtime libs & Python deps
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends ffmpeg libgl1 libegl1 libfontconfig1 libglx0 libx11-6
+          python -m pip install --upgrade pip
+          python -m pip install skia-python==144.1 "numpy>=2" "Pillow>=11"
+      - name: Render batch shots
+        run: |
+          RES="${{ github.event.inputs.resolution || '1920x1080' }}"
+          FPS="${{ github.event.inputs.fps || '24' }}"
+          CRF="${{ github.event.inputs.crf || '18' }}"
+          W="${RES%x*}"
+          H="${RES#*x}"
+          python shani_saga/scripts/render_shani.py --shot "${{ matrix.shots }}" --width "$W" --height "$H" --fps "$FPS" --crf "$CRF"
+      - name: Upload rendered segments
+        uses: actions/upload-artifact@v4
+        with:
+          name: shani-seg-${{ matrix.batch }}
+          retention-days: 3
+          if-no-files-found: error
+          path: shani_saga/cache/*.mp4
+
+  assemble-final:
+    name: Assemble Clean Final MP4 (No Subtitles)
+    needs: render-segments
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install FFmpeg, Skia runtime libs & Python deps
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends ffmpeg libgl1 libegl1 libfontconfig1 libglx0 libx11-6
+          python -m pip install --upgrade pip
+          python -m pip install skia-python==144.1 "numpy>=2" "Pillow>=11"
+      - name: Download all rendered shot segments
+        uses: actions/download-artifact@v4
+        with:
+          pattern: shani-seg-b*
+          merge-multiple: true
+          path: shani_saga/cache
+      - name: Verify audio & segments
+        run: |
+          ls -lh shani_saga/audio/voice.mp3
+          ls -1 shani_saga/cache/*.mp4 | wc -l
+      - name: Assemble clean master MP4 + storyboard + QC
+        run: |
+          RES="${{ github.event.inputs.resolution || '1920x1080' }}"
+          FPS="${{ github.event.inputs.fps || '24' }}"
+          W="${RES%x*}"
+          H="${RES#*x}"
+          python shani_saga/scripts/render_shani.py --assemble-only --width "$W" --height "$H" --fps "$FPS"
+      - name: Upload final clean video artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: shani-saga-telugu-final-clean
+          retention-days: 14
+          if-no-files-found: error
+          path: |
+            shani_saga/final/shani_saga_telugu_clean.mp4
+            shani_saga/final/storyboard.jpg
+            shani_saga/final/film.qc.json

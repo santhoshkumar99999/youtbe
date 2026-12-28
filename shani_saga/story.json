@@ -1,0 +1,653 @@
+{
+  "title": "The Story of Lord Shani (Shanaishchara)",
+  "language": "te",
+  "format": "landscape",
+  "width": 1920,
+  "height": 1080,
+  "fps": 24,
+  "codec": "h264",
+  "style": "leather",
+  "edition": 2,
+  "subtitles": false,
+  "audio_voice": "audio/voice.mp3",
+  "total_duration": 389.49,
+  "shots": [
+    {
+      "scene_id": "A1",
+      "shot_id": "S01",
+      "act": 1,
+      "start": 0.0,
+      "end": 10.3,
+      "duration": 10.3,
+      "bg_file": "bg_shani_shrine.jpg",
+      "palette": "indigo_gold",
+      "lighting": "twilight",
+      "characters": [
+        "devotee"
+      ],
+      "action": "worship_oil",
+      "objective": "Devotees pour sesame oil on Shani's black stone idol and light lamps",
+      "subtitles": false,
+      "transition": "cut",
+      "audio_cue": "bell"
+    },
+    {
+      "scene_id": "A1",
+      "shot_id": "S02",
+      "act": 1,
+      "start": 10.3,
+      "end": 23.25,
+      "duration": 12.95,
+      "bg_file": "bg_shani_shrine.jpg",
+      "palette": "indigo_amber",
+      "lighting": "ritual",
+      "characters": [
+        "shani",
+        "devotee"
+      ],
+      "action": "reveal_shani",
+      "objective": "People avert eyes and step back as Lord Shani's silhouette reveals",
+      "subtitles": false,
+      "transition": "cut",
+      "audio_cue": "none"
+    },
+    {
+      "scene_id": "A1",
+      "shot_id": "S03",
+      "act": 1,
+      "start": 23.25,
+      "end": 35.7,
+      "duration": 12.45,
+      "bg_file": "bg_celestial_court.jpg",
+      "palette": "crimson_gold",
+      "lighting": "storm",
+      "characters": [
+        "shani",
+        "ravana"
+      ],
+      "action": "fear_gaze",
+      "objective": "Kings tremble and ten-headed Ravana recoils before Shani's gaze",
+      "subtitles": false,
+      "transition": "cut",
+      "audio_cue": "thunder"
+    },
+    {
+      "scene_id": "A1",
+      "shot_id": "S04",
+      "act": 1,
+      "start": 35.7,
+      "end": 48.5,
+      "duration": 12.8,
+      "bg_file": "bg_shani_shrine.jpg",
+      "palette": "plum_moon",
+      "lighting": "dusk",
+      "characters": [
+        "shani",
+        "shani_boy"
+      ],
+      "action": "dissolve_child",
+      "objective": "Terrifying deity dissolves into the lonely child his father rejected",
+      "subtitles": false,
+      "transition": "fade",
+      "audio_cue": "none"
+    },
+    {
+      "scene_id": "A2",
+      "shot_id": "S05",
+      "act": 2,
+      "start": 48.5,
+      "end": 60.0,
+      "duration": 11.5,
+      "bg_file": "bg_solar_sky.jpg",
+      "palette": "solar_gold",
+      "lighting": "sunrise",
+      "characters": [
+        "surya"
+      ],
+      "action": "chariot_ride",
+      "objective": "Lord Surya rides his golden chariot pulled by seven galloping horses",
+      "subtitles": false,
+      "transition": "cut",
+      "audio_cue": "none"
+    },
+    {
+      "scene_id": "A2",
+      "shot_id": "S06",
+      "act": 2,
+      "start": 60.0,
+      "end": 74.65,
+      "duration": 14.65,
+      "bg_file": "bg_solar_sky.jpg",
+      "palette": "solar_amber",
+      "lighting": "glare",
+      "characters": [
+        "surya",
+        "sanjna"
+      ],
+      "action": "heat_shield",
+      "objective": "Sanjna shields her burning eyes from Surya's intense solar radiance",
+      "subtitles": false,
+      "transition": "cut",
+      "audio_cue": "none"
+    },
+    {
+      "scene_id": "A2",
+      "shot_id": "S07",
+      "act": 2,
+      "start": 74.65,
+      "end": 88.05,
+      "duration": 13.4,
+      "bg_file": "bg_solar_sky.jpg",
+      "palette": "gold_violet",
+      "lighting": "glare",
+      "characters": [
+        "sanjna",
+        "chhaya"
+      ],
+      "action": "shadow_split",
+      "objective": "Sanjna brings her own shadow to life as her twin Chhaya Devi",
+      "subtitles": false,
+      "transition": "cut",
+      "audio_cue": "energy"
+    },
+    {
+      "scene_id": "A2",
+      "shot_id": "S08",
+      "act": 2,
+      "start": 88.05,
+      "end": 107.65,
+      "duration": 19.6,
+      "bg_file": "bg_palace_sun.jpg",
+      "palette": "amber_plum",
+      "lighting": "dawn2",
+      "characters": [
+        "sanjna",
+        "chhaya",
+        "surya"
+      ],
+      "action": "handoff_depart",
+      "objective": "Sanjna entrusts children to Chhaya and departs unseen by Surya",
+      "subtitles": false,
+      "transition": "fade",
+      "audio_cue": "none"
+    },
+    {
+      "scene_id": "A3",
+      "shot_id": "S09",
+      "act": 3,
+      "start": 107.65,
+      "end": 119.1,
+      "duration": 11.45,
+      "bg_file": "bg_solar_sky.jpg",
+      "palette": "scorch_gold",
+      "lighting": "noon",
+      "characters": [
+        "chhaya"
+      ],
+      "action": "chhaya_penance",
+      "objective": "Chhaya performs fierce penance in blazing sun without shade or water",
+      "subtitles": false,
+      "transition": "cut",
+      "audio_cue": "none"
+    },
+    {
+      "scene_id": "A3",
+      "shot_id": "S10",
+      "act": 3,
+      "start": 119.1,
+      "end": 134.0,
+      "duration": 14.9,
+      "bg_file": "bg_palace_sun.jpg",
+      "palette": "amber_shadow",
+      "lighting": "dusk",
+      "characters": [
+        "chhaya",
+        "shani_boy",
+        "surya"
+      ],
+      "action": "birth_reject",
+      "objective": "Dark-as-amavasya baby Shani is born and rejected by Lord Surya",
+      "subtitles": false,
+      "transition": "cut",
+      "audio_cue": "none"
+    },
+    {
+      "scene_id": "A3",
+      "shot_id": "S11",
+      "act": 3,
+      "start": 134.0,
+      "end": 143.55,
+      "duration": 9.55,
+      "bg_file": "bg_palace_sun.jpg",
+      "palette": "amber_plum",
+      "lighting": "dusk",
+      "characters": [
+        "chhaya",
+        "shani_boy",
+        "yama"
+      ],
+      "action": "partial_love",
+      "objective": "Chhaya favors her own children while turning cold toward Yama",
+      "subtitles": false,
+      "transition": "cut",
+      "audio_cue": "none"
+    },
+    {
+      "scene_id": "A3",
+      "shot_id": "S12",
+      "act": 3,
+      "start": 143.55,
+      "end": 152.5,
+      "duration": 8.95,
+      "bg_file": "bg_palace_sun.jpg",
+      "palette": "crimson_ember",
+      "lighting": "storm",
+      "characters": [
+        "yama",
+        "chhaya"
+      ],
+      "action": "yama_curse",
+      "objective": "Angry Yama raises his foot and Chhaya casts a crimson curse bolt",
+      "subtitles": false,
+      "transition": "cut",
+      "audio_cue": "thunder"
+    },
+    {
+      "scene_id": "A4",
+      "shot_id": "S13",
+      "act": 4,
+      "start": 152.5,
+      "end": 163.45,
+      "duration": 10.95,
+      "bg_file": "bg_palace_sun.jpg",
+      "palette": "gold_violet",
+      "lighting": "drama",
+      "characters": [
+        "yama",
+        "surya",
+        "chhaya"
+      ],
+      "action": "truth_revealed",
+      "objective": "Yama weeps to Surya who confronts Chhaya and uncovers the truth",
+      "subtitles": false,
+      "transition": "cut",
+      "audio_cue": "none"
+    },
+    {
+      "scene_id": "A4",
+      "shot_id": "S14",
+      "act": 4,
+      "start": 163.45,
+      "end": 168.55,
+      "duration": 5.1,
+      "bg_file": "bg_forest_sanctum.jpg",
+      "palette": "emerald_gold",
+      "lighting": "dawn_mist",
+      "characters": [
+        "surya",
+        "sanjna"
+      ],
+      "action": "mare_forest",
+      "objective": "Surya finds Sanjna disguised as a golden mare in the sacred forest",
+      "subtitles": false,
+      "transition": "cut",
+      "audio_cue": "none"
+    },
+    {
+      "scene_id": "A4",
+      "shot_id": "S15",
+      "act": 4,
+      "start": 168.55,
+      "end": 182.5,
+      "duration": 13.95,
+      "bg_file": "bg_cosmic_forge.jpg",
+      "palette": "forge_gold",
+      "lighting": "fire",
+      "characters": [
+        "vishwakarma",
+        "surya"
+      ],
+      "action": "forge_weapons",
+      "objective": "Vishwakarma trims Surya's heat forging Sudarshana Chakra, Trishula, Vel",
+      "subtitles": false,
+      "transition": "cut",
+      "audio_cue": "energy"
+    },
+    {
+      "scene_id": "A4",
+      "shot_id": "S16",
+      "act": 4,
+      "start": 182.5,
+      "end": 193.95,
+      "duration": 11.45,
+      "bg_file": "bg_palace_sun.jpg",
+      "palette": "warm_split",
+      "lighting": "dusk",
+      "characters": [
+        "surya",
+        "sanjna",
+        "yama",
+        "shani_boy"
+      ],
+      "action": "reunion_lonely",
+      "objective": "Surya and family reunite warmly while young Shani stands alone in shadow",
+      "subtitles": false,
+      "transition": "fade",
+      "audio_cue": "none"
+    },
+    {
+      "scene_id": "A5",
+      "shot_id": "S17",
+      "act": 5,
+      "start": 193.95,
+      "end": 202.6,
+      "duration": 8.65,
+      "bg_file": "bg_kashi_ghats.jpg",
+      "palette": "indigo_gold",
+      "lighting": "night",
+      "characters": [
+        "shani_boy"
+      ],
+      "action": "kashi_tapasya",
+      "objective": "Young Shani walks to Kashi and meditates through years of cycles",
+      "subtitles": false,
+      "transition": "cut",
+      "audio_cue": "wind"
+    },
+    {
+      "scene_id": "A5",
+      "shot_id": "S18",
+      "act": 5,
+      "start": 202.6,
+      "end": 218.8,
+      "duration": 16.2,
+      "bg_file": "bg_kashi_ghats.jpg",
+      "palette": "cyan_gold",
+      "lighting": "divine",
+      "characters": [
+        "shiva",
+        "shani"
+      ],
+      "action": "shiva_boon",
+      "objective": "Lord Shiva manifests bestowing the golden Scales of Justice upon Shani",
+      "subtitles": false,
+      "transition": "cut",
+      "audio_cue": "thunder"
+    },
+    {
+      "scene_id": "A5",
+      "shot_id": "S19",
+      "act": 5,
+      "start": 218.8,
+      "end": 227.4,
+      "duration": 8.6,
+      "bg_file": "bg_kashi_ghats.jpg",
+      "palette": "gold_indigo",
+      "lighting": "dawn2",
+      "characters": [
+        "shani",
+        "devotee"
+      ],
+      "action": "lord_justice",
+      "objective": "Shani rises as impartial Karma-phala Nyayadhisha balancing all souls",
+      "subtitles": false,
+      "transition": "cut",
+      "audio_cue": "none"
+    },
+    {
+      "scene_id": "A5",
+      "shot_id": "S20",
+      "act": 5,
+      "start": 227.4,
+      "end": 240.4,
+      "duration": 13.0,
+      "bg_file": "bg_navagraha_cosmos.jpg",
+      "palette": "cosmic_indigo",
+      "lighting": "starlight",
+      "characters": [
+        "shani"
+      ],
+      "action": "crow_cosmos",
+      "objective": "Shanaishchara rides his black crow slowly among the nine Navagrahas",
+      "subtitles": false,
+      "transition": "fade",
+      "audio_cue": "wind"
+    },
+    {
+      "scene_id": "A6",
+      "shot_id": "S21",
+      "act": 6,
+      "start": 240.4,
+      "end": 257.0,
+      "duration": 16.6,
+      "bg_file": "bg_chamber_night.jpg",
+      "palette": "teal_amber",
+      "lighting": "lamp",
+      "characters": [
+        "shani",
+        "shani_wife"
+      ],
+      "action": "wife_curse",
+      "objective": "Meditating Shani ignores his waiting wife who raises her arm in curse",
+      "subtitles": false,
+      "transition": "cut",
+      "audio_cue": "none"
+    },
+    {
+      "scene_id": "A6",
+      "shot_id": "S22",
+      "act": 6,
+      "start": 257.0,
+      "end": 263.0,
+      "duration": 6.0,
+      "bg_file": "bg_ram_setu.jpg",
+      "palette": "sunset_crimson",
+      "lighting": "heroic",
+      "characters": [
+        "hanuman",
+        "shani"
+      ],
+      "action": "tail_wrap",
+      "objective": "Mighty Hanuman wraps his curling tail tightly around Shani",
+      "subtitles": false,
+      "transition": "cut",
+      "audio_cue": "none"
+    },
+    {
+      "scene_id": "A6",
+      "shot_id": "S23",
+      "act": 6,
+      "start": 263.0,
+      "end": 271.2,
+      "duration": 8.2,
+      "bg_file": "bg_ram_setu.jpg",
+      "palette": "ember_storm",
+      "lighting": "action",
+      "characters": [
+        "hanuman",
+        "shani"
+      ],
+      "action": "boulder_slam",
+      "objective": "Hanuman leaps across Ram Setu dragging Shani over jagged boulders",
+      "subtitles": false,
+      "transition": "cut",
+      "audio_cue": "none"
+    },
+    {
+      "scene_id": "A6",
+      "shot_id": "S24",
+      "act": 6,
+      "start": 271.2,
+      "end": 289.4,
+      "duration": 18.2,
+      "bg_file": "bg_ram_setu.jpg",
+      "palette": "gold_amber",
+      "lighting": "warm",
+      "characters": [
+        "hanuman",
+        "shani",
+        "devotee"
+      ],
+      "action": "oil_vow",
+      "objective": "Hanuman soothes Shani with oil; Shani vows to spare Hanuman devotees",
+      "subtitles": false,
+      "transition": "fade",
+      "audio_cue": "bell"
+    },
+    {
+      "scene_id": "A7",
+      "shot_id": "S25",
+      "act": 7,
+      "start": 289.4,
+      "end": 309.85,
+      "duration": 20.45,
+      "bg_file": "bg_ujjain_court.jpg",
+      "palette": "royal_crimson",
+      "lighting": "dusk",
+      "characters": [
+        "vikramaditya",
+        "shani"
+      ],
+      "action": "court_pride",
+      "objective": "Proud Vikramaditya mocks Shani in court under Shani's cold gaze",
+      "subtitles": false,
+      "transition": "cut",
+      "audio_cue": "none"
+    },
+    {
+      "scene_id": "A7",
+      "shot_id": "S26",
+      "act": 7,
+      "start": 309.85,
+      "end": 320.5,
+      "duration": 10.65,
+      "bg_file": "bg_desert_hills.jpg",
+      "palette": "moon_indigo",
+      "lighting": "night",
+      "characters": [
+        "stranger",
+        "vikramaditya"
+      ],
+      "action": "horse_vanish",
+      "objective": "Wild black horse bolts across moonlit hills and vanishes in smoke",
+      "subtitles": false,
+      "transition": "cut",
+      "audio_cue": "wind"
+    },
+    {
+      "scene_id": "A7",
+      "shot_id": "S27",
+      "act": 7,
+      "start": 320.5,
+      "end": 328.75,
+      "duration": 8.25,
+      "bg_file": "bg_ujjain_court.jpg",
+      "palette": "shadow_amber",
+      "lighting": "lamp",
+      "characters": [
+        "vikramaditya",
+        "guard"
+      ],
+      "action": "necklace_arrest",
+      "objective": "Priceless necklace disappears; guards seize shocked King Vikramaditya",
+      "subtitles": false,
+      "transition": "cut",
+      "audio_cue": "none"
+    },
+    {
+      "scene_id": "A7",
+      "shot_id": "S28",
+      "act": 7,
+      "start": 328.75,
+      "end": 338.05,
+      "duration": 9.3,
+      "bg_file": "bg_ujjain_night.jpg",
+      "palette": "somber_indigo",
+      "lighting": "dusk",
+      "characters": [
+        "vikramaditya"
+      ],
+      "action": "oil_press",
+      "objective": "Humbled king turns the oil-press wheel for seven and a half long years",
+      "subtitles": false,
+      "transition": "cut",
+      "audio_cue": "none"
+    },
+    {
+      "scene_id": "A7",
+      "shot_id": "S29",
+      "act": 7,
+      "start": 338.05,
+      "end": 349.4,
+      "duration": 11.35,
+      "bg_file": "bg_ujjain_night.jpg",
+      "palette": "lamp_gold",
+      "lighting": "night",
+      "characters": [
+        "vikramaditya",
+        "princess"
+      ],
+      "action": "lamps_ignite",
+      "objective": "Midnight song ignites oil lamps across Ujjain as the princess listens",
+      "subtitles": false,
+      "transition": "cut",
+      "audio_cue": "none"
+    },
+    {
+      "scene_id": "A7",
+      "shot_id": "S30",
+      "act": 7,
+      "start": 349.4,
+      "end": 365.5,
+      "duration": 16.1,
+      "bg_file": "bg_ujjain_court.jpg",
+      "palette": "divine_gold",
+      "lighting": "sunrise",
+      "characters": [
+        "shani",
+        "vikramaditya"
+      ],
+      "action": "boon_restore",
+      "objective": "Selfless king prays for others; moved Shani restores crown and kingdom",
+      "subtitles": false,
+      "transition": "fade",
+      "audio_cue": "energy"
+    },
+    {
+      "scene_id": "A8",
+      "shot_id": "S31",
+      "act": 8,
+      "start": 365.5,
+      "end": 380.7,
+      "duration": 15.2,
+      "bg_file": "bg_navagraha_cosmos.jpg",
+      "palette": "cosmic_gold",
+      "lighting": "starlight",
+      "characters": [],
+      "action": "saturn_orbit",
+      "objective": "Golden-ringed Saturn glides slowly along its 29.5-year solar orbit",
+      "subtitles": false,
+      "transition": "cut",
+      "audio_cue": "wind"
+    },
+    {
+      "scene_id": "A8",
+      "shot_id": "S32",
+      "act": 8,
+      "start": 380.7,
+      "end": 389.49,
+      "duration": 8.79,
+      "bg_file": "bg_navagraha_cosmos.jpg",
+      "palette": "cosmic_amber",
+      "lighting": "starlight",
+      "characters": [
+        "astronomer"
+      ],
+      "action": "astronomers_end",
+      "objective": "Ancient Indian astronomers gaze up at gleaming Saturn in quiet awe",
+      "subtitles": false,
+      "transition": "fade",
+      "audio_cue": "none"
+    }
+  ]
+}

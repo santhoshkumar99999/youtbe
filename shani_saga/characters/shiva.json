@@ -1,0 +1,15 @@
+{
+  "id": "shiva",
+  "name": "Lord Shiva (Parameshwara)",
+  "role": "Bestower of Shani's boon of impartial justice",
+  "skin": "6b8ca8",
+  "palette": {
+    "metal": "e6b355",
+    "cloth": "b66a2e",
+    "sash": "2a4e73",
+    "hair": "1c1828",
+    "accent": "e8f3ff"
+  },
+  "motif": "crescent_moon_jata",
+  "weapon": "trishula"
+}

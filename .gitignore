@@ -5,3 +5,7 @@ sati_saga/voiceover/
 sati_saga/audio/
 *.wav
 *.tmp.mp4
+shani_saga/cache/
+shani_saga/final/*.mp4
+shani_saga/final/*.m4a
+shani_saga/final/segments.txt

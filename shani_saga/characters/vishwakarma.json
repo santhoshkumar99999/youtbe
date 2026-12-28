@@ -1,0 +1,15 @@
+{
+  "id": "vishwakarma",
+  "name": "Vishwakarma",
+  "role": "Divine architect who tempered Surya's radiance",
+  "skin": "cb8d5f",
+  "palette": {
+    "metal": "efb952",
+    "cloth": "b36829",
+    "sash": "e4c078",
+    "hair": "e8dfd0",
+    "accent": "fff2b8"
+  },
+  "motif": "golden_wheel",
+  "weapon": "chisel"
+}

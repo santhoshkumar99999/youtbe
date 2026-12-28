@@ -1,0 +1,15 @@
+{
+  "id": "stranger",
+  "name": "Mysterious Horse Trader",
+  "role": "Stranger who brought the ill-fated black steed",
+  "skin": "5f4e59",
+  "palette": {
+    "metal": "9e8d75",
+    "cloth": "243545",
+    "sash": "4d3257",
+    "hair": "15101a",
+    "accent": "b39ddb"
+  },
+  "motif": "hooded_cloak",
+  "weapon": null
+}

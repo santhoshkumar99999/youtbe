@@ -1,0 +1,15 @@
+{
+  "id": "vikramaditya",
+  "name": "King Vikramaditya",
+  "role": "Renowned ruler of Ujjain tested by Shani",
+  "skin": "c48155",
+  "palette": {
+    "metal": "ebb44a",
+    "cloth": "7c2130",
+    "sash": "d16230",
+    "hair": "1d131d",
+    "accent": "ffe399"
+  },
+  "motif": "royal_sun_crest",
+  "weapon": "talwar"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "devotee",
+  "name": "Devotee",
+  "role": "Worshippers offering sesame oil on Saturday",
+  "skin": "bd7d54",
+  "palette": {
+    "metal": "dfad4d",
+    "cloth": "a8562b",
+    "sash": "d98c38",
+    "hair": "1d141b",
+    "accent": "ffe79e"
+  },
+  "motif": "namaskar",
+  "weapon": null
+}

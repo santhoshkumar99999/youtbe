@@ -1,0 +1,15 @@
+{
+  "id": "hanuman",
+  "name": "Lord Hanuman",
+  "role": "Mighty Vanara devotee of Rama",
+  "skin": "d96832",
+  "palette": {
+    "metal": "f2be49",
+    "cloth": "a8261e",
+    "sash": "f4a938",
+    "hair": "7c2f17",
+    "accent": "fff0a6"
+  },
+  "motif": "curling_tail",
+  "weapon": "gada"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "surya",
+  "name": "Lord Surya",
+  "role": "Sun God riding the seven-horse golden chariot",
+  "skin": "e89447",
+  "palette": {
+    "metal": "f5c14d",
+    "cloth": "b83924",
+    "sash": "f29b2e",
+    "hair": "2c1512",
+    "accent": "fff1a8"
+  },
+  "motif": "twenty_four_ray_sun",
+  "weapon": "lotus_scepter"
+}

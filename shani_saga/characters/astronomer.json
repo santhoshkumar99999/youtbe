@@ -1,0 +1,15 @@
+{
+  "id": "astronomer",
+  "name": "Ancient Indian Astronomer",
+  "role": "Observed Saturn's slow 29.5-year orbit",
+  "skin": "b67d57",
+  "palette": {
+    "metal": "e6b554",
+    "cloth": "a6672b",
+    "sash": "e3d0a8",
+    "hair": "e4dccf",
+    "accent": "fff2bc"
+  },
+  "motif": "armillary",
+  "weapon": null
+}

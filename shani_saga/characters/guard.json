@@ -1,0 +1,15 @@
+{
+  "id": "guard",
+  "name": "Royal Guard",
+  "role": "City guard who arrests Vikramaditya",
+  "skin": "8c5c45",
+  "palette": {
+    "metal": "d4a448",
+    "cloth": "5e2a2c",
+    "sash": "99432d",
+    "hair": "1b1318",
+    "accent": "f0ce7a"
+  },
+  "motif": "spear",
+  "weapon": "spear"
+}

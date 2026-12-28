@@ -1,0 +1,15 @@
+{
+  "id": "princess",
+  "name": "Princess",
+  "role": "Enchanted by Vikramaditya's midnight song",
+  "skin": "d79c73",
+  "palette": {
+    "metal": "ecc057",
+    "cloth": "246e68",
+    "sash": "c84654",
+    "hair": "1b121c",
+    "accent": "ffecb3"
+  },
+  "motif": "lotus_veil",
+  "weapon": null
+}

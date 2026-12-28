@@ -1,0 +1,15 @@
+{
+  "id": "chhaya",
+  "name": "Devi Chhaya",
+  "role": "Living shadow born from Sanjna",
+  "skin": "5c5070",
+  "palette": {
+    "metal": "b69a74",
+    "cloth": "3d2c54",
+    "sash": "6e487a",
+    "hair": "16101f",
+    "accent": "c9a7eb"
+  },
+  "motif": "eclipse_rim",
+  "weapon": null
+}
