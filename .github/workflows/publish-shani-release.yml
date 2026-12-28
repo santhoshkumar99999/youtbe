@@ -1,0 +1,36 @@
+name: Publish Existing Shani Saga MP4 to Release
+
+on:
+  push:
+    branches: [shani-saga-video]
+    paths:
+      - ".github/workflows/publish-shani-release.yml"
+  workflow_dispatch:
+
+permissions:
+  actions: read
+  contents: write
+
+jobs:
+  publish:
+    name: Upload direct MP4 to GitHub Release
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Download already-rendered final MP4 from run 52296439224
+        run: |
+          mkdir -p dl
+          gh run download 52296439224 -R "${{ github.repository }}" -n shani-saga-telugu-final-clean -D dl
+          ls -lh dl/shani_saga_telugu_clean.mp4
+      - name: Upload direct MP4 asset to release shani-saga-clean
+        run: |
+          TAG="shani-saga-clean"
+          gh release view "$TAG" -R "${{ github.repository }}" >/dev/null 2>&1 || \
+            gh release create "$TAG" -R "${{ github.repository }}" --target shani-saga-video \
+              --title "Shani Saga (Clean 1080p24 — No Subtitles)" \
+              --notes "Direct MP4 download (no zip extraction needed). 1920x1080 @ 24fps, H.264 BT.709, 48kHz AAC, 389.49s, no subtitles." \
+              --latest=false
+          gh release upload "$TAG" dl/shani_saga_telugu_clean.mp4 -R "${{ github.repository }}" --clobber
+          echo "READY: https://github.com/${{ github.repository }}/releases/download/$TAG/shani_saga_telugu_clean.mp4"

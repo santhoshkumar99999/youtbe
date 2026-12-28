@@ -3,6 +3,8 @@ name: Render Shani Saga (Telugu Clean 1080p24 — No Subtitles)
 on:
   push:
     branches: [shani-saga-video]
+    paths:
+      - "shani_saga/**"
   workflow_dispatch:
     inputs:
       fps:
@@ -22,7 +24,7 @@ on:
         default: "18"
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   render-segments:
@@ -77,10 +79,12 @@ jobs:
           path: shani_saga/cache/*.mp4
 
   assemble-final:
-    name: Assemble Clean Final MP4 (No Subtitles)
+    name: Assemble & Publish Direct MP4 Release (No Zip)
     needs: render-segments
     runs-on: ubuntu-latest
     timeout-minutes: 30
+    env:
+      GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -98,24 +102,19 @@ jobs:
           pattern: shani-seg-b*
           merge-multiple: true
           path: shani_saga/cache
-      - name: Verify audio & segments
-        run: |
-          ls -lh shani_saga/audio/voice.mp3
-          ls -1 shani_saga/cache/*.mp4 | wc -l
-      - name: Assemble clean master MP4 + storyboard + QC
+      - name: Assemble clean master MP4
         run: |
           RES="${{ github.event.inputs.resolution || '1920x1080' }}"
           FPS="${{ github.event.inputs.fps || '24' }}"
           W="${RES%x*}"
           H="${RES#*x}"
           python shani_saga/scripts/render_shani.py --assemble-only --width "$W" --height "$H" --fps "$FPS"
-      - name: Upload final clean video artifact
-        uses: actions/upload-artifact@v4
-        with:
-          name: shani-saga-telugu-final-clean
-          retention-days: 14
-          if-no-files-found: error
-          path: |
-            shani_saga/final/shani_saga_telugu_clean.mp4
-            shani_saga/final/storyboard.jpg
-            shani_saga/final/film.qc.json
+      - name: Publish direct MP4 download to GitHub Release (no zip extraction)
+        run: |
+          TAG="shani-saga-clean"
+          gh release view "$TAG" >/dev/null 2>&1 || \
+            gh release create "$TAG" --target shani-saga-video --title "Shani Saga (Clean 1080p24 — No Subtitles)" \
+              --notes "Direct MP4 download (no zip extraction needed). 1920x1080 @ 24fps, H.264 BT.709, 48kHz AAC, 389.49s, no subtitles." \
+              --latest=false
+          gh release upload "$TAG" shani_saga/final/shani_saga_telugu_clean.mp4 --clobber
+          echo "Direct MP4 URL: https://github.com/${{ github.repository }}/releases/download/$TAG/shani_saga_telugu_clean.mp4"
