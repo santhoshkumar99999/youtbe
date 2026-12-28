@@ -78,10 +78,14 @@ def render_storyboard(story: dict, cast: dict, out_path: Path, thumb_w: int = 48
         bg_name = s["bg_file"]
         if bg_name not in bg_cache:
             bg_cache[bg_name] = load_img(bg_name)
+        extra = None
+        if s["shot_id"] == "S24":
+            if "bg_shani_shrine.jpg" not in bg_cache:
+                bg_cache["bg_shani_shrine.jpg"] = load_img("bg_shani_shrine.jpg")
+            extra = bg_cache["bg_shani_shrine.jpg"]
         canvas.clear(sk.ColorSetARGB(255, 16, 10, 22))
-        # Capture mid-late hero frame where action is clearly legible
         t_sample = s["duration"] * (0.62 if s["shot_id"] not in ("S07", "S15", "S18", "S29", "S30") else 0.72)
-        render_shot_frame(canvas, s, t_sample, bg_cache[bg_name], cast)
+        render_shot_frame(canvas, s, t_sample, bg_cache[bg_name], cast, extra_bg=extra)
         arr = surf.makeImageSnapshot().toarray(colorType=sk.ColorType.kRGBA_8888_ColorType)
         im = Image.fromarray(arr[:, :, :3]).resize((thumb_w, thumb_h), Image.Resampling.LANCZOS)
         r, c = divmod(idx, cols)
@@ -94,13 +98,14 @@ def render_preview_strip(shot_id: str, story: dict, cast: dict, out_path: Path):
     """Render 4 progression frames (10%, 40%, 70%, 92%) of a single shot to verify motion."""
     shot = next(s for s in story["shots"] if s["shot_id"] == shot_id)
     bg = load_img(shot["bg_file"])
+    extra = load_img("bg_shani_shrine.jpg") if shot_id == "S24" else None
     surf = sk.Surface(1920, 1080)
     canvas = surf.getCanvas()
     tw, th = 640, 360
     strip = Image.new("RGB", (tw * 4, th), (18, 12, 24))
     for i, frac in enumerate((0.10, 0.40, 0.70, 0.92)):
         canvas.clear(sk.ColorSetARGB(255, 16, 10, 22))
-        render_shot_frame(canvas, shot, shot["duration"] * frac, bg, cast)
+        render_shot_frame(canvas, shot, shot["duration"] * frac, bg, cast, extra_bg=extra)
         arr = surf.makeImageSnapshot().toarray(colorType=sk.ColorType.kRGBA_8888_ColorType)
         strip.paste(Image.fromarray(arr[:, :, :3]).resize((tw, th), Image.Resampling.LANCZOS), (i * tw, 0))
     strip.save(out_path, quality=90)
@@ -130,7 +135,6 @@ def build_sfx_bed(story: dict, out_wav: Path, sr: int = 48000):
             dur = min(3.2, total_dur - s["start"])
             t = np.arange(int(dur * sr), dtype=np.float32) / sr
             noise = rng.normal(0, 1, len(t)).astype(np.float32)
-            # Low-pass via moving average
             k = 120
             low = np.convolve(noise, np.ones(k, dtype=np.float32) / k, mode="same")
             sig = low * np.exp(-t * 0.9) * np.minimum(1.0, t * 8.0) * 0.45
@@ -172,6 +176,11 @@ def render_shot_mp4(shot: dict, cast: dict, bg_cache: dict, w: int, h: int, fps:
     if bg_name not in bg_cache:
         bg_cache[bg_name] = load_img(bg_name)
     bg_img = bg_cache[bg_name]
+    extra_bg = None
+    if sid == "S24":
+        if "bg_shani_shrine.jpg" not in bg_cache:
+            bg_cache["bg_shani_shrine.jpg"] = load_img("bg_shani_shrine.jpg")
+        extra_bg = bg_cache["bg_shani_shrine.jpg"]
 
     sx, sy = w / 1920.0, h / 1080.0
     surf = sk.Surface(w, h)
@@ -192,7 +201,7 @@ def render_shot_mp4(shot: dict, cast: dict, bg_cache: dict, w: int, h: int, fps:
             canvas.clear(sk.ColorSetARGB(255, 16, 10, 22))
             canvas.save()
             canvas.scale(sx, sy)
-            render_shot_frame(canvas, shot, t_local, bg_img, cast)
+            render_shot_frame(canvas, shot, t_local, bg_img, cast, extra_bg=extra_bg)
             canvas.restore()
             raw = surf.makeImageSnapshot().toarray(colorType=sk.ColorType.kRGBA_8888_ColorType)
             proc.stdin.write(raw.tobytes())
