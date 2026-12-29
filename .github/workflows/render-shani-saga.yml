@@ -109,12 +109,24 @@ jobs:
           W="${RES%x*}"
           H="${RES#*x}"
           python shani_saga/scripts/render_shani.py --assemble-only --width "$W" --height "$H" --fps "$FPS"
+      - name: Run automated motion, IK, prop-parenting & optical frame-delta QC
+        run: |
+          python shani_saga/scripts/check_motion_v3.py --verify-mp4 shani_saga/final/shani_saga_telugu_clean.mp4 --out shani_saga/final/motion_report.json
+      - name: Upload QC reports & storyboard
+        uses: actions/upload-artifact@v4
+        with:
+          name: shani-saga-v3-qc
+          retention-days: 14
+          path: |
+            shani_saga/final/film.qc.json
+            shani_saga/final/motion_report.json
+            shani_saga/final/storyboard.jpg
       - name: Publish direct MP4 download to GitHub Release (no zip extraction)
         run: |
           TAG="shani-saga-clean"
           gh release view "$TAG" >/dev/null 2>&1 || \
-            gh release create "$TAG" --target shani-saga-video --title "Shani Saga (Clean 1080p24 — No Subtitles)" \
-              --notes "Direct MP4 download (no zip extraction needed). 1920x1080 @ 24fps, H.264 BT.709, 48kHz AAC, 389.49s, no subtitles." \
+            gh release create "$TAG" --target shani-saga-video --title "Shani Saga v3 (Clean 1080p24 — No Subtitles)" \
+              --notes "Direct MP4 download (no zip extraction needed). v3: Custom illustrated Tholu Bommalata puppets, sculpted 5-fingered articulated hands, keyframed poses, exact prop parenting, automated motion QC. 1920x1080 @ 24fps, H.264 BT.709, 48kHz AAC, 389.49s, no subtitles." \
               --latest=false
           gh release upload "$TAG" shani_saga/final/shani_saga_telugu_clean.mp4 --clobber
           echo "Direct MP4 URL: https://github.com/${{ github.repository }}/releases/download/$TAG/shani_saga_telugu_clean.mp4"

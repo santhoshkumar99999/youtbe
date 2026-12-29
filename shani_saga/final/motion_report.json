@@ -1,0 +1,247 @@
+{
+  "uniqueness": {
+    "cast_count": 17,
+    "max_similarity_pair": [
+      "chhaya",
+      "shani_wife",
+      0.847,
+      0.127
+    ],
+    "max_rgb_similarity": 0.682,
+    "flagged_too_similar": [],
+    "unique_ok": true
+  },
+  "kinematics": {
+    "shots_checked": 32,
+    "max_ik_err_px": 0.0,
+    "ik_ok": true,
+    "prop_issues": [],
+    "static_actors": [],
+    "shots": [
+      {
+        "shot_id": "S01",
+        "actors": 2,
+        "max_ik_err": 0.0,
+        "max_hand_motion_px": 155.4,
+        "max_prop_dist_px": 0.0
+      },
+      {
+        "shot_id": "S02",
+        "actors": 3,
+        "max_ik_err": 0.0,
+        "max_hand_motion_px": 135.5,
+        "max_prop_dist_px": 0.0
+      },
+      {
+        "shot_id": "S03",
+        "actors": 2,
+        "max_ik_err": 0.0,
+        "max_hand_motion_px": 330.7,
+        "max_prop_dist_px": 0.0
+      },
+      {
+        "shot_id": "S04",
+        "actors": 3,
+        "max_ik_err": 0.0,
+        "max_hand_motion_px": 70.1,
+        "max_prop_dist_px": 0.0
+      },
+      {
+        "shot_id": "S05",
+        "actors": 0,
+        "max_ik_err": 0.0,
+        "max_hand_motion_px": 0.0,
+        "max_prop_dist_px": 0.0
+      },
+      {
+        "shot_id": "S06",
+        "actors": 5,
+        "max_ik_err": 0.0,
+        "max_hand_motion_px": 279.5,
+        "max_prop_dist_px": 0.0
+      },
+      {
+        "shot_id": "S07",
+        "actors": 2,
+        "max_ik_err": 0.0,
+        "max_hand_motion_px": 507.3,
+        "max_prop_dist_px": 0.0
+      },
+      {
+        "shot_id": "S08",
+        "actors": 3,
+        "max_ik_err": 0.0,
+        "max_hand_motion_px": 504.6,
+        "max_prop_dist_px": 0.0
+      },
+      {
+        "shot_id": "S09",
+        "actors": 1,
+        "max_ik_err": 0.0,
+        "max_hand_motion_px": 31.8,
+        "max_prop_dist_px": 0.0
+      },
+      {
+        "shot_id": "S10",
+        "actors": 2,
+        "max_ik_err": 0.0,
+        "max_hand_motion_px": 336.2,
+        "max_prop_dist_px": 0.0
+      },
+      {
+        "shot_id": "S11",
+        "actors": 3,
+        "max_ik_err": 0.0,
+        "max_hand_motion_px": 228.0,
+        "max_prop_dist_px": 0.0
+      },
+      {
+        "shot_id": "S12",
+        "actors": 2,
+        "max_ik_err": 0.0,
+        "max_hand_motion_px": 365.1,
+        "max_prop_dist_px": 0.0
+      },
+      {
+        "shot_id": "S13",
+        "actors": 3,
+        "max_ik_err": 0.0,
+        "max_hand_motion_px": 323.1,
+        "max_prop_dist_px": 0.0
+      },
+      {
+        "shot_id": "S14",
+        "actors": 1,
+        "max_ik_err": 0.0,
+        "max_hand_motion_px": 282.6,
+        "max_prop_dist_px": 0.0
+      },
+      {
+        "shot_id": "S15",
+        "actors": 2,
+        "max_ik_err": 0.0,
+        "max_hand_motion_px": 76.2,
+        "max_prop_dist_px": 0.0
+      },
+      {
+        "shot_id": "S16",
+        "actors": 4,
+        "max_ik_err": 0.0,
+        "max_hand_motion_px": 175.0,
+        "max_prop_dist_px": 0.0
+      },
+      {
+        "shot_id": "S17",
+        "actors": 1,
+        "max_ik_err": 0.0,
+        "max_hand_motion_px": 761.8,
+        "max_prop_dist_px": 0.0
+      },
+      {
+        "shot_id": "S18",
+        "actors": 4,
+        "max_ik_err": 0.0,
+        "max_hand_motion_px": 288.8,
+        "max_prop_dist_px": 0.0
+      },
+      {
+        "shot_id": "S19",
+        "actors": 3,
+        "max_ik_err": 0.0,
+        "max_hand_motion_px": 146.3,
+        "max_prop_dist_px": 0.0
+      },
+      {
+        "shot_id": "S20",
+        "actors": 1,
+        "max_ik_err": 0.0,
+        "max_hand_motion_px": 811.3,
+        "max_prop_dist_px": 0.0
+      },
+      {
+        "shot_id": "S21",
+        "actors": 2,
+        "max_ik_err": 0.0,
+        "max_hand_motion_px": 621.6,
+        "max_prop_dist_px": 0.0
+      },
+      {
+        "shot_id": "S22",
+        "actors": 2,
+        "max_ik_err": 0.0,
+        "max_hand_motion_px": 154.7,
+        "max_prop_dist_px": 0.0
+      },
+      {
+        "shot_id": "S23",
+        "actors": 2,
+        "max_ik_err": 0.0,
+        "max_hand_motion_px": 1058.5,
+        "max_prop_dist_px": 0.0
+      },
+      {
+        "shot_id": "S24",
+        "actors": 4,
+        "max_ik_err": 0.0,
+        "max_hand_motion_px": 465.8,
+        "max_prop_dist_px": 0.0
+      },
+      {
+        "shot_id": "S25",
+        "actors": 3,
+        "max_ik_err": 0.0,
+        "max_hand_motion_px": 89.8,
+        "max_prop_dist_px": 0.0
+      },
+      {
+        "shot_id": "S26",
+        "actors": 3,
+        "max_ik_err": 0.0,
+        "max_hand_motion_px": 1317.5,
+        "max_prop_dist_px": 0.0
+      },
+      {
+        "shot_id": "S27",
+        "actors": 3,
+        "max_ik_err": 0.0,
+        "max_hand_motion_px": 792.8,
+        "max_prop_dist_px": 0.0
+      },
+      {
+        "shot_id": "S28",
+        "actors": 1,
+        "max_ik_err": 0.0,
+        "max_hand_motion_px": 1150.5,
+        "max_prop_dist_px": 0.0
+      },
+      {
+        "shot_id": "S29",
+        "actors": 2,
+        "max_ik_err": 0.0,
+        "max_hand_motion_px": 338.1,
+        "max_prop_dist_px": 0.0
+      },
+      {
+        "shot_id": "S30",
+        "actors": 2,
+        "max_ik_err": 0.0,
+        "max_hand_motion_px": 268.7,
+        "max_prop_dist_px": 0.0
+      },
+      {
+        "shot_id": "S31",
+        "actors": 0,
+        "max_ik_err": 0.0,
+        "max_hand_motion_px": 0.0,
+        "max_prop_dist_px": 0.0
+      },
+      {
+        "shot_id": "S32",
+        "actors": 2,
+        "max_ik_err": 0.0,
+        "max_hand_motion_px": 146.7,
+        "max_prop_dist_px": 0.0
+      }
+    ]
+  }
+}

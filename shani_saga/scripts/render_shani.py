@@ -22,7 +22,7 @@ SCRIPTS_DIR = Path(__file__).resolve().parent
 if str(SCRIPTS_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPTS_DIR))
 
-from shani_scenes import render_shot_frame  # noqa: E402
+from shani_scenes_v3 import render_shot_frame  # noqa: E402
 
 ROOT = SCRIPTS_DIR.parent
 BG_DIR = ROOT / "art" / "bg"
@@ -246,7 +246,6 @@ def assemble_final(story: dict, cast: dict, w: int, h: int, fps: int):
         "-i", str(mix_m4a),
         "-c:v", "copy", "-c:a", "copy",
         "-movflags", "+faststart",
-        "-shortest",
         str(out_mp4),
     ], check=True)
 
