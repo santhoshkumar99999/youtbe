@@ -1,0 +1,16 @@
+{
+  "file": "shani_saga_telugu_clean.mp4",
+  "size_mb": 360.23,
+  "width": 1920,
+  "height": 1080,
+  "fps": "24/1",
+  "expected_frames": 9348,
+  "actual_frames": 9348,
+  "video_codec": "h264",
+  "color_space": "bt709",
+  "audio_codec": "aac",
+  "audio_sample_rate": 48000,
+  "duration_s": 389.5,
+  "subtitles": false,
+  "sha256": "ee5600669fa1bc33"
+}
