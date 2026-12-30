@@ -24,8 +24,10 @@ from ink import D, G, I, Pen, R, Y, col, ease, lerp, paint
 
 ROOT = Path(__file__).resolve().parent.parent
 PUPPETS_DIR = ROOT / "art" / "puppets"
+PROPS_DIR = ROOT / "art" / "props"
 _RIG_META = None
 _PUPPET_IMGS: dict[str, sk.Image] = {}
+_PROP_IMGS: dict[str, sk.Image] = {}
 
 
 def load_rig_meta() -> dict:
@@ -48,9 +50,30 @@ def get_puppet_img(key: str) -> sk.Image | None:
     return im
 
 
+def get_prop_img(key: str) -> sk.Image | None:
+    if key in _PROP_IMGS:
+        return _PROP_IMGS[key]
+    p = PROPS_DIR / f"{key}.png"
+    if not p.exists():
+        return None
+    data = sk.Data.MakeWithCopy(p.read_bytes())
+    im = sk.Image.MakeFromEncoded(data)
+    if im is not None:
+        _PROP_IMGS[key] = im
+    return im
+
+
 def hex_rgb(h: str) -> tuple[int, int, int]:
     h = h.lstrip("#")
     return int(h[0:2], 16), int(h[2:4], 16), int(h[4:6], 16)
+
+
+def shade_hex(h: str, factor: float) -> str:
+    r, g, b = hex_rgb(h)
+    r = max(0, min(255, int(round(r * factor))))
+    g = max(0, min(255, int(round(g * factor))))
+    b = max(0, min(255, int(round(b * factor))))
+    return f"{r:02x}{g:02x}{b:02x}"
 
 
 def make_leather_paint(x1, y1, x2, y2, hi_hex: str, mid_hex: str, sh_hex: str, alpha: float = 1.0) -> sk.Paint:
@@ -416,18 +439,22 @@ def draw_oil_pot(p: Pen, x, y, s, tilt_deg=38.0, pour=0.0, t=0.0):
 
 
 def draw_swaddled_baby(p: Pen, x, y, s, t):
-    """Dark-as-amavasya newborn baby Shani cradled gently inside Chhaya's cupped hands."""
-    p.push(x, y + 2.5 * sin(t * 2.2), s, -10.0)
-    p.glow(0, 0, 74, "7c88d8", 0.30)
-    p.p("M-48 -10 Q-12 -32 34 -14 Q56 2 34 24 Q-12 36 -50 16 Q-58 2 -48 -10 Z", "4d356b", I, 2.3)
-    p.p("M-34 -6 Q-6 -20 20 -6", None, G, 2.0, 0.85)
-    p.p("M-28 8 Q-4 20 24 8", None, G, 2.0, 0.85)
-    p.e(-22, -4, 18, 17, "383c5e", I, 2.0)
-    p.e(-32, -16, 10, 8, "141122", I, 1.5)
-    p.e(-16, -2, 3.8, 3.4, "e8efff")
-    p.e(-15, -2, 1.8, 1.8, I)
-    p.e(-16, -12, 1.3, 2.4, "c5d4ff")
-    p.p("M-18 6 Q-12 10 -6 6", None, "9fa8da", 1.3)
+    """Painted dark-as-amavasya newborn baby Shani cradled gently inside Chhaya's cupped hands."""
+    bob = 2.5 * sin(t * 2.2)
+    p.push(x, y + bob, s, 14.0 + 2.0 * sin(t * 1.4))
+    p.glow(0, 0, 92, "8fa2ff", 0.42)
+    im = get_prop_img("baby_shani")
+    if im is not None:
+        iw, ih = im.width(), im.height()
+        dh = 114.0
+        dw = dh * (iw / ih)
+        samp = sk.SamplingOptions(sk.FilterMode.kLinear, sk.MipmapMode.kLinear)
+        bp = sk.Paint()
+        bp.setAntiAlias(True)
+        p.c.drawImageRect(im, sk.Rect.MakeXYWH(0, 0, iw, ih), sk.Rect.MakeXYWH(-dw * 0.5, -dh * 0.5, dw, dh), samp, bp)
+    else:
+        p.p("M-48 -10 Q-12 -32 34 -14 Q56 2 34 24 Q-12 36 -50 16 Q-58 2 -48 -10 Z", "4d356b", I, 2.3)
+        p.e(-22, -4, 18, 17, "383c5e", I, 2.0)
     p.pop()
 
 
@@ -524,24 +551,32 @@ def draw_vel(p: Pen, x, y, s, deg, t, glow=1.0):
 
 def draw_shani_idol(p: Pen, x, y, s, t, oil_flow=0.0, eye_glow=0.5):
     p.push(x, y, s)
-    p.e(0, 6, 98, 16, I, a=0.45)
-    p.box(-92, -62, 184, 66, "524957", I, 2.4)
-    p.box(-80, -52, 160, 46, "3c3442", G, 1.8)
-    p.p("M-58 -60 L-58 -228 Q-54 -296 0 -308 Q54 -296 58 -228 L58 -60 Z", "222433", I, 3.0)
-    p.p("M-40 -66 L-40 -216 Q-36 -266 0 -278 Q36 -266 40 -216 L40 -66 Z", "171824", "4f5470", 1.8)
-    p.p("M-32 -236 Q-14 -248 0 -238 Q14 -248 32 -236", None, "9098bf", 2.4, 0.7)
-    p.glow(0, -210, 62 * eye_glow, "ffd166", 0.52 * eye_glow)
-    p.e(-14, -212, 7.5, 4.5, "ffe399", I, 1.2)
-    p.e(14, -212, 7.5, 4.5, "ffe399", I, 1.2)
-    p.e(0, -234, 3.0, 6.0, "d8e6ff")
-    p.p("M-40 -145 Q0 -92 40 -145", None, "ff9e22", 14.0, 0.92)
-    for k in range(-3, 4):
-        p.e(k * 11, -135 + (9 - k * k) * 2.2, 6, 6, "ffb703" if k % 2 == 0 else "e63946", I, 0.8)
-    if oil_flow > 0.02:
-        for sx in (-16, 0, 14):
-            h_f = min(220.0, oil_flow * 220.0)
-            p.l(sx, -296, sx, -296 + h_f, "ffcf40", 3.2, 0.58 * oil_flow)
-        p.glow(0, -278, 42 * oil_flow, "ffbe33", 0.42 * oil_flow)
+    p.e(0, 6, 118, 18, I, a=0.45)
+    im = get_prop_img("shani_idol")
+    if im is not None:
+        iw, ih = im.width(), im.height()
+        dh = 340.0
+        dw = dh * (iw / ih)
+        left, top = -dw * 0.5, -dh * 0.994
+        samp = sk.SamplingOptions(sk.FilterMode.kLinear, sk.MipmapMode.kLinear)
+        bp = sk.Paint()
+        bp.setAntiAlias(True)
+        p.c.drawImageRect(im, sk.Rect.MakeXYWH(0, 0, iw, ih), sk.Rect.MakeXYWH(left, top, dw, dh), samp, bp)
+        # Exact eye glow overlays measured on shani_idol.png: (0.445, 0.395) & (0.555, 0.395)
+        le_x, ey_y = left + 0.445 * dw, top + 0.395 * dh
+        re_x = left + 0.555 * dw
+        p.glow((le_x + re_x) * 0.5, ey_y, 68 * eye_glow, "ffd166", 0.36 * eye_glow)
+        for ex_p in (le_x, re_x):
+            p.glow(ex_p, ey_y, 18 * eye_glow, "ffe399", 0.48 * eye_glow)
+        if oil_flow > 0.02:
+            head_y = top + 0.255 * dh
+            h_f = min(200.0, oil_flow * 200.0)
+            for sx in (-12, 0, 11):
+                p.l(sx, head_y, sx, head_y + h_f, "ffcf40", 3.2, 0.46 * oil_flow)
+            p.glow(0, head_y + 10, 48 * oil_flow, "ffbe33", 0.42 * oil_flow)
+    else:
+        p.box(-92, -62, 184, 66, "524957", I, 2.4)
+        p.p("M-58 -60 L-58 -228 Q-54 -296 0 -308 Q54 -296 58 -228 L58 -60 Z", "222433", I, 3.0)
     p.pop()
 
 
@@ -562,64 +597,72 @@ def draw_scales(p: Pen, x, y, s, t, tilt_deg=0.0, glow=0.8):
 
 
 def draw_crow(p: Pen, x, y, s, t, wing_speed=5.0, facing=1):
-    flap = sin(t * wing_speed) * 32.0
-    p.push(x, y, s * facing, 0.0, s)
-    p.glow(0, -20, 125, "8fa2ff", 0.34)
-    p.push(-16, -24, 1.0, -32 - flap)
-    p.p("M0 0 Q-58 -68 -134 -46 Q-96 -14 -72 4 Q-42 -4 0 18 Z", "2b3057", "a0b2ff", 2.2)
-    p.p("M-12 -6 Q-62 -52 -118 -34", None, G, 1.8, 0.85)
+    """Painted giant indigo crow mount returning exact world-space crimson saddle anchor."""
+    bob = 4.5 * sin(t * wing_speed * 0.65)
+    pitch = 3.0 * sin(t * wing_speed * 0.65 - 0.6)
+    wing_breathe = 1.0 + 0.032 * sin(t * wing_speed)
+    im = get_prop_img("crow")
+    dh = 165.0
+    dw = dh * (im.width() / im.height()) if im is not None else 198.0
+    p.push(x, y + bob, s * facing, pitch, s * wing_breathe)
+    p.glow(0, -14, 145, "8fa2ff", 0.36)
+    if im is not None:
+        iw, ih = im.width(), im.height()
+        samp = sk.SamplingOptions(sk.FilterMode.kLinear, sk.MipmapMode.kLinear)
+        bp = sk.Paint()
+        bp.setAntiAlias(True)
+        p.c.drawImageRect(im, sk.Rect.MakeXYWH(0, 0, iw, ih), sk.Rect.MakeXYWH(-dw * 0.5, -dh * 0.5, dw, dh), samp, bp)
+    else:
+        p.p("M-68 12 Q-12 -32 62 -16 Q88 -6 72 24 Q10 42 -68 12 Z", "323861", "98abf2", 2.4)
     p.pop()
-    p.p("M-64 12 L-138 -2 L-128 18 L-142 30 L-62 28 Z", "252a4a", "92a4eb", 1.8)
-    p.p("M-68 12 Q-12 -32 62 -16 Q88 -6 72 24 Q10 42 -68 12 Z", "323861", "98abf2", 2.4)
-    p.p("M-32 4 Q8 -14 44 0", None, G, 1.5, 0.65)
-    p.p("M56 -12 Q78 -36 98 -18 Q88 6 58 8 Z", "384070", "a0b2ff", 2.2)
-    p.poly([(92, -16), (126, -8), (94, -2)], "f2c968", I, 1.4)
-    p.e(80, -16, 4.0, 4.0, "ffd86b", I, 0.8)
-    p.push(14, -20, 1.0, -18 + flap)
-    p.p("M0 0 Q-46 -78 -118 -64 Q-78 -20 -44 0 Z", "3b4375", G, 2.2)
-    p.p("M-8 -8 Q-48 -56 -102 -46", None, "c5d4ff", 1.4, 0.8)
-    p.pop()
-    p.l(-6, 26, -12, 48, G, 3.0)
-    p.l(14, 24, 18, 46, G, 3.0)
-    p.pop()
+    # Measured crimson saddle pad on crow.png: (0.44, 0.57) normalized
+    return {
+        "saddle": (x + facing * (0.44 - 0.5) * dw * s, y + bob + (0.57 - 0.5) * dh * s),
+    }
 
 
-def draw_horse(p: Pen, x, y, s, t, coat="201c2d", mane="0f0c18", gallop=1.0, facing=1, smoke_out=0.0):
-    """Sculpted horse returning exact world-space bridle_xy & saddle_xy so rider grips real reins!"""
+def draw_horse(p: Pen, x, y, s, t, coat="201c2d", mane="0f0c18", gallop=1.0, facing=1, smoke_out=0.0, img_key: str = None):
+    """Painted v4 horse/mare returning exact world-space bridle_xy & saddle_xy for rider reins!"""
     alpha = max(0.0, 1.0 - smoke_out)
+    bob = -8.5 * abs(sin(t * 7.8)) * gallop if gallop > 0.05 else -1.5 * sin(t * 1.8)
+    tilt = 3.2 * sin(t * 7.8 - 0.5) * gallop if gallop > 0.05 else 0.0
+    im = get_prop_img(img_key) if img_key else None
+    if im is not None:
+        iw, ih = im.width(), im.height()
+        dh = 212.0
+        dw = dh * (iw / ih)
+        # black_stallion.png faces RIGHT natively; golden_mare.png faces LEFT natively
+        nat_face = -1 if img_key == "golden_mare" else 1
+        sx_flip = facing * nat_face
+        p.e(x, y + dh * 0.49 * s, dw * 0.36 * s, 14 * s, I, a=0.40 * alpha)
+        if alpha > 0.02:
+            p.c.saveLayerAlpha(None, int(255 * alpha))
+            p.push(x, y + bob * s, s * sx_flip, tilt * sx_flip, s)
+            samp = sk.SamplingOptions(sk.FilterMode.kLinear, sk.MipmapMode.kLinear)
+            bp = sk.Paint()
+            bp.setAntiAlias(True)
+            p.c.drawImageRect(im, sk.Rect.MakeXYWH(0, 0, iw, ih), sk.Rect.MakeXYWH(-dw * 0.5, -dh * 0.5, dw, dh), samp, bp)
+            p.pop()
+            p.c.restore()
+        # Anchors measured off v4_anchor_grid.jpg (black_stallion faces right: saddle 0.47,0.36; bridle 0.86,0.39)
+        if img_key == "black_stallion":
+            sad_lx, sad_ly = (0.47 - 0.5) * dw, (0.36 - 0.5) * dh
+            br_lx, br_ly = (0.86 - 0.5) * dw, (0.39 - 0.5) * dh
+        else:
+            sad_lx, sad_ly = (0.50 - 0.5) * dw, (0.36 - 0.5) * dh
+            br_lx, br_ly = (0.14 - 0.5) * dw, (0.32 - 0.5) * dh
+        return {
+            "bridle": (x + sx_flip * br_lx * s, y + (bob + br_ly) * s),
+            "saddle": (x + sx_flip * sad_lx * s, y + (bob + sad_ly) * s),
+        }
+
+    # Legacy fallback if called without img_key
     p.push(x, y, s * facing, 0.0, s)
-    bob = -9.0 * sin(t * 9.5) * gallop if gallop > 0.05 else 0.0
     p.e(0, 92, 92, 11, I, a=0.38 * alpha)
     if alpha > 0.02:
         p.c.saveLayerAlpha(None, int(255 * alpha))
         p.push(0, bob)
-        ph = t * 10.0 * (1.0 if gallop > 0.05 else 0.0)
-        for side, base_x, front in ((-1, -46, False), (1, -38, False), (-1, 38, True), (1, 46, True)):
-            sw = (36.0 if front else 30.0) * gallop * sin(ph + (0.0 if side > 0 else pi) + (1.2 if front else 0.0))
-            knee_x = base_x + sw * 0.55
-            knee_y = 48 - (14.0 * max(0.0, sin(ph + (0 if front else 1.5))) if gallop > 0.05 else 0.0)
-            hoof_x = base_x + sw
-            hoof_y = 88 - (18.0 * max(0.0, cos(ph + (0 if side > 0 else pi))) if gallop > 0.05 else 0.0)
-            p.l(base_x, 12, knee_x, knee_y, I, 14.0)
-            p.l(base_x, 12, knee_x, knee_y, coat, 10.0)
-            p.l(knee_x, knee_y, hoof_x, hoof_y, I, 10.0)
-            p.l(knee_x, knee_y, hoof_x, hoof_y, coat, 6.8)
-            p.e(hoof_x, hoof_y + 2, 6.5, 4.5, "120e1a", I, 1.0)
-        tail_ang = 12 * sin(t * 7.0) * gallop - 18.0
-        p.push(-66, -12, 1.0, tail_ang)
-        p.p("M0 0 Q-38 -12 -52 38 Q-36 18 -24 58 Q-12 22 0 18 Z", mane, I, 1.8)
-        p.pop()
         p.p("M-68 -8 Q-76 -28 -50 -30 Q-10 -24 38 -32 Q74 -34 72 -6 Q74 18 42 22 Q0 24 -44 20 Q-70 16 -68 -8 Z", coat, I, 2.5)
-        p.p("M-26 -29 Q6 -12 26 -29 L22 -4 Q0 6 -22 -4 Z", "9c2530", G, 2.0)
-        p.p("M44 -14 Q58 -68 78 -86 Q98 -78 88 -48 Q74 -12 64 12 Z", coat, I, 2.5)
-        p.p("M72 -84 Q102 -80 120 -52 Q112 -40 94 -42 Q80 -54 70 -64 Z", coat, I, 2.3)
-        p.poly([(72, -82), (68, -102), (82, -88)], coat, I, 1.8)
-        p.poly([(82, -84), (82, -100), (92, -86)], coat, I, 1.8)
-        p.e(88, -68, 3.8, 3.5, "ffe49e", I, 0.8)
-        p.p("M52 -78 Q38 -56 32 -28 Q48 -36 52 -60 Z", mane, I, 1.4)
-        # Ornate gold bridle at muzzle (anchor for reins!)
-        p.l(94, -44, 114, -52, G, 2.8)
-        p.e(104, -48, 4.0, 4.0, Y, I, 0.8)
         p.pop()
         p.c.restore()
     p.pop()
@@ -630,41 +673,79 @@ def draw_horse(p: Pen, x, y, s, t, coat="201c2d", mane="0f0c18", gallop=1.0, fac
 
 
 def draw_surya_chariot(p: Pen, x, y, s, t, surya_meta):
-    p.push(x, y, s)
-    p.glow(0, -10, 320, "ffbe33", 0.36)
-    for k in range(7):
-        hy = -58 + k * 21
-        hx = 265 + (k % 2) * 32 - abs(k - 3) * 14
-        draw_horse(p, hx, hy + 8 * sin(t * 9.0 + k), 0.72, t + k * 0.32, coat="f5e8ce" if k % 2 == 0 else "e3c798", mane="e6a13a", gallop=1.0, facing=1)
-    for k in range(7):
-        p.l(65, -28, 290 + (k % 2) * 28, -90 + k * 19, G, 2.0, 0.88)
-    p.box(-108, -74, 198, 12, G, I, 2.0)
-    p.p("M-128 32 L115 32 L126 -38 L-96 -38 Q-128 -38 -128 32 Z", "c97a26", I, 3.0)
-    # Draw Surya standing majestically INSIDE his golden chariot behind the front rail!
-    draw_actor_v3(p, "surya", surya_meta, -14, 38, t, scale=0.80, facing=1, action="hold", expr="calm", weapon_glow=1.0, no_weapon=True)
-    p.p("M-112 20 L102 20 L110 -24 L-88 -24 Z", "992626", G, 2.5)
-    p.push(-16, 46, 1.0, t * 185.0)
-    p.sun_disc(0, 0, 74, 16, G, Y, D)
-    p.e(0, 0, 20, 20, R, I, 2.0)
-    p.pop()
+    """Painted ornate golden chariot with 6 galloping white horses + Surya standing inside the open canopy."""
+    bob = -6.0 * sin(t * 7.2)
+    im = get_prop_img("surya_chariot")
+    p.push(x, y + bob, s)
+    p.glow(-60, -10, 390, "ffbe33", 0.36)
+    if im is not None:
+        iw, ih = im.width(), im.height()
+        dw = 920.0
+        dh = dw * (ih / iw)
+        left, top = -dw * 0.44, -dh * 0.56
+        # Warm solar aura inside canopy arch + Surya standing clearly inside behind the front gold rail!
+        canopy_cx = left + 0.205 * dw
+        canopy_feet_y = top + 0.75 * dh
+        p.glow(canopy_cx, top + 0.46 * dh, 96, "ffdf7a", 0.65)
+        p.c.save()
+        p.c.clipRect(sk.Rect.MakeXYWH(left + 0.115 * dw, top + 0.28 * dh, 0.22 * dw, 0.29 * dh))
+        draw_actor_v3(
+            p, "surya", surya_meta, canopy_cx, canopy_feet_y, t,
+            scale=0.50, facing=1, action="hold", expr="calm",
+            weapon_glow=0.95, no_weapon=True,
+        )
+        p.c.restore()
+        samp = sk.SamplingOptions(sk.FilterMode.kLinear, sk.MipmapMode.kLinear)
+        bp = sk.Paint()
+        bp.setAntiAlias(True)
+        p.c.drawImageRect(im, sk.Rect.MakeXYWH(0, 0, iw, ih), sk.Rect.MakeXYWH(left, top, dw, dh), samp, bp)
+        # Subtle rotating golden spoke shimmer overlaid right on the painted sun wheel (0.18, 0.80)
+        wx = left + 0.18 * dw
+        wy = top + 0.80 * dh
+        p.push(wx, wy, 1.0, t * 210.0)
+        for k in range(8):
+            a = k * pi / 4.0
+            p.l(14 * cos(a), 14 * sin(a), 64 * cos(a), 64 * sin(a), "ffe88a", 2.2, 0.32)
+        p.glow(0, 0, 58, "ffcf4a", 0.30)
+        p.pop()
+    else:
+        p.box(-108, -74, 198, 12, G, I, 2.0)
+        draw_actor_v3(p, "surya", surya_meta, -14, 38, t, scale=0.80, facing=1, action="hold", expr="calm", weapon_glow=1.0, no_weapon=True)
     p.pop()
 
 
 def draw_oil_press(p: Pen, x, y, s, t, turn_angle=0.0):
-    """Sculpted stone oil mill returning exact world-space rotating beam handle anchor!"""
-    p.push(x, y, s)
-    p.e(0, 12, 160, 26, I, a=0.45)
-    p.p("M-118 0 L-96 -110 Q0 -132 96 -110 L118 0 Q0 28 -118 0 Z", "4a4340", I, 3.0)
-    p.p("M-82 -106 Q0 -84 82 -106 Q0 -130 -82 -106 Z", "2b2524", G, 2.2)
-    p.p("M-48 -106 Q0 -96 48 -106", None, "c99d3b", 4.0, 0.72)
-    p.p("M-26 -108 L-10 -268 L14 -268 L28 -108 Z", "6b4832", I, 2.8)
+    """Painted carved granite-and-brass ghani oil mill with rotating wooden beam from central stump."""
+    im = get_prop_img("oil_press")
+    dh = 240.0
+    dw = dh * (im.width() / im.height()) if im is not None else 230.0
+    stump_y = -dh * 0.945  # measured stump top ~0.055 from top edge
     bx = 228 * cos(turn_angle)
     by = -182 + 28 * sin(turn_angle)
-    p.l(0, -238, bx, by, I, 20.0)
-    p.l(0, -238, bx, by, "7d5438", 13.0)
-    p.l(bx, by, bx, by + 58, I, 12.0)
-    p.l(bx, by, bx, by + 58, "5e3e28", 7.0)
-    p.e(0, -238, 12, 12, G, I, 1.5)
+    p.push(x, y, s)
+    p.e(0, 12, 160, 26, I, a=0.45)
+    # Draw rotating beam behind stump if sin(ang) < 0, otherwise after base
+    def _draw_beam():
+        p.l(0, stump_y + 10, bx, by, I, 22.0)
+        p.l(0, stump_y + 10, bx, by, "7d5438", 14.5)
+        p.l(0, stump_y + 6, bx, by - 4, "a87550", 3.5, 0.65)
+        p.l(bx, by, bx, by + 60, I, 13.0)
+        p.l(bx, by, bx, by + 60, "5e3e28", 8.0)
+        p.e(0, stump_y + 10, 15, 11, G, I, 1.8)
+        p.e(0, stump_y + 10, 6, 4.5, Y, I, 0.9)
+
+    if sin(turn_angle) < 0:
+        _draw_beam()
+    if im is not None:
+        iw, ih = im.width(), im.height()
+        samp = sk.SamplingOptions(sk.FilterMode.kLinear, sk.MipmapMode.kLinear)
+        bp = sk.Paint()
+        bp.setAntiAlias(True)
+        p.c.drawImageRect(im, sk.Rect.MakeXYWH(0, 0, iw, ih), sk.Rect.MakeXYWH(-dw * 0.5, -dh * 0.991, dw, dh), samp, bp)
+    else:
+        p.p("M-118 0 L-96 -110 Q0 -132 96 -110 L118 0 Q0 28 -118 0 Z", "4a4340", I, 3.0)
+    if sin(turn_angle) >= 0:
+        _draw_beam()
     p.pop()
     return {
         "handle": (x + bx * s, y + (by + 24) * s),
@@ -771,33 +852,67 @@ def _draw_matched_legs(p: Pen, action: str, kick_amt: float, foot_y: float, skin
     gl = gold.lstrip("#")
     sk_m, sk_h, sk_s = skin.lstrip("#"), hi.lstrip("#"), sh.lstrip("#")
     w_hip = body_h * (0.14 if is_fem else 0.16)
-    cl_hi = "d67a58" if is_fem else "9c463c"
-    cl_sh = "2d1414"
+    cl_hi = shade_hex(cl, 1.38)
+    cl_sh = shade_hex(cl, 0.48)
+    cl_mid = shade_hex(cl, 0.92)
 
     if action in ("sit", "meditate"):
         sf = body_h / 465.0
-        p.p(f"M{-w_hip*0.58:.1f} {waist_y+14*sf:.1f} Q{-w_hip*1.28:.1f} {foot_y-38*sf:.1f} {-w_hip*1.02:.1f} {foot_y-4*sf:.1f} Q0 {foot_y+6*sf:.1f} {w_hip*1.02:.1f} {foot_y-4*sf:.1f} Q{w_hip*1.28:.1f} {foot_y-38*sf:.1f} {w_hip*0.58:.1f} {waist_y+14*sf:.1f} Z", cl, I, 2.3)
-        p.p(f"M{-w_hip*1.00:.1f} {foot_y-22*sf:.1f} Q{-w_hip*0.20:.1f} {foot_y-44*sf:.1f} {w_hip*0.58:.1f} {foot_y-24*sf:.1f}", None, "1e1420", 2.0, 0.36)
-        p.p(f"M{-w_hip*0.96:.1f} {foot_y-14*sf:.1f} Q0 {foot_y-2*sf:.1f} {w_hip*0.96:.1f} {foot_y-14*sf:.1f}", None, gl, 4.0, 0.90)
-        _draw_sculpted_foot(p, -body_h * 0.082, foot_y - 9, sf * 0.62, 0, sk_m, sk_h, sk_s, gl)
-        _draw_sculpted_foot(p, body_h * 0.082, foot_y - 9, sf * 0.62, 0, sk_m, sk_h, sk_s, gl)
+        # Draped lotus-pose thighs with sculpted left/right knee contours & gold brocade hem
+        lp = sk.Path()
+        lp.moveTo(-w_hip * 0.62, waist_y + 10 * sf)
+        lp.cubicTo(-w_hip * 1.18, waist_y + 34 * sf, -w_hip * 1.34, foot_y - 26 * sf, -w_hip * 1.06, foot_y - 4 * sf)
+        lp.quadTo(-w_hip * 0.42, foot_y + 8 * sf, 0, foot_y + 4 * sf)
+        lp.quadTo(w_hip * 0.42, foot_y + 8 * sf, w_hip * 1.06, foot_y - 4 * sf)
+        lp.cubicTo(w_hip * 1.34, foot_y - 26 * sf, w_hip * 1.18, waist_y + 34 * sf, w_hip * 0.62, waist_y + 10 * sf)
+        lp.close()
+        p.c.drawPath(lp, make_leather_paint(-w_hip * 1.1, waist_y, w_hip * 1.1, foot_y, cl_hi, cl_mid, cl_sh))
+        p.c.drawPath(lp, paint(I, 2.4))
+        # Inner thigh & knee fold creases
+        p.p(f"M{-w_hip*0.86:.1f} {foot_y-28*sf:.1f} Q{-w_hip*0.24:.1f} {foot_y-48*sf:.1f} {w_hip*0.18:.1f} {foot_y-16*sf:.1f}", None, cl_sh, 2.4, 0.65)
+        p.p(f"M{w_hip*0.82:.1f} {foot_y-26*sf:.1f} Q{w_hip*0.20:.1f} {foot_y-42*sf:.1f} {-w_hip*0.16:.1f} {foot_y-14*sf:.1f}", None, cl_hi, 1.8, 0.45)
+        # Central pleats fan
+        for kf in (-0.28, 0.0, 0.28):
+            p.p(f"M{kf*w_hip*0.5:.1f} {waist_y+14*sf:.1f} Q{kf*w_hip*1.1:.1f} {(waist_y+foot_y)*0.54:.1f} {kf*w_hip*1.6:.1f} {foot_y-12*sf:.1f}", None, cl_sh, 1.7, 0.50)
+        # Double gold temple border along bottom hem & knees
+        p.p(f"M{-w_hip*1.02:.1f} {foot_y-14*sf:.1f} Q0 {foot_y-2*sf:.1f} {w_hip*1.02:.1f} {foot_y-14*sf:.1f}", None, gl, 4.4, 0.92)
+        p.p(f"M{-w_hip*0.98:.1f} {foot_y-20*sf:.1f} Q0 {foot_y-8*sf:.1f} {w_hip*0.98:.1f} {foot_y-20*sf:.1f}", None, shade_hex(gl, 1.15), 1.6, 0.72)
+        _draw_sculpted_foot(p, -body_h * 0.072, foot_y - 8 * sf, sf * 0.60, -4, sk_m, sk_h, sk_s, gl)
+        _draw_sculpted_foot(p, body_h * 0.072, foot_y - 8 * sf, sf * 0.60, 4, sk_m, sk_h, sk_s, gl)
         return
 
     if action == "kneel":
         sf = body_h / 465.0
-        _draw_sculpted_leg_seg(p, -w_hip * 0.14, waist_y + 14 * sf, -body_h * 0.075, foot_y - 16 * sf, 18 * sf, 20 * sf, 12 * sf, 0.45, sk_m, sk_h, sk_s, gl, dim=0.16)
-        _draw_sculpted_foot(p, -body_h * 0.12, foot_y - 10 * sf, sf * 0.78, 10, sk_m, sk_h, sk_s, gl, dim=0.16)
+        # Back tucked calf + foot (shaded behind for true depth!)
+        _draw_sculpted_leg_seg(p, -w_hip * 0.16, waist_y + 18 * sf, -body_h * 0.088, foot_y - 16 * sf, 18 * sf, 20 * sf, 11 * sf, 0.44, sk_m, sk_h, sk_s, gl, dim=0.22)
+        _draw_sculpted_foot(p, -body_h * 0.132, foot_y - 10 * sf, sf * 0.76, 12, sk_m, sk_h, sk_s, gl, dim=0.22)
+        # Rear knee resting thigh fold (deep shaded back curve)
+        bk = sk.Path()
+        bk.moveTo(-w_hip * 0.56, waist_y + 10 * sf)
+        bk.cubicTo(-w_hip * 0.88, waist_y + 42 * sf, -body_h * 0.11, foot_y - 24 * sf, -body_h * 0.06, foot_y - 8 * sf)
+        bk.lineTo(w_hip * 0.16, foot_y - 12 * sf)
+        bk.lineTo(w_hip * 0.12, waist_y + 10 * sf)
+        bk.close()
+        p.c.drawPath(bk, make_leather_paint(-w_hip, waist_y, w_hip * 0.2, foot_y, cl_mid, cl_sh, shade_hex(cl, 0.35)))
+        p.c.drawPath(bk, paint(I, 2.2))
+        # Forward sculpted bent thigh -> knee -> tucked shin draped in pleated brocade dhoti
         dp = sk.Path()
-        dp.moveTo(-w_hip * 0.72, waist_y + 10 * sf)
-        dp.lineTo(w_hip * 0.74, waist_y + 10 * sf)
-        dp.quadTo(body_h * 0.16, foot_y - body_h * 0.16, body_h * 0.10, foot_y - 16 * sf)
-        dp.quadTo(-body_h * 0.02, foot_y - 4 * sf, -body_h * 0.13, foot_y - 10 * sf)
-        dp.quadTo(-w_hip * 0.86, waist_y + 62 * sf, -w_hip * 0.72, waist_y + 10 * sf)
+        dp.moveTo(-w_hip * 0.52, waist_y + 8 * sf)
+        dp.lineTo(w_hip * 0.58, waist_y + 8 * sf)
+        dp.cubicTo(body_h * 0.135, waist_y + 38 * sf, body_h * 0.175, foot_y - 54 * sf, body_h * 0.132, foot_y - 20 * sf)
+        dp.quadTo(body_h * 0.055, foot_y - 4 * sf, -body_h * 0.075, foot_y - 12 * sf)
+        dp.cubicTo(-w_hip * 0.48, foot_y - 44 * sf, -w_hip * 0.68, waist_y + 52 * sf, -w_hip * 0.52, waist_y + 8 * sf)
         dp.close()
-        p.c.drawPath(dp, make_leather_paint(-w_hip, waist_y, body_h * 0.14, foot_y, cl, cl, cl_sh))
-        p.c.drawPath(dp, paint(I, 2.3))
-        p.p(f"M{-body_h*0.12:.1f} {foot_y-22*sf:.1f} Q0 {foot_y-14*sf:.1f} {body_h*0.09:.1f} {foot_y-22*sf:.1f}", None, gl, 4.2)
-        _draw_sculpted_foot(p, body_h * 0.06, foot_y - 9 * sf, sf * 0.80, 0, sk_m, sk_h, sk_s, gl)
+        p.c.drawPath(dp, make_leather_paint(-w_hip * 0.6, waist_y, body_h * 0.16, foot_y, cl_hi, cl_mid, cl_sh))
+        p.c.drawPath(dp, paint(I, 2.4))
+        # Sculpted thigh highlight arc & curved pleats flowing over bent knee!
+        p.p(f"M{-w_hip*0.18:.1f} {waist_y+20*sf:.1f} Q{body_h*0.095:.1f} {waist_y+48*sf:.1f} {body_h*0.112:.1f} {foot_y-28*sf:.1f}", None, cl_hi, 2.2, 0.48)
+        p.p(f"M{-w_hip*0.36:.1f} {waist_y+24*sf:.1f} Q{body_h*0.03:.1f} {waist_y+56*sf:.1f} {body_h*0.04:.1f} {foot_y-20*sf:.1f}", None, cl_sh, 2.2, 0.62)
+        p.p(f"M{-w_hip*0.10:.1f} {waist_y+28*sf:.1f} Q{body_h*0.075:.1f} {waist_y+62*sf:.1f} {body_h*0.092:.1f} {foot_y-22*sf:.1f}", None, cl_sh, 1.8, 0.55)
+        # Ornate gold brocade knee hem border
+        p.p(f"M{-body_h*0.070:.1f} {foot_y-22*sf:.1f} Q{body_h*0.04:.1f} {foot_y-10*sf:.1f} {body_h*0.125:.1f} {foot_y-22*sf:.1f}", None, gl, 4.4)
+        p.p(f"M{-body_h*0.065:.1f} {foot_y-28*sf:.1f} Q{body_h*0.04:.1f} {foot_y-16*sf:.1f} {body_h*0.122:.1f} {foot_y-28*sf:.1f}", None, shade_hex(gl, 1.18), 1.5, 0.72)
+        _draw_sculpted_foot(p, body_h * 0.055, foot_y - 9 * sf, sf * 0.76, -2, sk_m, sk_h, sk_s, gl)
         return
 
     if action == "ride":
@@ -1207,14 +1322,13 @@ def draw_actor_v3(
         bp = sk.Paint()
         bp.setAntiAlias(True)
 
-        # Gentle leg stride shear/sway on walk/run so puppet genuinely steps!
+        # Subtle grounded walking step bounce (no detached sliding ovals underneath!)
         if is_walk:
-            # Subtle walking foot motion underneath hem
             ws = pose["walk_sin"]
-            p.e(-base_h * 0.06 + ws * base_h * 0.06, -6, base_h * 0.042, 7, s_sh, I, 1.2, 0.55)
-            p.e(base_h * 0.06 - ws * base_h * 0.06, -6, base_h * 0.042, 7, s_sh, I, 1.2, 0.55)
+            p.c.translate(0.0, -abs(ws) * 5.0 * scale)
+            p.c.rotate(ws * 1.6)
 
-        clip_top = top + draw_h * 0.160 if humbled else top - 60
+        clip_top = top + draw_h * 0.146 if humbled else top - 60
         if is_seated_or_bent:
             # 1) Draw matched painted lower garment & articulated legs BELOW waist!
             _draw_matched_legs(p, action, pose["kick_amt"], 0.0 if action != "ride" else waist_y_l + base_h * 0.36, s_mid, s_hi, s_sh, rm["cloth"], gold_c, rm["is_fem"], waist_y_l - 8, base_h)
@@ -1234,10 +1348,21 @@ def draw_actor_v3(
             p.c.drawImageRect(im, sk.Rect.MakeXYWH(0, 0, iw, ih), sk.Rect.MakeXYWH(left, top, draw_w, draw_h), samp, bp)
 
         if humbled:
-            # Dignified dark hair crown + maroon-gold diagonal angavastram sash (face/beard stay crystal clear!)
-            p.p(f"M{left+draw_w*0.28:.1f} {top+draw_h*0.168:.1f} Q{left+draw_w*0.50:.1f} {top+draw_h*0.095:.1f} {left+draw_w*0.70:.1f} {top+draw_h*0.162:.1f} Q{left+draw_w*0.50:.1f} {top+draw_h*0.152:.1f} {left+draw_w*0.28:.1f} {top+draw_h*0.168:.1f} Z", "1e161a", I, 1.8)
-            p.p(f"M{left+draw_w*0.26:.1f} {top+draw_h*0.30:.1f} Q{left+draw_w*0.42:.1f} {top+draw_h*0.27:.1f} {left+draw_w*0.52:.1f} {top+draw_h*0.31:.1f} Q{left+draw_w*0.64:.1f} {top+draw_h*0.43:.1f} {left+draw_w*0.72:.1f} {top+draw_h*0.54:.1f} L{left+draw_w*0.52:.1f} {top+draw_h*0.55:.1f} Q{left+draw_w*0.38:.1f} {top+draw_h*0.43:.1f} {left+draw_w*0.26:.1f} {top+draw_h*0.30:.1f} Z", "70332b", I, 2.0, 0.90)
-            p.p(f"M{left+draw_w*0.36:.1f} {top+draw_h*0.30:.1f} Q{left+draw_w*0.52:.1f} {top+draw_h*0.42:.1f} {left+draw_w*0.64:.1f} {top+draw_h*0.54:.1f}", None, "d6a442", 2.6, 0.85)
+            # Smooth rounded dark curly hair dome (no flat clip line!) + muted lower cloth shadow + curved maroon-saffron angavastram
+            hp = sk.Path()
+            hp.moveTo(left + draw_w * 0.25, top + draw_h * 0.195)
+            hp.cubicTo(left + draw_w * 0.22, top + draw_h * 0.098, left + draw_w * 0.72, top + draw_h * 0.090, left + draw_w * 0.71, top + draw_h * 0.168)
+            hp.quadTo(left + draw_w * 0.56, top + draw_h * 0.148, left + draw_w * 0.44, top + draw_h * 0.168)
+            hp.quadTo(left + draw_w * 0.34, top + draw_h * 0.172, left + draw_w * 0.25, top + draw_h * 0.195)
+            hp.close()
+            p.c.drawPath(hp, make_leather_paint(left + draw_w * 0.3, top + draw_h * 0.10, left + draw_w * 0.65, top + draw_h * 0.18, "3e3032", "1f171a", "0f0a0e"))
+            p.c.drawPath(hp, paint(I, 1.8))
+            p.p(f"M{left+draw_w*0.24:.1f} {top+draw_h*0.295:.1f} Q{left+draw_w*0.42:.1f} {top+draw_h*0.258:.1f} {left+draw_w*0.54:.1f} {top+draw_h*0.302:.1f} C{left+draw_w*0.65:.1f} {top+draw_h*0.395:.1f} {left+draw_w*0.72:.1f} {top+draw_h*0.48:.1f} {left+draw_w*0.74:.1f} {top+draw_h*0.555:.1f} Q{left+draw_w*0.58:.1f} {top+draw_h*0.57:.1f} {left+draw_w*0.46:.1f} {top+draw_h*0.545:.1f} Q{left+draw_w*0.34:.1f} {top+draw_h*0.42:.1f} {left+draw_w*0.24:.1f} {top+draw_h*0.295:.1f} Z", "6b2c25", I, 2.0, 0.92)
+            p.p(f"M{left+draw_w*0.31:.1f} {top+draw_h*0.295:.1f} Q{left+draw_w*0.49:.1f} {top+draw_h*0.415:.1f} {left+draw_w*0.64:.1f} {top+draw_h*0.55:.1f}", None, "d6983c", 3.0, 0.86)
+            p.p(f"M{left+draw_w*0.39:.1f} {top+draw_h*0.31:.1f} Q{left+draw_w*0.54:.1f} {top+draw_h*0.42:.1f} {left+draw_w*0.68:.1f} {top+draw_h*0.54:.1f}", None, "3d1612", 1.8, 0.60)
+            if not is_seated_or_bent:
+                # Subtle darkening over lower garment so humbled attire reads humble & weathered
+                p.box(left + draw_w * 0.16, top + draw_h * 0.56, draw_w * 0.68, draw_h * 0.38, "2c1816", a=0.28)
 
         # Dynamic blinking eyelid & divine glowing eye overlay right on the curated (ex_l, ey_l)!
         if lid < 0.82:
@@ -1290,8 +1415,6 @@ def draw_actor_v3(
             prop_type = "chisel"
         elif cid == "shani_wife" and action != "curse":
             prop_type = "lamp_hand"
-        elif cid == "surya" and action not in ("ride", "point"):
-            prop_type = "lotus"
         elif variant == "scholar" or cid == "astronomer":
             prop_type = "scroll"
 
