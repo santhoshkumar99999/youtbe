@@ -125,10 +125,10 @@ jobs:
         run: |
           TAG="shani-saga-clean"
           gh release view "$TAG" >/dev/null 2>&1 || \
-            gh release create "$TAG" --target shani-saga-video --title "Shani Saga v4 (Clean 1080p24 — No Subtitles)" \
-              --notes "Direct MP4 download (no zip extraction needed). v4: All 17 custom illustrated Tholu Bommalata puppets, 8 painted hero props (Surya chariot with 6 horses, golden mare, black stallion, crow mount, granite oil press, Shani idol, baby Shani, Shiva Lingam), sculpted 5-fingered hands, fixed kneel/meditate drapery, shockwave gaze, curse mandala, organic fur tail, zero dead shots (1920x1080 @ 24fps, H.264 BT.709, 48kHz AAC, 389.5s, no subtitles)." \
+            gh release create "$TAG" --target shani-saga-video --title "Shani Saga v5 (Clean 1080p24 — No Subtitles)" \
+              --notes "Direct MP4 download (no zip extraction needed). v5: Story-accurate limbless Vikramaditya (respectful cream-linen wrapped arm & leg stumps on rolling oil-press cart in S28 and woven mat in S29/S30, followed by golden divine limb, crown & necklace restoration on the Telugu narration beat in S30), improved natural hair silhouette, plus all v4 17 painted puppets & 8 painted hero props (1920x1080 @ 24fps, H.264 BT.709, 48kHz AAC, 389.5s, no subtitles)." \
               --latest=false
-          gh release edit "$TAG" --title "Shani Saga v4 (Clean 1080p24 — No Subtitles)" \
-              --notes "Direct MP4 download (no zip extraction needed). v4: All 17 custom illustrated Tholu Bommalata puppets, 8 painted hero props (Surya chariot with 6 horses, golden mare, black stallion, crow mount, granite oil press, Shani idol, baby Shani, Shiva Lingam), sculpted 5-fingered hands, fixed kneel/meditate drapery, shockwave gaze, curse mandala, organic fur tail, zero dead shots (1920x1080 @ 24fps, H.264 BT.709, 48kHz AAC, 389.5s, no subtitles)." || true
+          gh release edit "$TAG" --title "Shani Saga v5 (Clean 1080p24 — No Subtitles)" \
+              --notes "Direct MP4 download (no zip extraction needed). v5: Story-accurate limbless Vikramaditya (respectful cream-linen wrapped arm & leg stumps on rolling oil-press cart in S28 and woven mat in S29/S30, followed by golden divine limb, crown & necklace restoration on the Telugu narration beat in S30), improved natural hair silhouette, plus all v4 17 painted puppets & 8 painted hero props (1920x1080 @ 24fps, H.264 BT.709, 48kHz AAC, 389.5s, no subtitles)." || true
           gh release upload "$TAG" shani_saga/final/shani_saga_telugu_clean.mp4 --clobber
           echo "Direct MP4 URL: https://github.com/${{ github.repository }}/releases/download/$TAG/shani_saga_telugu_clean.mp4"

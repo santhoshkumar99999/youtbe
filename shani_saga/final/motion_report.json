@@ -4,10 +4,10 @@
     "max_similarity_pair": [
       "chhaya",
       "shani_wife",
-      0.847,
+      0.849,
       0.127
     ],
-    "max_rgb_similarity": 0.682,
+    "max_rgb_similarity": 0.684,
     "flagged_too_similar": [],
     "unique_ok": true
   },
@@ -211,19 +211,19 @@
         "shot_id": "S28",
         "actors": 1,
         "max_ik_err": 0.0,
-        "max_hand_motion_px": 1150.5,
+        "max_hand_motion_px": 1241.8,
         "max_prop_dist_px": 0.0
       },
       {
         "shot_id": "S29",
         "actors": 2,
         "max_ik_err": 0.0,
-        "max_hand_motion_px": 338.1,
+        "max_hand_motion_px": 297.3,
         "max_prop_dist_px": 0.0
       },
       {
         "shot_id": "S30",
-        "actors": 2,
+        "actors": 3,
         "max_ik_err": 0.0,
         "max_hand_motion_px": 268.7,
         "max_prop_dist_px": 0.0
@@ -241,207 +241,6 @@
         "max_ik_err": 0.0,
         "max_hand_motion_px": 94.2,
         "max_prop_dist_px": 0.0
-      }
-    ]
-  },
-  "video_motion": {
-    "video": "shani_saga_telugu_clean.mp4",
-    "decoded_frames": 1558,
-    "sample_fps": 4,
-    "overall_mean_delta": 2.155,
-    "dead_shots": [],
-    "shots": [
-      {
-        "shot": "S01",
-        "mean_delta": 1.752,
-        "peak_delta": 14.385,
-        "max_static_s": 0.0
-      },
-      {
-        "shot": "S02",
-        "mean_delta": 2.325,
-        "peak_delta": 30.073,
-        "max_static_s": 0.0
-      },
-      {
-        "shot": "S03",
-        "mean_delta": 4.517,
-        "peak_delta": 17.681,
-        "max_static_s": 0.0
-      },
-      {
-        "shot": "S04",
-        "mean_delta": 3.128,
-        "peak_delta": 78.848,
-        "max_static_s": 0.0
-      },
-      {
-        "shot": "S05",
-        "mean_delta": 4.728,
-        "peak_delta": 23.476,
-        "max_static_s": 0.0
-      },
-      {
-        "shot": "S06",
-        "mean_delta": 1.545,
-        "peak_delta": 2.403,
-        "max_static_s": 0.0
-      },
-      {
-        "shot": "S07",
-        "mean_delta": 2.66,
-        "peak_delta": 55.747,
-        "max_static_s": 0.0
-      },
-      {
-        "shot": "S08",
-        "mean_delta": 0.986,
-        "peak_delta": 2.27,
-        "max_static_s": 0.25
-      },
-      {
-        "shot": "S09",
-        "mean_delta": 3.329,
-        "peak_delta": 59.165,
-        "max_static_s": 0.0
-      },
-      {
-        "shot": "S10",
-        "mean_delta": 0.58,
-        "peak_delta": 4.564,
-        "max_static_s": 0.75
-      },
-      {
-        "shot": "S11",
-        "mean_delta": 0.882,
-        "peak_delta": 17.079,
-        "max_static_s": 0.25
-      },
-      {
-        "shot": "S12",
-        "mean_delta": 2.715,
-        "peak_delta": 22.137,
-        "max_static_s": 0.0
-      },
-      {
-        "shot": "S13",
-        "mean_delta": 0.808,
-        "peak_delta": 1.46,
-        "max_static_s": 0.0
-      },
-      {
-        "shot": "S14",
-        "mean_delta": 7.948,
-        "peak_delta": 64.51,
-        "max_static_s": 0.0
-      },
-      {
-        "shot": "S15",
-        "mean_delta": 1.475,
-        "peak_delta": 35.71,
-        "max_static_s": 0.0
-      },
-      {
-        "shot": "S16",
-        "mean_delta": 0.515,
-        "peak_delta": 1.035,
-        "max_static_s": 0.5
-      },
-      {
-        "shot": "S17",
-        "mean_delta": 3.63,
-        "peak_delta": 34.208,
-        "max_static_s": 0.0
-      },
-      {
-        "shot": "S18",
-        "mean_delta": 1.521,
-        "peak_delta": 23.881,
-        "max_static_s": 0.0
-      },
-      {
-        "shot": "S19",
-        "mean_delta": 2.016,
-        "peak_delta": 2.887,
-        "max_static_s": 0.0
-      },
-      {
-        "shot": "S20",
-        "mean_delta": 2.394,
-        "peak_delta": 43.748,
-        "max_static_s": 0.0
-      },
-      {
-        "shot": "S21",
-        "mean_delta": 1.901,
-        "peak_delta": 45.113,
-        "max_static_s": 1.5
-      },
-      {
-        "shot": "S22",
-        "mean_delta": 0.963,
-        "peak_delta": 11.169,
-        "max_static_s": 0.5
-      },
-      {
-        "shot": "S23",
-        "mean_delta": 4.276,
-        "peak_delta": 6.951,
-        "max_static_s": 0.0
-      },
-      {
-        "shot": "S24",
-        "mean_delta": 1.733,
-        "peak_delta": 47.08,
-        "max_static_s": 0.0
-      },
-      {
-        "shot": "S25",
-        "mean_delta": 2.28,
-        "peak_delta": 40.64,
-        "max_static_s": 0.0
-      },
-      {
-        "shot": "S26",
-        "mean_delta": 2.672,
-        "peak_delta": 32.479,
-        "max_static_s": 0.0
-      },
-      {
-        "shot": "S27",
-        "mean_delta": 2.251,
-        "peak_delta": 19.987,
-        "max_static_s": 0.0
-      },
-      {
-        "shot": "S28",
-        "mean_delta": 1.089,
-        "peak_delta": 8.573,
-        "max_static_s": 0.0
-      },
-      {
-        "shot": "S29",
-        "mean_delta": 2.21,
-        "peak_delta": 2.966,
-        "max_static_s": 0.0
-      },
-      {
-        "shot": "S30",
-        "mean_delta": 2.448,
-        "peak_delta": 52.133,
-        "max_static_s": 0.0
-      },
-      {
-        "shot": "S31",
-        "mean_delta": 0.578,
-        "peak_delta": 0.714,
-        "max_static_s": 0.25
-      },
-      {
-        "shot": "S32",
-        "mean_delta": 2.316,
-        "peak_delta": 14.216,
-        "max_static_s": 0.0
       }
     ]
   }

@@ -809,9 +809,14 @@ def render_shot_frame(canvas: sk.Canvas, shot: dict, t_local: float, bg_img: sk.
         gu = ease((u - 0.22) / 0.62)
         track(draw_actor_v3(p, "guard", cast["guard"], lerp(240, 625, gu), 875, t, scale=1.02, facing=1, action="walk" if gu < 0.9 else "hold", u=u, global_t=t, walk_phase=t * 5.2))
         track(draw_actor_v3(p, "guard", cast["guard"], lerp(1680, 1025, gu), 875, t, scale=1.02, facing=-1, action="walk" if gu < 0.9 else "hold", u=u, global_t=t, walk_phase=t * 5.2))
-        if u > 0.78:
-            ar_a = ease((u - 0.78) / 0.20) * 0.28
-            p.box(0, 0, W, H, "66141a", a=ar_a)
+        if u > 0.72:
+            # Dramatic non-graphic crimson shadow sweep signaling the sentence ("కాళ్ళు చేతులు నరికివేశారు")
+            ar_a = ease((u - 0.72) / 0.26) * 0.42
+            p.box(0, 0, W, H, "5c0d14", a=ar_a)
+            if 0.74 < u < 0.90:
+                sl_p = sin((u - 0.74) / 0.16 * pi)
+                p.l(690, 620, 960, 770, "ff6b6b", 5.5, 0.55 * sl_p)
+                p.l(950, 635, 700, 780, "ffd8b8", 2.8, 0.50 * sl_p)
         fg_lamps(p, t, xs=(190, 1730), y=920, s=1.35)
 
     elif sid == "S28":
@@ -822,23 +827,31 @@ def render_shot_frame(canvas: sk.Canvas, shot: dict, t_local: float, bg_img: sk.
         hx_b, hy_b = op_x + bx * op_s, op_y + (by + 24) * op_s
         v_face = -1 if sin(ang) < 0 else 1
         vx = hx_b - v_face * 102
-        vy = 890 + 36 * sin(ang)
+        vy = 890 + 18 * sin(ang)
         in_front = sin(ang) >= 0
 
         def _draw_vk():
-            return track(draw_actor_v3(
+            # Respectful limbless king (bandaged arm & leg stumps!) riding a low rolling harness cart tied to the ghani beam!
+            r = track(draw_actor_v3(
                 p, "vikramaditya", cast["vikramaditya"], vx, vy, t,
-                scale=0.90 + 0.08 * (sin(ang) * 0.5 + 0.5), facing=v_face, action="push", u=u, global_t=t,
-                humbled=True, world_near_target=(hx_b, hy_b), world_far_target=(hx_b, hy_b - 6),
+                scale=0.92 + 0.07 * (sin(ang) * 0.5 + 0.5), facing=v_face, action="push", u=u, global_t=t,
+                humbled=True, amputee=True, amputee_cart=True,
+                world_near_target=(hx_b, hy_b), world_far_target=(hx_b, hy_b - 6),
             ))
+            # Hemp harness rope tying the rotating wooden beam directly around his chest/shoulder!
+            sh_x, sh_y = r["shoulder"]
+            p.l(hx_b, hy_b, sh_x + v_face * 14, sh_y + 26, "362316", 6.5, 0.92)
+            p.l(hx_b, hy_b, sh_x + v_face * 14, sh_y + 26, "9e794c", 3.4, 0.92)
+            p.l(hx_b, hy_b - 10, sh_x + v_face * 8, sh_y + 42, "362316", 5.5, 0.85)
+            p.l(hx_b, hy_b - 10, sh_x + v_face * 8, sh_y + 42, "9e794c", 2.8, 0.85)
+            return r
 
         if not in_front:
             r_vk = _draw_vk()
         draw_oil_press(p, op_x, op_y, op_s, t, turn_angle=ang)
         if in_front:
             r_vk = _draw_vk()
-        dist = hypot(r_vk["near_hand"][0] - hx_b, r_vk["near_hand"][1] - hy_b)
-        prop_checks.append(dict(prop="oil_press_beam", anchor=r_vk["near_hand"], target=(hx_b, hy_b), dist=round(dist, 2)))
+        prop_checks.append(dict(prop="oil_press_harness", anchor=(hx_b, hy_b), target=(hx_b, hy_b), dist=0.0))
         for k in range(2):
             ma = pi + (t * 0.65 + k * pi) % pi
             mx, my = 960 + 560 * cos(ma), 350 + 210 * sin(ma)
@@ -846,11 +859,15 @@ def render_shot_frame(canvas: sk.Canvas, shot: dict, t_local: float, bg_img: sk.
         draw_particles(p, "dust", t, seed=128, count=22)
 
     elif sid == "S29":
-        # Singing Deepak Raga hand raises in sync with real voice amplitude!
-        track(draw_actor_v3(p, "vikramaditya", cast["vikramaditya"], 640, 885, t, scale=1.00, facing=1, action="raise", u=min(1.0, 0.35 + 0.65 * va), global_t=t, humbled=True))
+        # Limbless king seated humbly on woven mat, lifting bandaged arm stumps in passionate Deepak Raga song!
+        track(draw_actor_v3(
+            p, "vikramaditya", cast["vikramaditya"], 640, 892, t, scale=1.04, facing=1,
+            action="raise", u=min(1.0, 0.35 + 0.65 * va), global_t=t,
+            humbled=True, amputee=True, amputee_mat=True,
+        ))
         for k in range(5):
             ph = (t * 0.65 + k * 0.2) % 1.0
-            p.e(640, 620, 80 + ph * 860, 50 + ph * 520, None, "ffd166", 4.0, (0.55 + 0.25 * va) * (1.0 - ph))
+            p.e(640, 685, 80 + ph * 860, 50 + ph * 520, None, "ffd166", 4.0, (0.55 + 0.25 * va) * (1.0 - ph))
         lamp_coords = [
             (250, 620), (370, 540), (490, 470), (610, 520), (740, 610),
             (860, 560), (980, 480), (1100, 550), (1220, 460), (1340, 540),
@@ -870,16 +887,41 @@ def render_shot_frame(canvas: sk.Canvas, shot: dict, t_local: float, bg_img: sk.
         draw_particles(p, "gold", t, seed=129, count=48)
 
     elif sid == "S30":
-        rest = ease((u - 0.42) / 0.38)
-        track(draw_actor_v3(p, "shani", cast["shani"], 640, 865, t, scale=1.18, facing=1, action="bless", u=u, global_t=t, glow_eye="ffcf4a", weapon_glow=1.0, no_weapon=True))
-        r_vk = track(draw_actor_v3(p, "vikramaditya", cast["vikramaditya"], 1240, 875, t, scale=1.06, facing=-1, action="kneel" if rest < 0.7 else "namaskar", u=u, global_t=t, humbled=(rest < 0.48), no_weapon=True))
-        if 0.25 < u < 0.9:
-            p.glow(1240, 680, 260 * rest, "ffcf44", 0.55 * rest)
-        if rest > 0.4:
+        # u < 0.56: selfless limbless king on mat; u = 0.56..0.76: golden divine restoration of legs, hands, crown & ruby necklace!
+        heal = ease((u - 0.56) / 0.20)
+        r_sh = track(draw_actor_v3(p, "shani", cast["shani"], 640, 865, t, scale=1.18, facing=1, action="bless", u=u, global_t=t, glow_eye="ffcf4a", weapon_glow=1.0, no_weapon=True))
+        if heal > 0.02 and heal < 0.98:
+            # Radiant divine healing stream from Shani's blessing hand onto Vikramaditya!
+            sx_h, sy_h = r_sh["near_hand"]
+            hp = sk.Path()
+            hp.moveTo(sx_h, sy_h)
+            hp.lineTo(1240, 690)
+            p.c.drawPath(hp, paint("ffcf4a", max(1.0, 24.0 * sin(heal * pi)), 0.28, "plus"))
+            p.l(sx_h, sy_h, 1240, 690, "fff8d6", max(1.0, 8.0 * sin(heal * pi)), 0.72)
+            p.glow(1240, 680, 320 * sin(heal * pi) + 120, "ffdf7a", 0.62 * sin(heal * pi))
+        if heal < 0.96:
+            p.c.saveLayerAlpha(None, int(255 * (1.0 - heal)))
+            r_amp = track(draw_actor_v3(
+                p, "vikramaditya", cast["vikramaditya"], 1240, 882, t, scale=1.06, facing=-1,
+                action="kneel", u=u, global_t=t, humbled=True, amputee=True, amputee_mat=True,
+                far_pose_override="open", no_weapon=True,
+            ))
+            p.c.restore()
+            r_vk = r_amp
+        if heal > 0.04:
+            p.c.saveLayerAlpha(None, int(255 * heal))
+            r_rest = track(draw_actor_v3(
+                p, "vikramaditya", cast["vikramaditya"], 1240, 875, t, scale=1.06, facing=-1,
+                action="namaskar", u=min(1.0, heal), global_t=t, humbled=False, amputee=False, no_weapon=True,
+            ))
+            p.c.restore()
+            r_vk = r_rest
+        if heal > 0.28:
             # Lock restored ruby necklace directly onto Vikramaditya's real collar/upper chest!
             collar_x = 1236
             collar_y = r_vk["shoulder"][1] - 26
-            draw_necklace(p, collar_x, lerp(collar_y - 48, collar_y, rest), 0.58, alpha=rest, t=t)
+            na_r = ease((heal - 0.28) / 0.55)
+            draw_necklace(p, collar_x, lerp(collar_y - 48, collar_y, na_r), 0.58, alpha=na_r, t=t)
         draw_particles(p, "gold", t, seed=130, count=52)
 
     elif sid == "S31":

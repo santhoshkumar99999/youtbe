@@ -1150,6 +1150,76 @@ def _draw_minor_body(p: Pen, cid: str, body_h: float, t: float, lid: float, glow
     return (-22 * s, -330 * s, 34 * s, -326 * s, 19 * s, -390 * s, dict(skin=skin, skin_hi=hi, skin_sh=sh, cloth=cloth, gold=gold, ornate=False, is_fem=False, is_boy=False))
 
 
+def _draw_bandage_cap(p: Pen, x: float, y: float, ang_deg: float, r: float, length: float, dim: float = 0.0):
+    """Respectful cream-linen cloth bandage wrap capping an amputated limb stump (zero gore)."""
+    p.push(x, y, 1.0, ang_deg)
+    bp = sk.Path()
+    bp.moveTo(-length * 0.25, -r * 1.08)
+    bp.lineTo(length * 0.72, -r * 0.98)
+    bp.arcTo(sk.Rect.MakeXYWH(length * 0.72 - r * 0.94, -r * 0.94, r * 1.88, r * 1.88), -90, 180, False)
+    bp.lineTo(-length * 0.25, r * 1.08)
+    bp.close()
+    p.c.drawPath(bp, make_leather_paint(0, -r * 1.1, 0, r * 1.1, "f5ebd6", "d8c49e", "8e7350"))
+    if dim > 0.01:
+        p.c.drawPath(bp, paint("1c1020", 0.0, dim))
+    p.c.drawPath(bp, paint(I, max(1.6, r * 0.14)))
+    # Criss-cross linen wrap folds & tie bands
+    p.l(length * 0.08, -r * 0.96, length * 0.30, r * 0.98, "9c7c54", max(1.1, r * 0.11), 0.72)
+    p.l(length * 0.30, -r * 0.96, length * 0.08, r * 0.98, "7d5f3c", max(1.0, r * 0.09), 0.65)
+    p.l(length * 0.44, -r * 0.88, length * 0.64, r * 0.82, "9c7c54", max(1.0, r * 0.10), 0.70)
+    p.l(length * 0.0, -r * 1.04, length * 0.0, r * 1.04, "6b3326", max(1.3, r * 0.15), 0.88)
+    p.pop()
+
+
+def _draw_amputee_legs(p: Pen, foot_y: float, cloth: str, gold: str, waist_y: float, body_h: float, on_mat: bool = False, on_cart: bool = False):
+    """Shortened draped dhoti ending at knee level with two clean cream-linen wrapped leg stumps (NO lower legs/feet)."""
+    sf = body_h / 465.0
+    cl = shade_hex(cloth.lstrip("#"), 0.82)
+    cl_hi = shade_hex(cl, 1.30)
+    cl_sh = shade_hex(cl, 0.46)
+    gl = gold.lstrip("#")
+    w_hip = body_h * 0.165
+
+    if on_cart:
+        # Humble low wooden rolling oil-press cart with two small spoked wheels & crimson cushion
+        wheel_r = 22.0 * sf
+        deck_y = foot_y - wheel_r * 1.65
+        for wx in (-52 * sf, 48 * sf):
+            p.e(wx, foot_y - wheel_r, wheel_r, wheel_r, "4a3020", I, 2.2)
+            p.e(wx, foot_y - wheel_r, wheel_r * 0.68, wheel_r * 0.68, "2b1b12", G, 1.5)
+            for k in range(6):
+                a = k * pi / 3.0
+                p.l(wx, foot_y - wheel_r, wx + wheel_r * 0.64 * cos(a), foot_y - wheel_r + wheel_r * 0.64 * sin(a), "8c623d", 1.8)
+            p.e(wx, foot_y - wheel_r, 4.5 * sf, 4.5 * sf, G, I, 1.0)
+        p.box(-76 * sf, deck_y - 12 * sf, 152 * sf, 18 * sf, "634028", I, 2.4)
+        p.box(-68 * sf, deck_y - 22 * sf, 136 * sf, 12 * sf, "8c322b", G, 1.8)
+        stump_y = deck_y - 28 * sf
+    elif on_mat:
+        # Woven ochre/maroon humble floor cushion mat
+        p.p(f"M{-92*sf:.1f} {foot_y:.1f} L{-82*sf:.1f} {foot_y-16*sf:.1f} L{82*sf:.1f} {foot_y-16*sf:.1f} L{92*sf:.1f} {foot_y:.1f} Z", "6e362e", I, 2.2)
+        p.l(-76 * sf, foot_y - 10 * sf, 76 * sf, foot_y - 10 * sf, "d6a442", 2.2, 0.85)
+        stump_y = foot_y - 22 * sf
+    else:
+        stump_y = foot_y - 14 * sf
+
+    # Back wrapped leg stump (dimmed slightly for clear depth)
+    _draw_bandage_cap(p, w_hip * 0.12, stump_y - 12 * sf, 16.0, 17.5 * sf, 38.0 * sf, dim=0.22)
+    # Short draped upper-thigh dhoti ending firmly at mid-thigh/knee!
+    dp = sk.Path()
+    dp.moveTo(-w_hip * 0.68, waist_y + 6 * sf)
+    dp.lineTo(w_hip * 0.70, waist_y + 6 * sf)
+    dp.quadTo(w_hip * 1.02, (waist_y + stump_y) * 0.55, w_hip * 0.72, stump_y - 4 * sf)
+    dp.quadTo(0, stump_y + 10 * sf, -w_hip * 0.76, stump_y - 6 * sf)
+    dp.quadTo(-w_hip * 0.96, (waist_y + stump_y) * 0.55, -w_hip * 0.68, waist_y + 6 * sf)
+    dp.close()
+    p.c.drawPath(dp, make_leather_paint(-w_hip, waist_y, w_hip, stump_y, cl_hi, cl, cl_sh))
+    p.c.drawPath(dp, paint(I, 2.4))
+    p.p(f"M{-w_hip*0.42:.1f} {waist_y+14*sf:.1f} Q{0:.1f} {(waist_y+stump_y)*0.56:.1f} {w_hip*0.18:.1f} {stump_y-2*sf:.1f}", None, cl_sh, 2.0, 0.60)
+    p.p(f"M{-w_hip*0.72:.1f} {stump_y-10*sf:.1f} Q0 {stump_y+2*sf:.1f} {w_hip*0.66:.1f} {stump_y-10*sf:.1f}", None, gl, 3.6, 0.85)
+    # Prominent front wrapped knee/leg stump (unmistakably visible even at small phone size!)
+    _draw_bandage_cap(p, w_hip * 0.28, stump_y + 2 * sf, 6.0, 20.0 * sf, 42.0 * sf, dim=0.0)
+
+
 def draw_actor_v3(
     p: Pen,
     cid: str,
@@ -1167,6 +1237,9 @@ def draw_actor_v3(
     glow_eye: str = None,
     third_eye: bool = False,
     humbled: bool = False,
+    amputee: bool = False,
+    amputee_cart: bool = False,
+    amputee_mat: bool = False,
     no_weapon: bool = False,
     weapon_glow: float = 0.0,
     shadow_rim: str = None,
@@ -1201,13 +1274,13 @@ def draw_actor_v3(
     if lid is None:
         lid = 0.0 if action == "meditate" else ease(abs((t + x * 0.013) % 4.4 - 2.2) * 9.0)
 
-    is_seated_or_bent = action in ("sit", "meditate", "kneel", "kick", "ride")
-    is_walk = action in ("walk", "run")
+    is_seated_or_bent = action in ("sit", "meditate", "kneel", "kick", "ride") or amputee
+    is_walk = action in ("walk", "run") and not amputee
     bob_y = pose["breath"] * scale
 
     # Contact shadow grounded cleanly at (x, y)
     if action != "ride":
-        p.e(x, y, 82 * scale, 11 * scale, I, a=0.40)
+        p.e(x, y, (98 if amputee else 82) * scale, 12 * scale, I, a=0.42)
 
     # Back-side atmospheric divine halos BEFORE puppet pixels
     if cid == "surya" and not humbled:
@@ -1219,9 +1292,11 @@ def draw_actor_v3(
     if shadow_rim or cid == "chhaya":
         p.glow(x, y - base_h * 0.52, 155 * scale, shadow_rim or "b39ddb", 0.25 + 0.07 * sin(t * 3.2))
 
-    # Ground shift for kneeling/meditating/sitting so hips sit comfortably lower onto stone
+    # Ground shift for kneeling/meditating/sitting/amputee so hips sit low onto stone/cart/mat!
     torso_drop = 0.0
-    if action in ("sit", "meditate"):
+    if amputee:
+        torso_drop = base_h * (0.24 if amputee_cart else 0.30)
+    elif action in ("sit", "meditate"):
         torso_drop = base_h * 0.28
     elif action == "kneel":
         torso_drop = base_h * 0.14
@@ -1312,9 +1387,17 @@ def draw_actor_v3(
 
     fex, fey, fhx, fhy, f_err = solve_ik(fx_l, fy_l, ftx, fty, l1 * 0.96, l2 * 0.96, bend=1)
     if far_pose != "none":
-        draw_tapered_limb(p, fx_l, fy_l, fex, fey, arm_r1 * 0.92, arm_r2 * 1.05, s_mid, s_hi, s_sh, gold_c, ornate, 0.42, False, False, dim=0.18)
-        draw_tapered_limb(p, fex, fey, fhx, fhy, arm_r2 * 1.02, arm_r2 * 0.80, s_mid, s_hi, s_sh, gold_c, ornate, 0.0, True, True, dim=0.18)
-        draw_hand_v3(p, fhx, fhy, math.degrees(atan2(fhy - fey, fhx - fex)) + pose["fw"], hand_s * 0.92, far_pose, s_mid, s_hi, s_sh, layer="all", dim=0.18)
+        if amputee:
+            f_ang = math.degrees(atan2(fhy - fey, fhx - fex))
+            fu_x, fu_y = cos(math.radians(f_ang)), sin(math.radians(f_ang))
+            fst_x, fst_y = fex + fu_x * l2 * 0.24, fey + fu_y * l2 * 0.24
+            draw_tapered_limb(p, fx_l, fy_l, fex, fey, arm_r1 * 0.92, arm_r2 * 1.05, s_mid, s_hi, s_sh, gold_c, False, 0.0, False, False, dim=0.18)
+            _draw_bandage_cap(p, fst_x, fst_y, f_ang, arm_r2 * 1.08, arm_r2 * 2.2, dim=0.18)
+            fhx, fhy, f_err = fst_x, fst_y, 0.0
+        else:
+            draw_tapered_limb(p, fx_l, fy_l, fex, fey, arm_r1 * 0.92, arm_r2 * 1.05, s_mid, s_hi, s_sh, gold_c, ornate, 0.42, False, False, dim=0.18)
+            draw_tapered_limb(p, fex, fey, fhx, fhy, arm_r2 * 1.02, arm_r2 * 0.80, s_mid, s_hi, s_sh, gold_c, ornate, 0.0, True, True, dim=0.18)
+            draw_hand_v3(p, fhx, fhy, math.degrees(atan2(fhy - fey, fhx - fex)) + pose["fw"], hand_s * 0.92, far_pose, s_mid, s_hi, s_sh, layer="all", dim=0.18)
 
     # ---- Draw Puppet Body (Illustrated RGBA PNG OR Bespoke Minor Painterly Puppet) ----
     if rm is not None:
@@ -1328,8 +1411,17 @@ def draw_actor_v3(
             p.c.translate(0.0, -abs(ws) * 5.0 * scale)
             p.c.rotate(ws * 1.6)
 
-        clip_top = top + draw_h * 0.146 if humbled else top - 60
-        if is_seated_or_bent:
+        clip_top = top + draw_h * 0.148 if humbled else top - 60
+        if amputee:
+            # 1) Draw shortened thigh dhoti + cream-linen wrapped leg stumps (NO lower legs/feet!)
+            _draw_amputee_legs(p, 0.0, rm["cloth"], gold_c, waist_y_l - 8, base_h, on_mat=amputee_mat, on_cart=amputee_cart)
+            # 2) Clip painted torso strictly at waist belt so painted full legs never show!
+            p.c.save()
+            clip_bot = waist_y_l + 0.048 * draw_h
+            p.c.clipRect(sk.Rect.MakeXYWH(left - 60, clip_top, draw_w + 120, clip_bot - clip_top))
+            p.c.drawImageRect(im, sk.Rect.MakeXYWH(0, 0, iw, ih), sk.Rect.MakeXYWH(left, top, draw_w, draw_h), samp, bp)
+            p.c.restore()
+        elif is_seated_or_bent:
             # 1) Draw matched painted lower garment & articulated legs BELOW waist!
             _draw_matched_legs(p, action, pose["kick_amt"], 0.0 if action != "ride" else waist_y_l + base_h * 0.36, s_mid, s_hi, s_sh, rm["cloth"], gold_c, rm["is_fem"], waist_y_l - 8, base_h)
             # 2) Draw upper illustrated torso + head + FULL ornate waist belt cleanly on top!
@@ -1348,15 +1440,20 @@ def draw_actor_v3(
             p.c.drawImageRect(im, sk.Rect.MakeXYWH(0, 0, iw, ih), sk.Rect.MakeXYWH(left, top, draw_w, draw_h), samp, bp)
 
         if humbled:
-            # Smooth rounded dark curly hair dome (no flat clip line!) + muted lower cloth shadow + curved maroon-saffron angavastram
+            # Natural rounded wavy hair hugging skull & temples (no flat mushroom-cap beret!)
             hp = sk.Path()
-            hp.moveTo(left + draw_w * 0.25, top + draw_h * 0.195)
-            hp.cubicTo(left + draw_w * 0.22, top + draw_h * 0.098, left + draw_w * 0.72, top + draw_h * 0.090, left + draw_w * 0.71, top + draw_h * 0.168)
-            hp.quadTo(left + draw_w * 0.56, top + draw_h * 0.148, left + draw_w * 0.44, top + draw_h * 0.168)
-            hp.quadTo(left + draw_w * 0.34, top + draw_h * 0.172, left + draw_w * 0.25, top + draw_h * 0.195)
+            hp.moveTo(left + draw_w * 0.27, top + draw_h * 0.210)
+            hp.cubicTo(left + draw_w * 0.24, top + draw_h * 0.140, left + draw_w * 0.36, top + draw_h * 0.088, left + draw_w * 0.52, top + draw_h * 0.086)
+            hp.cubicTo(left + draw_w * 0.65, top + draw_h * 0.085, left + draw_w * 0.72, top + draw_h * 0.125, left + draw_w * 0.71, top + draw_h * 0.168)
+            hp.quadTo(left + draw_w * 0.62, top + draw_h * 0.145, left + draw_w * 0.52, top + draw_h * 0.156)
+            hp.quadTo(left + draw_w * 0.42, top + draw_h * 0.152, left + draw_w * 0.36, top + draw_h * 0.190)
+            hp.quadTo(left + draw_w * 0.32, top + draw_h * 0.220, left + draw_w * 0.27, top + draw_h * 0.210)
             hp.close()
-            p.c.drawPath(hp, make_leather_paint(left + draw_w * 0.3, top + draw_h * 0.10, left + draw_w * 0.65, top + draw_h * 0.18, "3e3032", "1f171a", "0f0a0e"))
+            p.c.drawPath(hp, make_leather_paint(left + draw_w * 0.30, top + draw_h * 0.088, left + draw_w * 0.68, top + draw_h * 0.20, "423134", "1f161a", "0d080c"))
             p.c.drawPath(hp, paint(I, 1.8))
+            # Soft hair wave highlight curve
+            p.p(f"M{left+draw_w*0.33:.1f} {top+draw_h*0.145:.1f} Q{left+draw_w*0.49:.1f} {top+draw_h*0.105:.1f} {left+draw_w*0.64:.1f} {top+draw_h*0.128:.1f}", None, "5a4648", 1.8, 0.55)
+            # Curved maroon-saffron angavastram drape
             p.p(f"M{left+draw_w*0.24:.1f} {top+draw_h*0.295:.1f} Q{left+draw_w*0.42:.1f} {top+draw_h*0.258:.1f} {left+draw_w*0.54:.1f} {top+draw_h*0.302:.1f} C{left+draw_w*0.65:.1f} {top+draw_h*0.395:.1f} {left+draw_w*0.72:.1f} {top+draw_h*0.48:.1f} {left+draw_w*0.74:.1f} {top+draw_h*0.555:.1f} Q{left+draw_w*0.58:.1f} {top+draw_h*0.57:.1f} {left+draw_w*0.46:.1f} {top+draw_h*0.545:.1f} Q{left+draw_w*0.34:.1f} {top+draw_h*0.42:.1f} {left+draw_w*0.24:.1f} {top+draw_h*0.295:.1f} Z", "6b2c25", I, 2.0, 0.92)
             p.p(f"M{left+draw_w*0.31:.1f} {top+draw_h*0.295:.1f} Q{left+draw_w*0.49:.1f} {top+draw_h*0.415:.1f} {left+draw_w*0.64:.1f} {top+draw_h*0.55:.1f}", None, "d6983c", 3.0, 0.86)
             p.p(f"M{left+draw_w*0.39:.1f} {top+draw_h*0.31:.1f} Q{left+draw_w*0.54:.1f} {top+draw_h*0.42:.1f} {left+draw_w*0.68:.1f} {top+draw_h*0.54:.1f}", None, "3d1612", 1.8, 0.60)
@@ -1392,86 +1489,97 @@ def draw_actor_v3(
     ex_j, ey_j, hx_j, hy_j, n_err = solve_ik(sx_l, sy_l, ntx, nty, l1, l2, bend=1)
     wrist_ang = math.degrees(atan2(hy_j - ey_j, hx_j - ex_j)) + pose["nw"]
 
-    # Sculpted tapered bicep + forearm + armlet + bangles + brass pins!
-    draw_tapered_limb(p, sx_l, sy_l, ex_j, ey_j, arm_r1, arm_r2 * 1.08, s_mid, s_hi, s_sh, gold_c, ornate, 0.44, False, True)
-    draw_tapered_limb(p, ex_j, ey_j, hx_j, hy_j, arm_r2 * 1.05, arm_r2 * 0.78, s_mid, s_hi, s_sh, gold_c, ornate, 0.0, True, True)
-
-    # ---- 2-Pass Prop Attachment (back palm -> exact parented prop -> curled front fingers!) ----
-    prop_type = attached_prop
-    if prop_type is None and not no_weapon and not humbled:
-        if cid == "shiva":
-            prop_type = "trishula"
-        elif cid == "shani" and action not in ("pain", "bound", "meditate", "namaskar", "pray"):
-            prop_type = "iron_danda"
-        elif cid == "hanuman" and action not in ("pour", "namaskar", "pray", "bless"):
-            prop_type = "gada"
-        elif cid == "yama" and action not in ("namaskar", "pray", "kick"):
-            prop_type = "gada_small"
-        elif cid == "vikramaditya" and action not in ("namaskar", "pray", "kneel", "ride", "fear", "push"):
-            prop_type = "sword"
-        elif cid == "guard":
-            prop_type = "spear"
-        elif cid == "vishwakarma":
-            prop_type = "chisel"
-        elif cid == "shani_wife" and action != "curse":
-            prop_type = "lamp_hand"
-        elif variant == "scholar" or cid == "astronomer":
-            prop_type = "scroll"
-
-    h_glow = None
-    if action == "bless":
-        h_glow = "ffd466"
-    elif action == "curse":
-        h_glow = "ff5252"
-    elif action == "point" and cid == "shani":
-        h_glow = "ffd166"
-
-    if prop_type and near_pose == "grip":
-        # Pass 1: Back palm behind hilt/shaft
-        draw_hand_v3(p, hx_j, hy_j, wrist_ang, hand_s, "grip", s_mid, s_hi, s_sh, layer="back", glow_color=h_glow)
-        # Pass 2: Prop rotated & anchored EXACTLY at solved hand center (hx_j, hy_j)!
-        ps = base_h / 465.0
-        p_deg = attached_prop_deg if attached_prop_deg is not None else (
-            -50 + sin(t * 2.8) * 3 if action == "carry_gada" else (wrist_ang + 85)
-        )
-        if prop_type == "trishula":
-            draw_trishula(p, hx_j, hy_j, attached_prop_deg if attached_prop_deg is not None else -6, 0.96 * ps, t, max(0.5, weapon_glow))
-        elif prop_type == "iron_danda":
-            draw_iron_danda(p, hx_j, hy_j, attached_prop_deg if attached_prop_deg is not None else -5, 0.95 * ps, t, max(0.25, weapon_glow))
-        elif prop_type in ("gada", "gada_small"):
-            draw_gada(p, hx_j, hy_j, p_deg, (0.94 if prop_type == "gada" else 0.78) * ps, t, max(0.3, weapon_glow))
-        elif prop_type == "sword":
-            draw_sword(p, hx_j, hy_j, attached_prop_deg if attached_prop_deg is not None else -18, 0.92 * ps, t, weapon_glow)
-        elif prop_type == "spear":
-            draw_spear(p, hx_j, hy_j, attached_prop_deg if attached_prop_deg is not None else 0, 0.95 * ps)
-        elif prop_type == "oil_pot":
-            # Oil pot attached straight inside hand grip! Tilt rotates naturally with wrist!
-            draw_oil_pot(p, hx_j, hy_j, 0.72 * ps, tilt_deg=attached_prop_deg if attached_prop_deg is not None else (wrist_ang + 35), pour=oil_pour, t=t)
-        elif prop_type == "chisel":
-            p.push(hx_j, hy_j, ps, wrist_ang)
-            p.l(-14, 0, 56, 0, I, 10.0)
-            p.l(-14, 0, 56, 0, gold_c, 6.0)
-            p.glow(60, 0, 34, "ffd452", 0.75)
-            p.pop()
-        elif prop_type == "lamp_hand":
-            draw_lamp(p, hx_j + 14 * ps, hy_j - 6 * ps, 0.46 * ps, t, 1.0)
-        elif prop_type == "lotus":
-            p.push(hx_j, hy_j, ps, wrist_ang + 90)
-            p.l(0, 18, 0, -56, "4a7c44", 5.0)
-            p.e(0, -64, 15, 11, "ff80ab", I, 1.5)
-            p.e(0, -66, 7, 6, "ffd86b")
-            p.glow(0, -64, 34, "ffd86b", 0.55)
-            p.pop()
-        elif prop_type == "scroll":
-            p.push(hx_j, hy_j, ps, wrist_ang + 40)
-            p.box(-10, -32, 20, 64, "ebd8b5", I, 1.8)
-            p.e(0, -32, 11, 5, gold_c, I, 1.2)
-            p.e(0, 32, 11, 5, gold_c, I, 1.2)
-            p.pop()
-        # Pass 3: Sculpted curled fingers + thumb wrapping cleanly IN FRONT of the hilt!
-        draw_hand_v3(p, hx_j, hy_j, wrist_ang, hand_s, "grip", s_mid, s_hi, s_sh, layer="front", glow_color=h_glow)
+    if amputee:
+        # Upper arm ending cleanly past elbow wrapped in respectful cream-linen bandage (NO hand/fingers/bangles/weapon!)
+        st_ang = math.degrees(atan2(hy_j - ey_j, hx_j - ex_j))
+        ux, uy = cos(math.radians(st_ang)), sin(math.radians(st_ang))
+        st_x, st_y = ex_j + ux * l2 * 0.25, ey_j + uy * l2 * 0.25
+        draw_tapered_limb(p, sx_l, sy_l, ex_j, ey_j, arm_r1, arm_r2 * 1.08, s_mid, s_hi, s_sh, gold_c, False, 0.0, False, True)
+        _draw_bandage_cap(p, st_x, st_y, st_ang, arm_r2 * 1.12, arm_r2 * 2.4, dim=0.0)
+        hx_j, hy_j, n_err = st_x, st_y, 0.0
+        prop_type = None
+        near_pose = "none"
     else:
-        draw_hand_v3(p, hx_j, hy_j, wrist_ang, hand_s, near_pose, s_mid, s_hi, s_sh, layer="all", glow_color=h_glow)
+        # Sculpted tapered bicep + forearm + armlet + bangles + brass pins!
+        draw_tapered_limb(p, sx_l, sy_l, ex_j, ey_j, arm_r1, arm_r2 * 1.08, s_mid, s_hi, s_sh, gold_c, ornate, 0.44, False, True)
+        draw_tapered_limb(p, ex_j, ey_j, hx_j, hy_j, arm_r2 * 1.05, arm_r2 * 0.78, s_mid, s_hi, s_sh, gold_c, ornate, 0.0, True, True)
+
+        # ---- 2-Pass Prop Attachment (back palm -> exact parented prop -> curled front fingers!) ----
+        prop_type = attached_prop
+        if prop_type is None and not no_weapon and not humbled:
+            if cid == "shiva":
+                prop_type = "trishula"
+            elif cid == "shani" and action not in ("pain", "bound", "meditate", "namaskar", "pray"):
+                prop_type = "iron_danda"
+            elif cid == "hanuman" and action not in ("pour", "namaskar", "pray", "bless"):
+                prop_type = "gada"
+            elif cid == "yama" and action not in ("namaskar", "pray", "kick"):
+                prop_type = "gada_small"
+            elif cid == "vikramaditya" and action not in ("namaskar", "pray", "kneel", "ride", "fear", "push"):
+                prop_type = "sword"
+            elif cid == "guard":
+                prop_type = "spear"
+            elif cid == "vishwakarma":
+                prop_type = "chisel"
+            elif cid == "shani_wife" and action != "curse":
+                prop_type = "lamp_hand"
+            elif variant == "scholar" or cid == "astronomer":
+                prop_type = "scroll"
+
+        h_glow = None
+        if action == "bless":
+            h_glow = "ffd466"
+        elif action == "curse":
+            h_glow = "ff5252"
+        elif action == "point" and cid == "shani":
+            h_glow = "ffd166"
+
+        if prop_type and near_pose == "grip":
+            # Pass 1: Back palm behind hilt/shaft
+            draw_hand_v3(p, hx_j, hy_j, wrist_ang, hand_s, "grip", s_mid, s_hi, s_sh, layer="back", glow_color=h_glow)
+            # Pass 2: Prop rotated & anchored EXACTLY at solved hand center (hx_j, hy_j)!
+            ps = base_h / 465.0
+            p_deg = attached_prop_deg if attached_prop_deg is not None else (
+                -50 + sin(t * 2.8) * 3 if action == "carry_gada" else (wrist_ang + 85)
+            )
+            if prop_type == "trishula":
+                draw_trishula(p, hx_j, hy_j, attached_prop_deg if attached_prop_deg is not None else -6, 0.96 * ps, t, max(0.5, weapon_glow))
+            elif prop_type == "iron_danda":
+                draw_iron_danda(p, hx_j, hy_j, attached_prop_deg if attached_prop_deg is not None else -5, 0.95 * ps, t, max(0.25, weapon_glow))
+            elif prop_type in ("gada", "gada_small"):
+                draw_gada(p, hx_j, hy_j, p_deg, (0.94 if prop_type == "gada" else 0.78) * ps, t, max(0.3, weapon_glow))
+            elif prop_type == "sword":
+                draw_sword(p, hx_j, hy_j, attached_prop_deg if attached_prop_deg is not None else -18, 0.92 * ps, t, weapon_glow)
+            elif prop_type == "spear":
+                draw_spear(p, hx_j, hy_j, attached_prop_deg if attached_prop_deg is not None else 0, 0.95 * ps)
+            elif prop_type == "oil_pot":
+                # Oil pot attached straight inside hand grip! Tilt rotates naturally with wrist!
+                draw_oil_pot(p, hx_j, hy_j, 0.72 * ps, tilt_deg=attached_prop_deg if attached_prop_deg is not None else (wrist_ang + 35), pour=oil_pour, t=t)
+            elif prop_type == "chisel":
+                p.push(hx_j, hy_j, ps, wrist_ang)
+                p.l(-14, 0, 56, 0, I, 10.0)
+                p.l(-14, 0, 56, 0, gold_c, 6.0)
+                p.glow(60, 0, 34, "ffd452", 0.75)
+                p.pop()
+            elif prop_type == "lamp_hand":
+                draw_lamp(p, hx_j + 14 * ps, hy_j - 6 * ps, 0.46 * ps, t, 1.0)
+            elif prop_type == "lotus":
+                p.push(hx_j, hy_j, ps, wrist_ang + 90)
+                p.l(0, 18, 0, -56, "4a7c44", 5.0)
+                p.e(0, -64, 15, 11, "ff80ab", I, 1.5)
+                p.e(0, -66, 7, 6, "ffd86b")
+                p.glow(0, -64, 34, "ffd86b", 0.55)
+                p.pop()
+            elif prop_type == "scroll":
+                p.push(hx_j, hy_j, ps, wrist_ang + 40)
+                p.box(-10, -32, 20, 64, "ebd8b5", I, 1.8)
+                p.e(0, -32, 11, 5, gold_c, I, 1.2)
+                p.e(0, 32, 11, 5, gold_c, I, 1.2)
+                p.pop()
+            # Pass 3: Sculpted curled fingers + thumb wrapping cleanly IN FRONT of the hilt!
+            draw_hand_v3(p, hx_j, hy_j, wrist_ang, hand_s, "grip", s_mid, s_hi, s_sh, layer="front", glow_color=h_glow)
+        else:
+            draw_hand_v3(p, hx_j, hy_j, wrist_ang, hand_s, near_pose, s_mid, s_hi, s_sh, layer="all", glow_color=h_glow)
 
     p.pop()
     p.pop()
